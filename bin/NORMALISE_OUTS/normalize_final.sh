@@ -21,60 +21,70 @@ VERBOSE=${4:-${VERBOSE:-FALSE}}
 NODE_WORK_PATH=${5:-${NODE_WORK_PATH:-}}
 WITHOUT_CELLOSAURUS=${6:-${WITHOUT_CELLOSAURUS:-}}
 
+# Resolve paths before switching to the job directory.
+METAPPUCCINO=$(cd "$METAPPUCCINO" && pwd)
+RES=$(cd "$RES" && pwd)
 LOG_DIR="$RES/logs"
 TMP_DIR="$RES/tmp"
-mkdir -p "$LOG_DIR" "$TMP_DIR"
-
-source "$ENV_REQUIREMENT/bin/activate" || true
-
-if [[ -n "${PBS_JOBID:-}" ]]; then
-  SCRATCH_DIR="$NODE_WORK_PATH/${PBS_JOBID}"
-elif [[ -n "${SLURM_JOB_ID:-}" ]]; then
-  SCRATCH_DIR="$NODE_WORK_PATH/${SLURM_JOB_ID}"
-else
-  SCRATCH_DIR="$(mktemp -d -p "$TMP_DIR" normalize_final.XXXXX)"
-fi
-
-mkdir -p "$SCRATCH_DIR"
-cd "$SCRATCH_DIR"
-
+mkdir -p "$LOG_DIR" "$TMP_DIR" "$RES/COMPLETED_INFERENCE"
 exec > "$LOG_DIR/normalize_final.out" 2> "$LOG_DIR/normalize_final.err"
 
-cleanup() {
-    cp "$SCRATCH_DIR/completed_metadata.csv" "$RES/COMPLETED_INFERENCE/" 2>/dev/null || echo "csv file not found, skipping."
-    cp "$SCRATCH_DIR/completed_metadata.xlsx" "$RES/COMPLETED_INFERENCE/" 2>/dev/null || echo "xlsx file not found, skipping."
-    cp "$SCRATCH_DIR/completed_metadata.parquet" "$RES/COMPLETED_INFERENCE/" 2>/dev/null || echo "parquet file not found, skipping."
-    cp "$SCRATCH_DIR/completed_metadata.json" "$RES/COMPLETED_INFERENCE/" 2>/dev/null || echo "json file not found, skipping."
-    cp "$SCRATCH_DIR/completed_metadata.tsv" "$RES/COMPLETED_INFERENCE/" 2>/dev/null || echo "tsv file not found, skipping."
-    cp "$SCRATCH_DIR/completed_metadata.feather" "$RES/COMPLETED_INFERENCE/" 2>/dev/null || echo "feather file not found, skipping."
-    cp "$SCRATCH_DIR/nll_inference.csv" "$RES/COMPLETED_INFERENCE/MODEL_CONFIDENCE" 2>/dev/null || echo "nll file not found, skipping."
-    cp "$SCRATCH_DIR/ppl_inference.csv" "$RES/COMPLETED_INFERENCE/MODEL_CONFIDENCE" 2>/dev/null || echo "ppl file not found, skipping."
-    cp "$SCRATCH_DIR/STEP4_1.flag" "$TMP_DIR/" 2>/dev/null || echo "Flag not found, skipping."
-    echo "End date: $(date)"
-    rm -rf "$SCRATCH_DIR"
-}
-trap cleanup EXIT
+source "$ENV_REQUIREMENT/bin/activate"
+WORK_DIR=${NODE_WORK_PATH:-$TMP_DIR}
+mkdir -p "$WORK_DIR"
+WORK_DIR=$(cd "$WORK_DIR" && pwd)
+SCRATCH_DIR=$(mktemp -d "$WORK_DIR/normalize_final.${PBS_JOBID:-${SLURM_JOB_ID:-local}}.XXXXX")
+trap 'rm -rf -- "$SCRATCH_DIR"' EXIT
+cd "$SCRATCH_DIR"
+rm -f "$TMP_DIR/STEP4_1.flag"
 
-cp "$TMP_DIR/database_metadata_curated.csv" "$SCRATCH_DIR/"
-cp -r "$RES/COMPLETED_INFERENCE/METADATA_LLM_INFERENCE" "$SCRATCH_DIR/"
-cp "$METAPPUCCINO/data/CELLOSAURUS_CLEAN.csv" "$SCRATCH_DIR/"
-cp "$METAPPUCCINO/data/DOT_TABLE_CLEAN.csv" "$SCRATCH_DIR/"
-cp "$METAPPUCCINO/data/UBERON_TABLE_CLEAN.csv" "$SCRATCH_DIR/"
-cp "$METAPPUCCINO/scripts/normalize_graph/norm_complete.py" "$SCRATCH_DIR/"
-cp "$RES/ORIGINAL_METADATA/metadata_sra_summarized.txt" "$SCRATCH_DIR/"
+cp "$TMP_DIR/database_metadata_curated.csv" .
+cp -r "$RES/COMPLETED_INFERENCE/METADATA_LLM_INFERENCE" .
+cp "$METAPPUCCINO/scripts/normalize_graph/norm_complete.py" .
+cp "$METAPPUCCINO/scripts/normalize_graph/confidence_score.py" .
+
 
 echo "Start $(date)"
 
 PY_VERBOSE=()
-VERBOSE_UP=$(printf '%s' "${VERBOSE:-}" | tr '[:lower:]' '[:upper:]')
-if [[ "$VERBOSE_UP" = "TRUE" ]]; then
-  PY_VERBOSE+=(--verbose)
+if [[ "${VERBOSE^^}" == TRUE ]]; then
+    PY_VERBOSE+=(--verbose)
 fi
 
-PY_WITHOUT_CELLOSAURUS=()
-WITHOUT_CELLOSAURUS_UP=$(printf '%s' "${WITHOUT_CELLOSAURUS:-}" | tr '[:lower:]' '[:upper:]')
-if [[ "$WITHOUT_CELLOSAURUS_UP" = "TRUE" ]]; then
-  PY_WITHOUT_CELLOSAURUS+=(--without_cellosaurus)
+if [[ "${WITHOUT_CELLOSAURUS^^}" == TRUE ]]; then
+    echo "norm_complete.py requires Cellosaurus for normalization." >&2
+    exit 2
 fi
 
-python3 -u norm_complete.py --base_path "$SCRATCH_DIR" "${PY_VERBOSE[@]}" "${PY_WITHOUT_CELLOSAURUS[@]}"
+RAW_FILE="$RES/ORIGINAL_METADATA/metadata_sra.txt"
+if [[ ! -f "$RAW_FILE" && -f "$RAW_FILE.gz" ]]; then RAW_FILE="$RAW_FILE.gz"; fi
+
+#cache ontology files across runs
+DATA_DIR="$METAPPUCCINO/data"
+REF_DIR="${REFERENCE_DIR:-$DATA_DIR/downloaded_references}"
+MANIFEST_OPTIONS=()
+if [[ -n "${REFERENCE_MANIFEST:-}" ]]; then
+    MANIFEST_OPTIONS+=(--reference-manifest "$REFERENCE_MANIFEST")
+fi
+RULES="$DATA_DIR/metappuccino_confidence_rules.json"
+
+python3 -u norm_complete.py --base_path "$SCRATCH_DIR" --raw "$RAW_FILE" \
+    --reference-dir "$REF_DIR" "${MANIFEST_OPTIONS[@]}" \
+    --manual-dir "$DATA_DIR/manual_annot_dicts" "${PY_VERBOSE[@]}"
+
+UBERON="$REF_DIR/uberon-basic.obo"
+if [[ -f "$REF_DIR/uberon.obo" ]]; then UBERON="$REF_DIR/uberon.obo"; fi
+SCORE_OPTIONS=()
+if [[ -f "$REF_DIR/hancestro.obo" ]]; then SCORE_OPTIONS+=(--hancestro "$REF_DIR/hancestro.obo"); fi
+
+python3 -u confidence_score.py \
+    --input "$SCRATCH_DIR/normalized_metadata.csv.gz" \
+    --output "$RES/COMPLETED_INFERENCE/complete_metadata.csv" \
+    --raw "$RAW_FILE" \
+    --rules "$RULES" \
+    --cache "$TMP_DIR/confidence_cache" \
+    --uberon "$UBERON" --doid "$REF_DIR/doid.obo" --doid-owl "$REF_DIR/doid.owl" \
+    --cl "$REF_DIR/cl.obo" --cellosaurus "$REF_DIR/cellosaurus.txt" "${SCORE_OPTIONS[@]}"
+
+touch "$TMP_DIR/STEP4_1.flag"
+echo "End $(date)"

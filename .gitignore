@@ -186,4 +186,4 @@ dist_sdist/
 metappuccino.egg-info/
 
 metappuccino*
-slurm-*
+slurm-*data/downloaded_references/

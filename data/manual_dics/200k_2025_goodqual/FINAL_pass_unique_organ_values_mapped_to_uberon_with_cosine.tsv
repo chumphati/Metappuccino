@@ -1,0 +1,2994 @@
+value	uberon_name	cosine_similarity
+(patient sample) brain tumor	brain	0.4019616
+/		0.31895283
+0.0000 uM		0.06128999
+0.000000 uM		0.012390787
+0.0052 uM		0.08745227
+0.005243 uM		0.1072948
+0.0131 uM		0.05416037
+0.013107 uM		0.0857302
+0.032768 uM		0.15624116
+0.0328 uM		0.13368964
+0.081920 uM		0.1223551
+0.204800 uM		0.03323119
+0.512000 uM		0.034263138
+1-month cortical organoid	cerebral cortex	0.29267788
+1.2800 uM		0.090451844
+1.280000 uM		0.07849028
+1231A3		0.14361762
+2-month cortical organoid	cerebral cortex	0.2289792
+20.0000 uM		0.002815281
+2021-7-30		0.16169874
+293T_ctrl	kidney	0.20190495
+2D culture		0.051096052
+2D, Organoids		0.11293045
+2D_HLC (2D hepatic like cells)	liver	0.46533215
+3.200000 uM		0.02238116
+33		0.3282413
+34		0.2719359
+35		0.22086747
+36		0.27777144
+37		0.2977079
+38		0.23916519
+39		0.1775036
+3D cerebral organoid	brain	0.32920918
+3D engineered CRC tissue	colon	0.19451723
+3D equivalent human skin	skin of body	0.50104004
+3D Neuromuscular coculture	skeletal muscle tissue;brain	0.34972018
+3D_HLC (3D hepatic like cells)	liver	0.501613
+40		0.10240436
+41		0.2254478
+42		0.24631229
+44		0.21859446
+47		0.25011876
+48		0.17564623
+49		0.17885703
+50		0.09977841
+51		0.19918093
+52		0.22379102
+58		0.20169878
+59		0.1643048
+66		0.20917396
+8.000000 uM		0.060220182
+83 cell line		0.1441599
+a human monocyte/macrophage cell line	blood	0.2936659
+a10_evt.1	embryo	0.15470687
+a10_evt.2	embryo	0.21790664
+a10_evt.3	embryo	0.10064917
+a10_evt.4	embryo	0.1409112
+a10_naive	embryo	0.10735001
+a10_naive.2	embryo	0.14280164
+a10_st.1	embryo	0.039988488
+a10_st.2	embryo	0.13045332
+a10_st.3	embryo	-0.008058688
+a10_st.4	embryo	0.03616237
+a10_tsc.1	embryo	0.10970241
+a10_tsc.2	embryo	0.18073615
+a10_tsc.3	embryo	0.057821214
+a10_tsc.4	embryo	0.106820434
+A375	skin of body	0.107387096
+A549 xenograft tumor	lung	0.28170502
+AAVS1_endo_prog	endoderm	0.339868
+AAVS1_meso_prog	mesoderm	0.35130355
+AAVS1_primed	embryo	0.1302145
+ABD adipose tissue	adipose tissue of abdominal region	0.7324251
+Abdominal biopsy	abdomen	0.54349285
+abdominal subcutaneous	skin of body	0.46611628
+abdominal subcutaneous adipose	adipose tissue of abdominal region;skin of body	0.859679
+Abdominal-T	abdomen	0.69954544
+abdominnal wall mass	abdomen	0.44352004
+Acites	ascitic fluid	0.57890946
+adenomatous prostate tissue	prostate gland	0.7418049
+adipise tissue	adipose tissue	0.84343207
+adipose	adipose tissue	0.9611456
+adipose derived	adipose tissue	0.86685973
+adipose tissues	adipose tissue	0.9564747
+adipose, imat	adipose tissue	0.6720906
+adipose, sq	subcutaneous adipose tissue	0.5782356
+adipose-derived mesenchymal stromal cells	adipose tissue	0.67136526
+Adjacent breast tissue	breast	0.65746
+adjacent endometriosis to clear cell ovarian carcinoma	ovary;endometrium;ear	0.4977451
+adjacent endometriosis to endometrioid ovarian carcinoma	ovary;endometrium	0.7561415
+adjacent myometrium of uterine niche	myometrium	0.81681
+Adjacent non-cancerous colon tissue	colon	0.56490344
+adjacent non-cancerous tissue		0.18850552
+Adjacent non-tumor tissue of OSCC	oral cavity	0.30883095
+Adjacent normal gastric tissue	stomach	0.5072414
+Adjacent normal mucosa		0.069518715
+Adjacent normal tissue of LSCC1	lung	0.25099874
+Adjacent normal tissue of LSCC10	lung	0.24544422
+Adjacent normal tissue of LSCC2	lung	0.23531893
+Adjacent normal tissue of LSCC3	lung	0.24337912
+Adjacent normal tissue of LSCC4	lung	0.24345843
+Adjacent normal tissue of LSCC5	lung	0.255519
+Adjacent normal tissue of LSCC6	lung	0.21679126
+Adjacent normal tissue of LSCC7	lung	0.23706223
+Adjacent normal tissue of LSCC8	lung	0.26322293
+Adjacent normal tissue of LSCC9	lung	0.2323752
+adjacent tumor tissue		0.206354
+Adolescent Human Peripheral Blood	blood	0.6257818
+Adrenal glands	kidney;adrenal gland	0.7532493
+adrenal medullary tumor	kidney;adrenal medulla	0.72895575
+Adrenal Tumor	kidney;adrenal gland	0.70407957
+adrenocortical tumor	cerebral cortex	0.21717548
+adult bone marrow	bone marrow	0.79456997
+Adult Kidney_Nephrectomy	kidney	0.49224913
+adult liver tissue	liver	0.5917379
+adult skin (leg)	skin of body	0.48333138
+adult skin (leg) fibroblasts	skin of body	0.40581197
+Adult_Adrenal	kidney;adrenal gland	0.6502621
+Adult_Testis	testis	0.62359
+AF tissue		0.23743373
+AG07657 iPSC	embryo	0.12945536
+aganglionic of Hirschsprung's disease (HSCR)	blood	0.037332788
+AGS cells	stomach	0.18560588
+Airway	bronchus	0.6008647
+airway epithelial cells	bronchus	0.5355721
+Airway organ tissue equivalent	bronchus	0.362354
+AL foamy		0.047195245
+AL foamy_NAWM	cerebral hemisphere white matter	0.092958756
+AL ram-amo		0.13583972
+AL ram-amo_NAWM	cerebral hemisphere white matter	0.039380163
+ALL	blood	0.18013233
+Alveolar basal epithelium	alveolus of lung	0.5865879
+ameloblastoma, conventional	oral cavity	0.37813935
+Amniotic fluid cells	amniotic fluid	0.93278164
+amniotic membrane	amnion	0.8329468
+Ampulla of Vater tumor tissue	hepatopancreatic ampulla	0.5068727
+anaplastic carcinoma of the thy roid gland	thyroid gland	0.675668
+angiomyolipoma	kidney	0.09802702
+Ankle Synovium	synovial membrane of synovial joint	0.6818715
+Antrum	pyloric antrum	0.669449
+aortic smooth muscle cell	aorta smooth muscle tissue	0.9098308
+apheresis	blood	0.3779296
+Apheresis buffy coat	blood	0.4658195
+Apheresis Material	blood	0.39034185
+aqueous humor of eyeball	aqueous humor of eyeball	0.9999999
+Arc region		0.16306397
+Arrest 1 cell		0.020069696
+Arrest 8 cell		0.08542229
+arteriole	arteriole	1.0
+articular capsule	articular capsule	1.0
+Ascending_aorta_adventitia	heart	0.23290549
+Ascites from Uterine cancer patient	uterus;ascitic fluid	0.7185503
+AsPC-1 tumor	pancreas	0.28433445
+astrocyte	brain	0.398625
+astrocytes	brain	0.35030302
+ATCC database		0.11747003
+ATRT	brain	0.2610091
+atypical adenomatous hyperplasia		0.056383267
+atypical endometriosis	endometrium	0.7259135
+auricular cartilage graft	cartilage tissue	0.6771075
+autologous CAR T cells manufactured from PBMCs obtained from leukapheresis	blood	0.23797707
+AVF	vein	0.265194
+B Cells	blood	0.3265451
+B type Adipocytes	adipose tissue	0.64828086
+B-ALL cell line	blood	0.3119823
+B-Lymphocyte	blood	0.36085212
+Barrett's Esophagus	esophagus	0.7347252
+Basal epithelial		0.08871835
+basipterygium element	basipterygium element;conjunctiva	0.814775
+benign EOC tumor	ovary	0.25857922
+Beta cells	islet of Langerhans	0.3619682
+bile duct1	bile duct	0.8232045
+bile duct10	bile duct	0.7119267
+bile duct11	bile duct	0.8196207
+bile duct12	bile duct	0.8345839
+bile duct2	bile duct	0.8010094
+bile duct3	bile duct	0.7730041
+bile duct4	bile duct	0.83540094
+bile duct5	bile duct	0.7830553
+bile duct6	bile duct	0.7766038
+bile duct7	bile duct	0.7734674
+bile duct8	bile duct	0.7728814
+bile duct9	bile duct	0.7531167
+bile ducts	bile duct	0.9604268
+Biliary epithelia	bile duct	0.7693144
+Biliary tract cancer	biliary tree	0.65586126
+Biopsy		0.23689124
+biopsy of HCC	liver	0.20437399
+Biopsy,_distal_eso	esophagus	0.32913443
+Biopsy,_prox._eso	esophagus	0.32455254
+Biopsy-derived tumor sample		0.11375506
+Black hair focilles	hair follicle	0.5216163
+Bladder Carcinoma	urinary bladder	0.61101484
+Bladder epithelial cells	urinary bladder	0.71141046
+bladder metastasis	urinary bladder	0.526077
+Bladder, squamous cell carcinoma	urinary bladder	0.5682251
+Bladder, urothelial carcinoma	urinary bladder	0.7270732
+bladder1	urinary bladder	0.64923066
+bladder2	urinary bladder	0.68356663
+bladder3	urinary bladder	0.63711417
+bladder4	urinary bladder	0.6156662
+bladder5	urinary bladder	0.50557137
+blastocyst stage	blastocyst	0.9608607
+Blastocyst, inner cell mass	inner cell mass	0.6370712
+blastocystis	blastocyst	0.8896605
+BLCA	urinary bladder	0.1467108
+BLCA PDX	urinary bladder	0.13827439
+BLCA PDX after tumor regrowth	urinary bladder	0.11780937
+BLCLs	blood	0.25247625
+Blond		0.10882238
+Blood (B-lympocyte)	blood	0.58767545
+Blood (Bone marrow)	bone marrow;blood	0.88734263
+Blood (NK cells)	blood	0.49346292
+Blood (PBMC)	blood	0.639506
+Blood (white blood cells)	blood	0.6669896
+Blood (Whole)	blood	0.7974005
+Blood - PBMCs	blood	0.5370353
+Blood after treatment	blood	0.6875897
+Blood and Tonsils	lymph node;blood	0.47359666
+Blood before treatment	blood	0.68336034
+Blood CD4+T cells	blood	0.40787894
+Blood Cells	blood	0.80674285
+blood cord	umbilical cord blood	0.8052907
+Blood from healthy donor	blood	0.51856697
+Blood sample of a healthy person	blood	0.46628648
+Blood Samples	blood	0.86523503
+blood(PBMC)	blood	0.639506
+blood, bone marrow, spleen	bone marrow;spleen;blood	0.9178904
+Blood, PBMC	blood	0.549563
+blood, peripheral leukocytes	blood	0.6587155
+Blood-derived	blood	0.73411477
+blood/pbmc	blood	0.5620378
+blood1	blood	0.69732445
+blood2	blood	0.7170303
+Blood_1	blood	0.6881428
+Blood_2	blood	0.6420397
+Blood_3	blood	0.60717034
+bloood	blood	0.25135937
+BMP4 treated hEST H1, Differentiated iPSC 32F, iPSC 32F parental		0.17039183
+body of stomach	body of stomach	1.0
+Bone (femur)	femur	0.8538867
+Bone marrow adipose tissue	bone marrow;adipose tissue	0.9176197
+Bone Marrow aspirate	bone marrow	0.7846619
+Bone marrow cells	bone marrow	0.9155142
+Bone Marrow derived	bone marrow	0.887153
+bone marrow exosome	bone marrow	0.69519794
+bone marrow from male donnor	bone marrow	0.54197025
+Bone Marrow MNC	bone marrow;blood	0.66982627
+Bone marrow, CD138 purified Plasmacells	blood;bone marrow	0.668403
+bone marrow_1	bone marrow	0.86949915
+bone marrow_10	bone marrow	0.66047895
+bone marrow_11	bone marrow	0.7415345
+bone marrow_12	bone marrow	0.7361753
+bone marrow_13	bone marrow	0.75597334
+bone marrow_14	bone marrow	0.7159854
+bone marrow_15	bone marrow	0.70149434
+bone marrow_16	bone marrow	0.6942883
+bone marrow_17	bone marrow	0.7005333
+bone marrow_18	bone marrow	0.67732924
+bone marrow_19	bone marrow	0.67603564
+bone marrow_2	bone marrow	0.8018255
+bone marrow_20	bone marrow	0.58088195
+bone marrow_21	bone marrow	0.6181674
+bone marrow_22	bone marrow	0.6489059
+bone marrow_23	bone marrow	0.64983964
+bone marrow_24	bone marrow	0.6516339
+bone marrow_25	bone marrow	0.6631968
+bone marrow_26	bone marrow	0.6666972
+bone marrow_27	bone marrow	0.6726187
+bone marrow_28	bone marrow	0.72454137
+bone marrow_29	bone marrow	0.7486179
+bone marrow_3	bone marrow	0.789079
+bone marrow_30	bone marrow	0.7017078
+bone marrow_31	bone marrow	0.8100294
+bone marrow_32	bone marrow	0.7570831
+bone marrow_33	bone marrow	0.7728496
+bone marrow_34	bone marrow	0.751019
+bone marrow_35	bone marrow	0.67449176
+bone marrow_36	bone marrow	0.7012046
+bone marrow_37	bone marrow	0.71186393
+bone marrow_38	bone marrow	0.7547563
+bone marrow_39	bone marrow	0.7413316
+bone marrow_4	bone marrow	0.7444882
+bone marrow_40	bone marrow	0.68929183
+bone marrow_41	bone marrow	0.75284564
+bone marrow_42	bone marrow	0.71201587
+bone marrow_43	bone marrow	0.74383533
+bone marrow_44	bone marrow	0.7674731
+bone marrow_45	bone marrow	0.71602714
+bone marrow_46	bone marrow	0.71138644
+bone marrow_47	bone marrow	0.73068684
+bone marrow_48	bone marrow	0.7010019
+bone marrow_49	bone marrow	0.7382281
+bone marrow_5	bone marrow	0.7003856
+bone marrow_51	bone marrow	0.73508954
+bone marrow_52	bone marrow	0.73280454
+bone marrow_53	bone marrow	0.7587452
+bone marrow_54	bone marrow	0.721591
+bone marrow_55	bone marrow	0.6933466
+bone marrow_56	bone marrow	0.74679804
+bone marrow_57	bone marrow	0.6776205
+bone marrow_58	bone marrow	0.69365674
+bone marrow_59	bone marrow	0.74187315
+bone marrow_6	bone marrow	0.70542306
+bone marrow_60	bone marrow	0.60037386
+bone marrow_61	bone marrow	0.7510905
+bone marrow_62	bone marrow	0.73525476
+bone marrow_63	bone marrow	0.71939236
+bone marrow_64	bone marrow	0.7160042
+bone marrow_65	bone marrow	0.7160113
+bone marrow_66	bone marrow	0.7268621
+bone marrow_67	bone marrow	0.69879174
+bone marrow_68	bone marrow	0.72134745
+bone marrow_69	bone marrow	0.7637308
+bone marrow_7	bone marrow	0.6661606
+bone marrow_70	bone marrow	0.68568164
+bone marrow_71	bone marrow	0.77320606
+bone marrow_72	bone marrow	0.69509226
+bone marrow_73	bone marrow	0.79158217
+bone marrow_74	bone marrow	0.7407955
+bone marrow_75	bone marrow	0.72254217
+bone marrow_76	bone marrow	0.7344246
+bone marrow_77	bone marrow	0.7460139
+bone marrow_78	bone marrow	0.7662124
+bone marrow_79	bone marrow	0.744735
+bone marrow_8	bone marrow	0.72494197
+bone marrow_80	bone marrow	0.6971756
+bone marrow_81	bone marrow	0.79805684
+bone marrow_82	bone marrow	0.79911673
+bone marrow_83	bone marrow	0.7850642
+bone marrow_84	bone marrow	0.77890193
+bone marrow_85	bone marrow	0.76622903
+bone marrow_86	bone marrow	0.7111732
+bone marrow_87	bone marrow	0.7203117
+bone marrow_88	bone marrow	0.7769036
+bone marrow_89	bone marrow	0.7553321
+bone marrow_9	bone marrow	0.74010175
+bone marrow_90	bone marrow	0.6695703
+bone marrow_91	bone marrow	0.7307318
+Bone. Marrow	bone marrow	0.8944749
+Bone; Marrow	bone marrow	0.8172323
+Bone; Osteosarcoma	bone tissue	0.66179144
+bone_marrow	bone marrow	0.9021118
+Bonemarrow	bone marrow;bone tissue	0.605061
+bony vertebral centrum	bony vertebral centrum	1.0
+borderline EOC tumor	ovary	0.287084
+brain (dACC)	brain	0.5603342
+Brain (temporal cortex)	cerebral cortex;oral cavity	0.49336648
+brain assembloid	brain	0.43618557
+brain glioma	brain	0.43174416
+Brain graft	brain	0.49734145
+brain microvasculature	brain	0.49312353
+brain organiods	brain	0.5172341
+Brain organoid	brain	0.44601253
+Brain Organoids	brain	0.38527492
+brain tissue	brain	0.71252394
+Brain Total	brain	0.60288286
+brain tumor	brain	0.5458682
+Brain V2	brain	0.5802871
+Brain with AAVs	brain	0.51052254
+Brain, Cerebral Cortex	cerebral cortex	0.84806514
+Brain, Insula	cerebral cortex	0.4305959
+Brain, Occipital Pole	cerebral cortex	0.4821478
+Brain, Parietal Lobe	cerebral cortex	0.49857974
+Brain, Postcentral Gyrus	cerebral cortex	0.53325045
+Brain, Temporal Lobe	cerebral cortex;oral cavity	0.45435515
+brain/gliom	brain	0.53093505
+brain/mesencephalon	midbrain	0.5810412
+brain_organoid	brain	0.47469243
+Brainstem (pons)	brainstem	0.825579
+Brainstem-1	brainstem	0.77985466
+Brainstem-10	brainstem	0.62487555
+Brainstem-11	brainstem	0.6696607
+Brainstem-12	brainstem	0.61107373
+Brainstem-13	brainstem	0.61857843
+Brainstem-14	brainstem	0.5928224
+Brainstem-15	brainstem	0.59248626
+Brainstem-16	brainstem	0.571934
+Brainstem-17	brainstem	0.62829536
+Brainstem-18	brainstem	0.5545883
+Brainstem-2	brainstem	0.7413236
+Brainstem-3	brainstem	0.662123
+Brainstem-4	brainstem	0.6106217
+Brainstem-5	brainstem	0.6563165
+Brainstem-6	brainstem	0.64755327
+Brainstem-7	brainstem	0.58498627
+Brainstem-9	brainstem	0.6802
+BRCA sample ID:428258, belong to Luminal B subtype	breast	0.14482485
+BRCA sample ID:429752, belong to Luminal A subtype	breast	0.117262006
+BRCA sample ID:430223, belong to TNBC subtype	breast	0.07734984
+BRCA sample ID:430299, belong to TNBC subtype	breast	0.11061552
+BRCA sample ID:431003, belong to TNBC subtype	breast	0.15538143
+BRCA sample ID:440601, belong to TNBC subtype	breast	0.098659776
+BRCA sample ID:440634, belong to HER-2 subtype	breast	0.21331231
+BRCA sample ID:440796, belong to HER-2 subtype	breast	0.19491997
+Breast (mammary gland) – metastatic site: pleural effusion	pleural effusion;lung;breast	0.80547285
+Breast (normal)	breast	0.5981217
+Breast (TNBC)	breast	0.6064323
+Breast and prostate cancer cell lines	prostate gland;breast	0.58184814
+breast cancer brain metastasis	brain;breast	0.6003793
+breast cancer cell line	breast	0.5429655
+Breast cancer cells	breast	0.61086494
+breast cancer cells1	breast	0.57403076
+breast cancer cells2	breast	0.55471385
+breast cancer cells3	breast	0.5498683
+Breast cancer ductal carcinoma	breast	0.5037418
+Breast cancer FFPE	breast	0.55398965
+Breast Cancer Patient Derived Mouse Xenograft	breast	0.33338696
+Breast cancer tissue FFPE	breast	0.55083835
+Breast carcinoma PDX mouse model	breast	0.32424596
+breast cell	breast	0.75805175
+breast cells	breast	0.7339057
+breast epithelial cell	breast	0.56105995
+Breast invasive carcinoma vertebral metastases	vertebra;breast	0.64493024
+Breast non cancer tissue	breast	0.41379595
+breast organoid	breast	0.57918566
+Breast tissue	breast	0.77768266
+breast tumor	breast	0.7076977
+breast tumor, commercial cell line	breast	0.48744065
+breast tumor, commercial cell line AND lung, primary cell line	lung;breast	0.5749219
+Breast tumor-derived	breast	0.5609914
+Breast Tumour	breast	0.7122183
+Breast, derived from metastatic pleural effusion	pleural effusion;lung;breast	0.7794156
+breast, lung, melanoma	lung;breast	0.57213604
+breast, mamary gland	breast	0.6059922
+breast/mammary gland	thoracic mammary gland;breast	0.8029291
+breast2	breast	0.7284082
+breast4	breast	0.61564034
+breast6	breast	0.6034159
+breast8	breast	0.5893061
+Breast; Duct; Mammary gland; derived from an invasive ductal carcinoma with no lymph node metastases	lymph node;breast	0.5712961
+breastmilk	mammary gland	0.42390376
+Bronchial Brush	bronchus	0.71695775
+bronchial smooth muscle	bronchus smooth muscle	0.9522854
+bronchial/tracheal	bronchus	0.7606833
+bronchials	bronchus	0.851613
+Broncho brushing tissue	bronchus	0.6905493
+Bronchoalveolar cells	lung	0.4926362
+bronchoalveolar lavage (BAL)	lung	0.38963228
+Bronchoalveolar Lavage Fluid	lung	0.4849636
+bronchopulmonary lymph node	bronchopulmonary lymph node	1.0
+bronchus smooth muscle	bronchus smooth muscle	1.0000001
+BTC	bile duct	0.21441327
+Buccal biopsy	mouth mucosa	0.51797986
+bulb of aorta	bulb of aorta	1.0000002
+Bulk PBMC	blood	0.273726
+C type Adipocytes	adipose tissue	0.5798915
+C4		0.26889122
+C5		0.2618974
+C6		0.27777132
+C7		0.29026312
+C8		0.27250266
+CA		0.19676884
+Cal27, siControl 1	oral cavity	0.19792192
+Cal27, siControl 2	oral cavity	0.14012475
+Cal27, siControl 3	oral cavity	0.17246333
+Cal27, siHMGA1 1	oral cavity	0.22189674
+Cal27, siHMGA1 2	oral cavity	0.16898122
+Cal27, siHMGA1 3	oral cavity	0.19120885
+Cal51	breast	0.17054033
+calu3	lung	0.20506011
+Cancer cell		0.12144273
+Cancer lymph node	lymph node	0.86000824
+cancer tissue		0.12183757
+cancer-free ovarian tissue	ovary	0.5120015
+CAR Macrophages	blood	0.10153683
+CAR Product	blood	0.028971136
+carboplatin resistance retinoblastoma cell line	eye	0.15058929
+Carcinoma		0.15875618
+Cardia	cardia of stomach	0.6771315
+cardia stomach	cardia of stomach	0.94532126
+cardiac	cardia of stomach;heart	0.5518366
+cardiac myxoma	cardia of stomach;heart	0.3297481
+cardiac ventricle	cardiac ventricle	0.99999994
+carotid	common carotid artery plus branches	0.7853026
+carotid atherosclerosis plaque	common carotid artery plus branches	0.58095056
+carotid plaque	common carotid artery plus branches	0.5872308
+cartilage	cartilage tissue	0.9668332
+Cartilage (non-OA)	cartilage tissue	0.6129458
+Cartilage (OA)	cartilage tissue	0.8280819
+Cartilage tissue of knee joint	cartilage tissue	0.8607055
+cartilage/bone	bone tissue;cartilage tissue	0.84349096
+Caudal halves of microfluidic neural tube-like structures	neural tube	0.518293
+CC		0.12663521
+CCA Tumor	bile duct	0.026677968
+CD 133+ hematopoietic stem cells	blood	0.39009076
+CD14+ Monocytes of Peripheral blood	blood	0.44610947
+CD3 T cells	blood	0.19730291
+CD34+ human umbilical cord blood cells	blood;umbilical cord blood	0.82811147
+CD4+T cell	blood	0.31066936
+CD45+ cells	blood	0.28731346
+CD71+ cells	blood	0.11199073
+CD8 positive T cells	blood	0.22903061
+Cecum-T	caecum	0.7800264
+Cell culture		0.11371261
+cell from Heart valve	cardiac valve	0.6962821
+cell line xenograft tissue		0.13271588
+cell line, PDX		0.10109797
+cell lines		0.13835546
+Cell lysates		0.015873976
+cell mixture		0.13283749
+Cell-culture		0.11000337
+cell1		0.16229516
+cell10		0.074665345
+cell11		0.22675063
+cell12		0.18500061
+cell2		0.22654045
+cell3		0.18226448
+cell4		0.1920997
+cell5		0.23749642
+cell6		0.25548297
+cell7		0.24839106
+cell8		0.2363354
+cell9		0.20807986
+Cells are commercialized		0.058660157
+cells from bronchoalveolar lavage	lung	0.45993727
+Cells from nasal turbinates	inferior nasal concha	0.49389863
+cells from synovial fluid	synovial fluid	0.90236855
+Cells from Synovial membrane	synovial membrane of synovial joint	0.86992025
+cells1		0.18561046
+cells10		0.0916117
+cells2		0.24747175
+cells3		0.18737142
+cells4		0.21182033
+cells5		0.2427392
+cells6		0.27412188
+cells7		0.2678984
+cells8		0.26139975
+cells9		0.2516957
+cellular		0.2546098
+central oculomotor nucleus	central oculomotor nucleus	1.0
+cerebellum (fetal)	cerebellum	0.79431593
+Cerebellum-1	cerebellum	0.82273614
+Cerebellum-10	cerebellum	0.5730797
+Cerebellum-11	cerebellum	0.64286315
+Cerebellum-12	cerebellum	0.54184985
+Cerebellum-13	cerebellum	0.60647565
+Cerebellum-14	cerebellum	0.5891749
+Cerebellum-15	cerebellum	0.5612628
+Cerebellum-16	cerebellum	0.57785225
+Cerebellum-17	cerebellum	0.7004195
+Cerebellum-18	cerebellum	0.5568662
+Cerebellum-2	cerebellum	0.8026883
+Cerebellum-3	cerebellum	0.7383757
+Cerebellum-4	cerebellum	0.6652554
+Cerebellum-5	cerebellum	0.59275204
+Cerebellum-6	cerebellum	0.6995556
+Cerebellum-7	cerebellum	0.676134
+Cerebellum-8	cerebellum	0.52324563
+Cerebellum-9	cerebellum	0.60818744
+Cerebral cavernous malformation	brain	0.31865692
+cerebral microvasculature	brain	0.40499595
+cerebral organoid and tumor sphere	brain	0.3328935
+cerebral organoid derived from human induced pluripotent stem cells (hiPSCs)	brain	0.22496721
+cerebral organoids	brain	0.3198635
+cerebral organois	brain	0.4204165
+Cervial cancer	uterine cervix	0.45056364
+cervical	uterine cervix	0.539445
+cervical cancer	uterine cervix	0.68206936
+Cervical cancer cell line	uterine cervix	0.6141075
+cervical cancer surgical speciman	uterine cervix	0.38426894
+Cervical carcinoma	uterine cervix	0.65008944
+cervical ERMS	uterine cervix	0.43141723
+cervical squamo-columnar junction	cervical squamo-columnar junction	0.99999994
+cervical1	uterine cervix	0.49660492
+cervical2	uterine cervix	0.40775165
+cervical3	uterine cervix	0.47671118
+cervical4	uterine cervix	0.49579182
+cervical5	uterine cervix	0.4357292
+cervical6	uterine cervix	0.36936986
+Cervix tissue	cervix epithelium	0.8875494
+cervix1	cervix epithelium	0.75922287
+cervix10	cervix epithelium	0.6596177
+cervix11	cervix epithelium	0.7023392
+cervix12	cervix epithelium	0.686636
+cervix13	cervix epithelium	0.6798921
+cervix14	cervix epithelium	0.685487
+cervix15	cervix epithelium	0.7321378
+cervix16	cervix epithelium	0.6871714
+cervix2	cervix epithelium	0.7178323
+cervix3	cervix epithelium	0.6673726
+cervix4	cervix epithelium	0.6585817
+cervix5	cervix epithelium	0.61187136
+cervix6	cervix epithelium	0.6322984
+cervix7	cervix epithelium	0.7378164
+cervix8	cervix epithelium	0.6952424
+cervix9	cervix epithelium	0.67568654
+Cervix; Uterus	uterus;uterine cervix	0.97043866
+CESC	uterine cervix	0.3298346
+cholangiocarcinoma PDO	bile duct	0.4509994
+Cholangiocarcinoma Tumor	bile duct	0.4800062
+Cholangiocytes	bile duct	0.61446744
+chondrocyte	cartilage tissue	0.6669502
+chorioamniondecidua	decidua;amnion;chorion membrane	0.7206065
+choroid	optic choroid	0.87938195
+Chromophobe renal cell carcinoma	kidney	0.3697373
+Chronic lymphocytic leukemia (CLL) B cells	blood	0.25728026
+cingulate cortex	cingulate cortex	1.0000001
+circulating blood	blood	0.8213476
+circumcised Skin	skin of body	0.55694103
+cisplatin-resistant xenograft model of human bladder cancer	urinary bladder	0.41315213
+classical monocytes from stimulated PBMCs	blood	0.28747693
+clear cell ovarian carcinoma	ovary;ear	0.36901534
+clear cell RCC tumor	kidney;ear	0.29068297
+Clear cell renal cell carcinoma	kidney;ear	0.30077547
+CLL	blood	0.20045501
+clone isolated from brain metastasis	brain	0.2794431
+CNSTB brain tissue	central nervous system	0.4309481
+cochlear organoids	cochlea	0.7400179
+Collecting duct carcinoma	collecting duct of renal tubule	0.7094328
+collecting duct of renal tubule	collecting duct of renal tubule	1.0
+collection of basal ganglia	collection of basal ganglia	1.0000001
+Colon adenocarcinoma	colon	0.68827254
+Colon adenocarcinoma tissue	colon	0.65591
+colon and rectum	rectum;colon	0.9015908
+colon biopsy	colon	0.75121224
+Colon Cancer and Colon Normal Adjacent	colon	0.69962585
+Colon cancer cell line	colon	0.65130866
+colon cancer cell line derived	colon	0.5973708
+Colon cancer cell lines	colon	0.6015345
+Colon cancer paracancerous tissue	colon	0.584769
+Colon cancer tissue	colon	0.72570026
+colon cancer TNM4	colon	0.5178921
+Colon cancer, epithelial	colon	0.6864681
+Colon carcinoma cell line	colon	0.61936533
+Colon Normal Adjacent	colon	0.698472
+Colon Tissue	colon	0.8489979
+colon tissue sample	colon	0.7696383
+colon tumor	colon	0.78634083
+colon tumor deposits	colon	0.7267659
+colon, ascending	ascending colon	0.93160474
+colon, sigmoid	sigmoid colon	0.935086
+colon, transverse	transverse colon	0.9332312
+Colon-T	colon	0.8182452
+colonic organoids	colon	0.5854453
+colonoids	colon;small intestine	0.59447235
+Colorectal	rectum;colon	0.6972354
+colorectal adenocarcinoma	rectum;colon	0.5942276
+colorectal adenoma1	rectum;colon	0.5344536
+colorectal adenoma10	rectum;colon	0.49579018
+colorectal adenoma11	rectum;colon	0.54000914
+colorectal adenoma2	rectum;colon	0.5099306
+colorectal adenoma3	rectum;colon	0.4944616
+colorectal adenoma4	rectum;colon	0.5979635
+colorectal adenoma5	rectum;colon	0.55692136
+colorectal adenoma6	rectum;colon	0.50242233
+colorectal adenoma7	rectum;colon	0.55870014
+colorectal adenoma8	rectum;colon	0.53989494
+colorectal adenoma9	rectum;colon	0.4715857
+colorectal cancer (CRC) specimen	rectum;colon	0.48120952
+Colorectal cancer cell line HCT116,	rectum;colon	0.41794485
+Colorectal cancer cells (LoVo, HCT8)	rectum;colon	0.3939849
+Colorectal cancer Patient derived tumoroids	rectum;colon	0.37504876
+colorectal cancer tissue	rectum;colon	0.5638796
+colorectal lymph nodes tissue (formalin-fixed paraffin-embedded)	lymph node;rectum;colon	0.6077496
+colorectal nontumor tissue	rectum;colon	0.45334595
+Colorectal Normal Mucosa	colorectal mucosa	0.8486888
+colorectal specimens	rectum;colon	0.6451174
+Colorectal tissue	rectum;colon	0.6808054
+colorectal tissues	rectum;colon	0.67195207
+colorectal tumor tissue (PDX)	rectum;colon	0.38940445
+colorectal tumor1	rectum;colon	0.5365948
+colorectal tumor10	rectum;colon	0.471427
+colorectal tumor11	rectum;colon	0.53128237
+colorectal tumor2	rectum;colon	0.50932807
+colorectal tumor3	rectum;colon	0.5167054
+colorectal tumor4	rectum;colon	0.59251034
+colorectal tumor5	rectum;colon	0.5620738
+colorectal tumor6	rectum;colon	0.4946653
+colorectal tumor7	rectum;colon	0.54015785
+colorectal tumor8	rectum;colon	0.54408205
+colorectal tumor9	rectum;colon	0.48665446
+Colorectal Tumoroid	rectum;colon	0.5592883
+Colorectal Tumoroid - hepatic metastasis	rectum;colon;liver	0.4515074
+colorectalcancertissue	rectum;colon	0.49463373
+colorectum cancer	colorectum	0.84265697
+Commercial cell line		0.10176234
+Complete hydatidiform mole	placenta	0.241023
+Connective tissue (skin)	skin of body	0.6486733
+control bone	bone tissue	0.68871045
+control lung	lung	0.66812843
+Control RGC axon		0.17337272
+Control RGC soma		0.040673833
+Control RNA sample		0.1697709
+Control skin	skin of body	0.4893037
+Control urinary cell	urinary bladder	0.6645102
+Control1		0.2100513
+Control2		0.24400581
+Control3		0.24423544
+Cord Blood Derived Cell Line	blood;umbilical cord blood	0.6917178
+Cord blood hematopoietic stem cells	umbilical cord blood	0.61856824
+Cord blood-derived	umbilical cord blood	0.7981254
+cord-blood	umbilical cord blood;blood	0.88280386
+cord_blood_1	umbilical cord blood	0.73634344
+cord_blood_2	umbilical cord blood	0.685187
+cord_blood_3	umbilical cord blood	0.63018143
+cord_blood_4	umbilical cord blood	0.6705349
+cord_blood_5	umbilical cord blood	0.6152525
+cord_blood_6	umbilical cord blood	0.64216256
+cornea/limbus	corneo-scleral junction	0.6537259
+cornea/limbus-132	corneo-scleral junction	0.555698
+cornea/limbus-16160	corneo-scleral junction	0.5070782
+cornea/limbus-954	corneo-scleral junction	0.47291678
+corneal endothelial cells culture	cornea	0.6139271
+corneal endothelial layer1	cornea	0.62765324
+corneal endothelial layer2	cornea	0.6166335
+corneal endothelial layer3	cornea	0.56700486
+corneal endothelial layer4	cornea	0.6424987
+corneal endothelial layer5	cornea	0.52197325
+corneal endothelial layer6	cornea	0.615915
+Corneal epithelial cell line	cornea	0.65865993
+Coronary and pulmonary arteries	lung;pulmonary artery	0.5997529
+coronary arteries	coronary artery	0.8823369
+corresponding adjacent tissues		0.23963071
+Cortex-1	cortex	0.80174196
+Cortex-10	cortex	0.5510542
+Cortex-11	cortex	0.6073243
+Cortex-12	cortex	0.54792655
+Cortex-13	cortex	0.58566314
+Cortex-14	cortex	0.5301207
+Cortex-15	cortex	0.53990895
+Cortex-16	cortex	0.588039
+Cortex-17	cortex	0.6479312
+Cortex-18	cortex	0.55295175
+Cortex-2	cortex	0.7770189
+Cortex-3	cortex	0.71762425
+Cortex-4	cortex	0.7056329
+Cortex-5	cortex	0.60213614
+Cortex-6	cortex	0.6027425
+Cortex-7	cortex	0.57379407
+Cortex-8	cortex	0.59289646
+Cortex10_1	cerebral cortex	0.55330133
+Cortex11_1	cerebral cortex	0.5845937
+Cortex12_1	cerebral cortex	0.5507246
+Cortex13_1	cerebral cortex	0.5837157
+Cortex14_1	cerebral cortex	0.6113402
+Cortex15_1	cerebral cortex	0.61339617
+Cortex16_1	cerebral cortex	0.65109396
+Cortex17_1	cerebral cortex	0.60389566
+Cortex18_1	cerebral cortex	0.52737004
+Cortex19_1	cerebral cortex	0.6432912
+Cortex20_1	cerebral cortex	0.56961536
+Cortex2_1	cerebral cortex	0.63436264
+Cortex3_1	cerebral cortex	0.63149416
+Cortex4_1	cerebral cortex	0.68036425
+Cortex5_1	cerebral cortex	0.59772176
+Cortex6_1	cerebral cortex	0.6117011
+Cortex7_1	cerebral cortex	0.529494
+Cortex8_1	cerebral cortex	0.6131134
+Cortex9_1	cerebral cortex	0.6313878
+Cortical Brain organoids	cerebral cortex	0.49184048
+cortical fetal brain tissue	cerebral cortex	0.62703264
+cortical neuron	cerebral cortex	0.6549486
+Cortical Organoid	cerebral cortex	0.4424861
+Cortical spheroid	cerebral cortex	0.45255116
+CRC Line	colon	0.3121726
+CRC tissues	colon	0.29282874
+CRC tumor	colon	0.2674339
+CRLM Invasive Margin	colon	0.21450847
+CRLM Peri-Tumor	colon	0.15369962
+Cryopreserved Sample		0.016121626
+CSF cells	cerebrospinal fluid	0.36317945
+CTC-derived cell line	blood	0.2123326
+ctc_cluster	blood	0.12104539
+ctc_cluster_wbc	blood	0.19648877
+ctc_single	blood	0.18753962
+ctc_single_pool	blood	0.2626617
+cto		0.28097546
+culture cell		0.1369867
+Cultured cell (Non-tissue derived, in vitro cell line)		0.11004629
+Cutaneous	skin of body	0.70595914
+cutaneous melanoma	skin of body	0.40328988
+cutaneous squamous cell carcinoma FFPE tissue samples	skin of body	0.36712894
+cystic change		0.16274068
+cytologically-normal lung tissue	lung	0.34263247
+cytotrophoblast	cytotrophoblast	0.99999994
+D066T21		0.17564057
+D066T23		0.1915777
+D066T24		0.18296522
+D066T25		0.1920019
+D066T26		0.21808389
+D066T27		0.1994917
+D066T28		0.22967148
+D066T29		0.22846352
+D066T30		0.20331244
+D066T31		0.2116826
+D066T32		0.2510537
+D10 organoid		0.056046464
+D1255T65		0.15986651
+D1255T66		0.23592898
+D1255T67		0.22404857
+D1255T74		0.21448717
+D1255T75		0.18248706
+D1255T76		0.24800485
+D1471T20		0.16787119
+D1471T21		0.1928392
+D1471T22		0.22472931
+D1471T29		0.25176254
+D1471T30		0.23505291
+D1471T31		0.25168556
+D2- Duodenum desending part	duodenum	0.7089722
+D35 organoid		0.16442929
+D60 hiPSC-CM	myocardium	0.089564584
+D7 spheroid		0.057663143
+Daidzein-treated cells		0.031479716
+Daidzin-treated cells		0.048279844
+dark spheres		0.044796184
+Day 13 single cell suspension derived from FSPS13.B hiPSCs	embryo	0.26330352
+Day 16 single cell suspension derived from FSPS13.B hiPSCs	embryo	0.27593285
+DE (deffinitive endoderm)	endoderm	0.6621641
+deciuda		0.15006974
+Definitive endoderm stage	endoderm	0.8156649
+Degenerative human nucleus pulposis	nucleus pulposus	0.727322
+Degenerative human nucleus pulposis with ZNF865 upregulation	nucleus pulposus	0.55610603
+dental follicles	dentition	0.57163614
+denture		-0.016427703
+Denture Bioform		-0.015882827
+derived from a human tongue squamous cell carcinoma	tongue	0.5221142
+Dermal endothelium	dermis	0.7329809
+dermal papilla	dermal papilla	1.0000001
+dermal sheath cup	dermis	0.4810632
+dermal skin	dermis	0.90347975
+dermal skin tissue	dermis	0.8781667
+dermal tissue	dermis	0.90407825
+Dermal-Connective	dermis	0.74395114
+dermis fibroblast	dermis	0.772339
+descending_colon	descending colon	0.94604194
+DFU tissue	skin of body;pes	0.098045215
+Diaphragm-T	diaphragm	0.91254514
+diaphragmatic mass	diaphragm	0.8280311
+differentiated cells		0.19993207
+Differentiated hESCs	embryo	0.10538111
+Differentiated human induced pluripotent stem cells	embryo	0.2689719
+Diffuse hemispheric glioma, H3 G34-mutant	brain	0.31198588
+Diffuse large B-cell lymphoma	blood	0.17597139
+Diffuse Midline Glioma	brain	0.3260305
+Diffuse midline glioma, H3K27-altered, CNS WHO 4	central nervous system	0.24888217
+directed to ventral midbrain	midbrain	0.7323148
+dissected ascending aorta	ascending aorta	0.7572098
+Dissociated tumor		0.14613715
+dissociated tumor tissue		0.13568783
+Dissociated whole brain organoids	brain	0.3232456
+distal femur	femur	0.771972
+distal lung cells	lung	0.50894266
+Distal Pulmonary Arteries	lung;pulmonary artery	0.47982925
+DIV15 RPCs	retina	0.19428706
+DLBCL tumor	blood	0.18581612
+DLD1	colon	0.13547125
+dlPFC	dorsolateral prefrontal cortex	0.35631615
+DLPFC_BA44/45	dorsolateral prefrontal cortex	0.31525698
+DLPFC_BA46	dorsolateral prefrontal cortex	0.27312735
+DMG Cell Line (SU-DIPG-XVII) subcutaneously injected in mice	skin of body;brainstem	0.05401438
+DMS 114 is a cell line that was isolated from the lung of a White, 68-year-old, male patient with carcinoma	lung;ear	0.19193797
+dorsal forebrain organoids	forebrain	0.57103086
+Dorsal hind brain	brain	0.4039806
+dorsal skin wound	skin of body	0.5207272
+Dorsolateral Frontal Cortex (Brodmann Area 9/46)	frontal cortex	0.48313004
+Dorsolateral Frontal Cortex - Brain	frontal cortex	0.6725038
+dorsolateral prefrontal cortex (BA 8/9)	dorsolateral prefrontal cortex	0.79897296
+Dorsolateral prefrontal cortex (Broadmann area 9)	dorsolateral prefrontal cortex	0.84855694
+DSRCT	connective tissue	0.17996904
+E2-treated cells		0.20723096
+EACSCC		0.28267434
+ear vesicle	ear vesicle	1.0
+EBV immortalized suspension cells	blood	0.11483905
+ectocervix epithelium	uterine cervix	0.75606066
+ectoderm	ectoderm	1.0000002
+ectopic endometrium	endometrium	0.83233315
+EGFR-mutant lung cancer	lung	0.405572
+ejaculate	semen	0.6139122
+Embryo-derived ESCs	embryo	0.63608414
+embryonic	embryo	0.88960737
+embryonic kindney	embryo	0.54340047
+embryonic stem cell	embryo	0.6912774
+embryonic stem cells	embryo	0.6797755
+Endometrial	endometrium	0.9462537
+Endometrial cancer, endometrioid	endometrium	0.8246018
+Endometrial cancer, serous	endometrium	0.66219306
+endometrial epithelial cells	endometrium	0.87275964
+endometrial stromal cells	endometrium	0.8228915
+endometrial tissue	endometrium	0.9520397
+Endometrial Tumor Tissue	endometrium	0.8403105
+endometrial-myometrial interface of uteri	endometrium	0.79337037
+endometrioid ovarian carcinoma	ovary;endometrium	0.74428177
+Endometriosis stromal cells from endometrial ectopic lesions	endometrium	0.82610965
+Endometriosis tissue	endometrium	0.9031699
+Endometrium (chip-derived)	endometrium	0.6920297
+endometrium lesion	endometrium	0.8701615
+endometrium tissues	endometrium	0.94529086
+Endometroid	endometrium	0.79690725
+Endomyocardial biopsy	cardia of stomach;myocardium	0.522512
+endomyometrium	myometrium	0.8582926
+endothelial cells	blood vessel	0.55509037
+Endothelial cells (HUVEC)	umbilical vein	0.32669255
+endothelium of veins from the umbilical cord	umbilical cord;vein	0.8006163
+endothelium-denuded arterioles (EDA)	artery	0.3006763
+enriched for microvessel endothelial cells	blood vessel	0.54355335
+entheseal soft tissue	cartilage tissue	0.42197907
+entorhinal cortex (ERC)	cerebral cortex	0.43196982
+ependymoma, posterior fossa	brain	0.33229467
+Epidermal keratinocytes were isolated from the distant periphery of a melanoma located on the upper half of the back (not extensively sun-exposed) skin of a 62-year-old male patient. Histological observation did not reveal any obvious abnormalities. For details see: doi.org/10.1083/jcb.106.3.761.	dermis;ear	0.33696145
+EpiDermFT	skin epidermis	0.6919025
+epididymis epithelium organoids	epididymis epithelium	0.86493856
+Epilepsy brain resection	brain	0.37451664
+epiphyseal bone (femoral head)	femur;oral cavity	0.6506122
+Epithelial		0.20498167
+Epithelial (progressive adenocarcinoma of the ovary)	ovary	0.5379336
+Epithelial cells derived from connective tissue from a patient with Fibrosarcoma	mesenchyme	0.56724656
+Epithelial primary ovarian cancer	ovary	0.62761897
+Epithelial recurrent ovarian cancer	ovary	0.5814192
+epithelial Tumor cell line		0.14788273
+epithelial-like		0.084067546
+epithelial-like cel		0.09976944
+Epithelioid hemangioendothelioma (EHE)	blood vessel	0.36573714
+epithelium of vagina	epithelium of vagina	1.0000001
+ER+ breast adenocarcinoma	breast	0.42273268
+ERMS	skeletal muscle tissue	0.028831009
+erythroid precursor	blood	0.3423243
+erythroleukemia	blood	0.34023744
+erythroleukemia cell line	blood	0.352405
+ESC-differentiated foregut endoderm	foregut;endoderm	0.82682604
+ESCC tissues	esophagus	0.46453017
+esophageal	esophagus	0.93952763
+esophageal adenocarinoma	esophagus	0.6301204
+Esophageal biopsy tissue	esophagus	0.6722765
+Esophageal cancer	esophagus	0.8187487
+esophageal cancer1	esophagus	0.71130496
+esophageal cancer2	esophagus	0.7131759
+esophageal cancer3	esophagus	0.6879723
+esophageal cancer4	esophagus	0.7172507
+esophageal cancer5	esophagus	0.6843911
+esophageal cancer6	esophagus	0.667403
+esophageal progenitor cell	esophagus	0.5627601
+Esophageal Squamous	esophagus	0.73379993
+Esophageal squamous cell carcinoma tissue	esophagus	0.5902899
+Esophageal tissue	esophagus	0.86295366
+Esophageal tumor biopsy	esophagus	0.7185755
+Eutopic endometrium from patients with adenomyosis	endometrium	0.6852412
+EV		0.34222797
+evRNA from blood	blood	0.53211606
+Exocrine tissue adjacent to islets (within 50 um from islets)	islet of Langerhans	0.40674996
+Exocrine tissue at a distance between 50-100 um from islets	islet of Langerhans	0.39556667
+Exocrine tissue far from islets (a minimum of 100 um from islets)	islet of Langerhans	0.28368267
+Exomere		0.21593595
+exosomes (from peripheral blood)	blood	0.48880774
+experimental tumor (orthotopic, pancreas)	pancreas	0.57719135
+Explant Liver	liver	0.57866085
+Extended Primary Cell Culture		0.11485658
+external auditory canal	external acoustic meatus	0.78110635
+extracellular vesicled derived from cultured NK cells	blood	0.111213416
+extracellular vesicles from CSF	cerebrospinal fluid	0.44508803
+extracted teeth	dentition	0.52888954
+Extracted third molars	dentition	0.49400908
+Extrahepatic dilatations	liver	0.4072231
+extraocular muscle tissue of primary inferior oblique overaction	skeletal muscle tissue;eye	0.6091553
+extraocular muscle tissue of secondary inferior oblique overaction	skeletal muscle tissue;eye	0.6311362
+extrapelvic peritoneal metastasis	peritoneum	0.5761981
+Eye surface cells	ocular surface region	0.6476076
+Eye-Cornea	cornea	0.8788657
+Eye-Retina	retina	0.8179524
+Eye; Pigmented epithelium;Retina	retina	0.6619738
+eyelid sebaceous gland carcinoma tissue	sebaceous gland;eye	0.76933205
+eyes	eye	0.8336108
+Fallopian tube, distal	fallopian tube	0.84701747
+fat	adipose tissue	0.61302185
+Fecal	feces	0.8841219
+feces	feces	1.0000001
+Female breast ER+ carcinoma	breast	0.44853675
+femoral artery	femoral artery	1.0
+femural_lesion	femur	0.6816533
+Fermented Black Soybean-treated cells		0.09118848
+Fermented Yellow Soybean-treated cells		0.10717587
+fetal		0.2474882
+Fetal brain tissue, 117 day post-conception male	brain	0.39055496
+fetal liver	liver	0.6549582
+fetal liver tissue	liver	0.56253046
+fetal lung tissue	lung	0.52601767
+Fetal Midbrain	midbrain	0.78911775
+fetal-derived iPSC	embryo	0.4725047
+Fetal_Adrenal	kidney;adrenal gland	0.67871857
+FFPE Lymph Biopsy	lymph	0.5807299
+FFPE radical prostatectomy	prostate gland	0.4804434
+FFPE tumor adjacent pancreatic tissue	pancreas	0.60294944
+FFPE-tumor tissue		0.1901862
+FFPE_Reactive_lymph_node	lymph node	0.6018866
+FFPE_tumour		0.19185488
+Fibroblast of skin	skin of body	0.581542
+Fibroblast-derived iPSCs	mesenchyme	0.30903143
+fibroblast-like synoviocytes culture	mesenchyme	0.43948802
+Fibroblasts	mesenchyme	0.46556592
+fibrosarcoma	mesenchyme	0.46897328
+fibrosarcoma tumor in the connective tissue	mesenchyme	0.4543755
+fine needle aspirate		0.08388095
+first trimester placenta	placenta	0.674175
+first-trimester placenta	placenta	0.66834426
+FL CD34+	blood	0.3597444
+Flank tumor		0.14128631
+follicle fluid	ovary	0.49806857
+Foot phalanges, digit I	phalanx	0.6079258
+Foot phalanges, digit II	phalanx	0.5634719
+Foot phalanges, digit III	phalanx	0.5969714
+Foot phalanges, digit V	phalanx	0.62354565
+Footphalanges, digit IV	phalanx	0.37848902
+fore skin	prepuce	0.20303957
+Forebrain Organoid	forebrain	0.72510874
+Forebrain organoids	forebrain	0.6617048
+foregut	foregut	1.0000001
+forelimb stylopod	forelimb stylopod	0.99999994
+foreskin tissue	prepuce	0.22969495
+Formalin fixed Paraffin embedded (FFPE) brain	brain	0.21532476
+fracture pseudarthrosis bone	bone tissue	0.50215906
+Fresh frozen tumor tissue		0.11432935
+Fresh hepatoblastoma tissue	liver	0.37517148
+From NSG spleen	spleen	0.6785124
+frontal brain	frontal cortex	0.89584273
+frontal cortex (adult)	frontal cortex	0.80434906
+frontal cortex (BA9)	frontal cortex	0.7597458
+frontal cortex (fetal)	frontal cortex	0.88094914
+frontal graymatter	frontal cortex	0.41653952
+frontal whitematter	frontal cortex;cerebral hemisphere white matter	0.59263116
+frozen breast tissue	breast	0.43160585
+Fumarate hydratase deficient renal cell carcinoma	kidney	0.35487077
+G-CSF mobilized HSCs	cerebrospinal fluid	0.24559315
+Gallbladder Cancer Tissue	gallbladder	0.81455976
+Gallbladder Tumor	gallbladder	0.8959271
+Gallstone Tissue	gallbladder	0.7363121
+ganglioma	brain	0.28012973
+ganglioneuroblastoma	brain;nervous system	0.28705513
+ganglionic eminence	ganglionic eminence	1.0
+Ganglionic Eminence Organoid	ganglionic eminence	0.81309843
+Gastric 6923_GTL-16_DTP	stomach	0.48117805
+Gastric 6923_GTL-16_Parental	stomach	0.47865394
+Gastric adenocarcinoma	stomach	0.5447974
+Gastric angle	stomach	0.58693457
+gastric cancer	stomach	0.60347867
+gastric cancer stem cells	stomach	0.43938667
+Gastric cancer with peritoneal metastasis	stomach;peritoneum	0.64844084
+Gastric cancer without peritoneal metastasis	stomach;peritoneum	0.41724396
+Gastric carcinoma	stomach	0.57028264
+gastric cell	stomach	0.67932206
+gastric gist	stomach	0.60353994
+gastric1	stomach	0.71616864
+gastric2	stomach	0.63962865
+gastric3	stomach	0.6204221
+gastric4	stomach	0.6769167
+gastric5	stomach	0.6603849
+gastric6	stomach	0.61011904
+gastroesophageal	gastroesophageal sphincter	0.8423188
+Gatric antrum	pyloric antrum	0.5689419
+GBM cells isolated from modelled-recurrence Xenograft seeded with primary GICs; patient 39	brain	0.170336
+GBM cells isolated from modelled-recurrence Xenograft seeded with primary GICs; patient 67	brain	0.18575639
+GBM cells isolated from Xenograft seeded with primary GICs; patient 39	brain	0.15538938
+GBM cells isolated from Xenograft seeded with primary GICs; patient 67	brain	0.17749664
+GBM cells isolated from Xenograft seeded with recurrent GICs; patient 39	brain	0.153663
+GBM cells isolated from Xenograft seeded with recurrent GICs; patient 67	brain	0.1765827
+GCMN cells (Passage 2)	skin of body	0.07376421
+GEJ organoid	gastroesophageal sphincter	0.23276514
+GelMA and gelatin hydrogel		0.15308607
+Genistein-treated cells		0.2486463
+Genistin-treated cells		0.19527377
+genital skin	skin of body	0.5976544
+Giant congenital melanocytic nevus tissue	skin of body	0.3527404
+gingivae	gingiva	0.96505785
+Gingival	gingiva	0.94780767
+Gingival biopsy	gingiva	0.8068701
+glial cells	brain	0.36317658
+glioblastoma	brain	0.3812674
+Glioblastoma CNS WHO 4	central nervous system	0.23358358
+Glioblastoma Fresh Tissue	brain	0.3229446
+Glioblastoma Neurosphere Organoid	brain	0.31228077
+Glioblastoma organoid+ Tan-T28 CAR-T cell coculturing	blood;brain	0.20957078
+Glioblastoma organoid+T cell coculturing	blood;brain	0.22491552
+Glioblastoma organoid+Tanζ-T28-7R CAR-T cell coculturing	blood;brain	0.23140073
+Glioblastoma organoid+Tanζ-T28-Δ7R CAR-T cell coculturing	blood;brain	0.23467124
+Glioblastoma tumor	brain	0.35979986
+glioma patient-derived xenograft	brain	0.2296094
+glioma tissue	brain	0.37920135
+GLUL		0.1637283
+gluteal area	skin of body	0.31180376
+Granuloma		0.1865435
+granulosa cell tumor	ovary	0.3582495
+Granulosa cells	ovary	0.36958173
+groin	skin of body	0.32516265
+Growth plate long bone	bone tissue	0.4780024
+Gynecological Tumor		0.1584626
+h-HCC	liver	0.21946624
+h-Liver	liver	0.76016
+H1		0.22898671
+H1 cell differentiation	embryo	0.2612712
+H1299		0.14254464
+H1299 cells	lung	0.12963615
+H2		0.24458164
+H3		0.24500641
+H4		0.22296952
+H5		0.26315126
+H7		0.2941359
+H8		0.2604215
+h9_evt.1	embryo	0.21042222
+h9_evt.2	embryo	0.2678394
+h9_evt.3	embryo	0.14582703
+h9_evt.4	embryo	0.17239195
+h9_naive	embryo	0.15424457
+h9_naive.2	embryo	0.20279904
+h9_st.1	embryo	0.06682791
+h9_st.2	embryo	0.15443256
+h9_st.3	embryo	0.0049917065
+h9_st.4	embryo	0.047729947
+h9_tsc.1	embryo	0.13731538
+h9_tsc.2	embryo	0.21119419
+h9_tsc.3	embryo	0.08002226
+h9_tsc.4	embryo	0.12102699
+HaCaT cells1	blood	0.17273927
+HaCaT cells2	blood	0.17718199
+HaCaT cells3	blood	0.19922294
+HaCaT cells4	blood	0.21561565
+HaCaT cells5	blood	0.15530254
+HaCaT cells6	blood	0.18173261
+Hand phalanges, digit I	phalanx	0.60317713
+Hand phalanges, digit II	phalanx	0.575881
+Hand phalanges, digit III	phalanx	0.603441
+Hand phalanges, digit IV	phalanx	0.4461557
+Hand phalanges, digit V	phalanx	0.612356
+HAP1	blood	0.2260978
+HAP1 cell line, near-haploid fibroblast-like cells derived from Male Chronic Myelogenous Leukemia (CML) cell line KBM-7	mesenchyme;ear;blood	0.31235164
+HAP1 cells	blood	0.28555954
+Hashing		0.045912687
+HBL-1	blood	0.31694087
+HBL-1-RX	blood	0.28833815
+HCASMCs	coronary artery;smooth muscle tissue	0.102366835
+HCC cell line	liver	0.23056862
+HCC cell lines	liver	0.19764471
+HCC immortalized cells	liver	0.218456
+HCC-Lymph node1	lymph node;liver	0.5991175
+HCC-Lymph node2	lymph node;liver	0.5792704
+HCC-Normal	liver	0.24659927
+HCC-Portal aorta metastasis	liver;aorta	0.5691425
+HCC-Tumor	liver	0.29060915
+HCC1937-orthotopic tumor	breast	0.16689292
+hCOs		0.1820897
+HCT116 Xenograft tumor	colon	0.1491231
+Head and neck squamous cell carcinoma	craniocervical region	0.4218474
+Head and neck squamouse cell carcinoma	craniocervical region	0.42240182
+Healing ulcer		0.07142245
+Healthy breast epithelium	breast epithelium	0.7813607
+healthy gastric mucosa	mucosa of stomach	0.72248214
+Healthy human nucleus pulposus	nucleus pulposus	0.720313
+healthy human scalp skin specimen	skin of scalp	0.65636355
+Healthy normal human aorta	aorta	0.5809254
+Healthy parenchyma	parenchyma	0.770935
+Healthy prostate	prostate gland	0.6980224
+heart atria	cardiac atrium;ear	0.63192874
+Heart organoids	heart	0.44907838
+Heart tissue	heart	0.70695263
+heart ventricle and atria	cardiac atrium;ear	0.6352873
+Heart, left ventricle	heart left ventricle	0.91190076
+heart; right atrial appendage	right atrium auricular region	0.7180938
+HEK293 cell	kidney	0.30036333
+HEK293 Flp-in T-REx pcDNA5 Rpb1 Amr R749H	kidney	0.22000016
+HEK293 Flp-in T-REx pcDNA5 Rpb1 Amr WT	kidney	0.20609857
+HEK393T cell	blood;kidney	0.18691327
+Hela cells	uterine cervix	0.027824618
+HeLa S3 cells	uterine cervix	0.08906899
+hemangioma		0.15805338
+hematological cells	blood	0.5520585
+Hematopoietic progenitor cells	blood	0.37908018
+Hematopoietic/lymphoid tissue	blood	0.33587414
+hemispheres		0.21187823
+Henrietta Lacks cells	uterine cervix	0.11696879
+hepatic stellate cell	liver	0.52068615
+Hepato-Biliary Organoids in Expansion Medium	bile duct	0.5426639
+Hepato-Biliary Organoids in Maturation Medium	bile duct	0.5461385
+Hepatobiliary Tumor	bile duct	0.670549
+Hepatoblast stage	liver	0.53561187
+hepatocelluar carcinoma	liver	0.40105444
+hepatocellular carcinoma	liver	0.49134257
+Hepatocellular carcinoma cell lines	liver	0.40406364
+hepatocellular carcinoma cells	liver	0.44049895
+hepatocellular carcinoma tissue	liver	0.47199464
+hepatocellular carcinoma tissuses	liver	0.45077407
+Hepatocellular carcinoma-Cita	liver	0.39349595
+Hepatocellular carcinoma-DMSO	liver	0.4679331
+Hepatocellular carcinoma-Fluv	liver	0.4236541
+hepatocytes	liver	0.64020926
+Hepg2	liver	0.4281933
+HepG2 cell line	liver	0.37030324
+HepG2 liver cancer cells	liver	0.47317457
+hES-derived islet organoid	islet of Langerhans	0.39430457
+hESC-derived brain	brain	0.4665802
+hESC-derived brain + SCLC tumor cells	brain	0.30556667
+hESC-derived cardiac cells	cardia of stomach;heart	0.40955976
+hESC-derived cardiac progenitor cells	cardia of stomach;heart	0.34555578
+hESC-derived lung organoid	lung	0.47006017
+hESC-derived MHLCs	embryo	0.15448576
+HFF-2	prepuce	0.08958892
+hFibroblast	mesenchyme	0.42407697
+HGSOC	ovary	0.181047
+hHOs		0.10825908
+high		0.16842932
+High grade serous ovarian cancer	ovary	0.4804335
+High Grade Serous Ovarian Cancer_omentum	ovary;omentum	0.64906955
+High Grade Serous Ovarian Cancer_ovary	ovary	0.5428736
+high-grade serous ovarian cancer	ovary	0.46681073
+Hindbrain organoid	hindbrain	0.7179472
+hindlimb	hindlimb	1.0000001
+hindlimb stylopod	hindlimb stylopod	1.0000001
+hindlimb zeugopod	hindlimb zeugopod	0.99999994
+HIO, hiPSC differentiated into proximal small intestine	small intestine	0.5734401
+Hippocampal tissue	hippocampal formation	0.9007738
+Hippocampus	hippocampal formation	0.9408025
+Hippocampus (Brain)	hippocampal formation	0.9199954
+hipsc-cm	myocardium	0.08002114
+HiPSC-derived blood vessel organoids	blood vessel;blood	0.40304223
+hiPSC-derived cerbral organoid	embryo	0.4096082
+hiPSC-derived cortical neurons	cerebral cortex	0.48144385
+hiPSC-derived Lung airways organoids	bronchus	0.3126519
+hiPSC-derived striatal organoids	brain	0.22305089
+hiPSC-derived striato-nigral circuitoids	embryo	0.20182449
+hiPSC-neuron	brain	0.26534414
+hiPSCs derived retinal organoids	retina	0.41879702
+hiPSCs-derived astrocytes	brain	0.27579778
+HK-2	kidney	0.2937883
+HK-2 cells	kidney	0.30582535
+HMEC-1	dermis;microvascular endothelium	0.28862563
+HMVEC-dLy	dermis;lymphatic vessel	0.26308268
+HNSCC PDX	craniocervical region	0.11559196
+hPBMCs-derived macrophages	blood	0.20735781
+hPSC differentiation	embryo	0.2615399
+hPSC-derived ENS culture	enteric nervous system	0.3336962
+hPSC-derived intestinal organoids	small intestine	0.4247972
+hPSC-derived intestinal organoids with added macrophages	small intestine;blood	0.2773586
+hPSC-derived Pancreatic Endocrine Progenitor Monolayer	pancreas	0.55504954
+hPSCs	embryo	0.08799753
+HPV+ Patient Derived Xenografts (PDXs)		0.08616361
+hronic myelogenous leukemia (CML) cell line	blood	0.20089367
+HSC immortalized cells	blood	0.06348771
+HSPC	blood	0.17249367
+HTLV-1-infected T cells	blood	0.14823596
+HTLV-10-infected T cells	blood	0.10235473
+HTLV-11-infected T cells	blood	0.18128707
+HTLV-12-infected T cells	blood	0.20045997
+HTLV-2-infected T cells	blood	0.110389605
+HTLV-3-infected T cells	blood	0.14617512
+HTLV-4-infected T cells	blood	0.17344294
+HTLV-5-infected T cells	blood	0.08970611
+HTLV-6-infected T cells	blood	0.08472706
+HTLV-7-infected T cells	blood	0.06316404
+HTLV-8-infected T cells	blood	0.15065792
+HTLV-9-infected T cells	blood	0.23257762
+HTM primary cell line culture	eye	0.07729878
+HTMCs	eye	0.063872054
+huaman-Bladder	urinary bladder	0.6456977
+Huh7 xenograft	liver	0.21949758
+Huma DMG Cell Line (DIPG6)	brainstem	0.1299935
+Huma DMG Cell Line (SF8626)	brain	0.13935187
+human acute monocytic leukemia	blood	0.2828904
+Human Adipose Derived Stem Cells	adipose tissue	0.6694828
+Human adipose-derived mesenchymal stem cells	adipose tissue	0.5982815
+Human Adult Kidney	kidney	0.60871196
+human adult skin fibroblast	skin of body	0.44191054
+human AML PDX-2263	blood	0.08738138
+Human Aorta	aorta	0.85074073
+Human Aortic Smooth Muscle Cells 1	smooth muscle tissue	0.6545632
+Human Aortic Smooth Muscle Cells 2	smooth muscle tissue	0.6792736
+Human Aortic Smooth Muscle Cells 3	smooth muscle tissue	0.5893093
+Human Aortic Smooth Muscle Cells 4	smooth muscle tissue	0.60992897
+Human Aortic Smooth Muscle Cells 5	smooth muscle tissue	0.64103127
+Human Aortic Smooth Muscle Cells 6	smooth muscle tissue	0.6073363
+Human Aortic Smooth Muscle Cells 7	smooth muscle tissue	0.63414603
+Human Aortic Smooth Muscle Cells 8	smooth muscle tissue	0.5629012
+Human AP gastruloids	embryo	0.2639833
+human ascending and descending aorta	aorta	0.7039725
+Human astroblastoma	brain	0.30860007
+human BE		0.11747433
+human bile duct	bile duct	0.91512674
+Human Bladder cancer cell line	urinary bladder	0.5535202
+human blood cells	blood	0.7036582
+human blood cells during chemical reprogramming	blood	0.36521402
+Human bone marrow	bone marrow	0.9012295
+human bone osteosarcoma	bone tissue	0.6920389
+human brain	brain	0.72107905
+Human brain organoids	brain	0.34380987
+Human breast cancer	breast	0.6076605
+Human breast cancer cell	breast	0.5819007
+human breast cancer cells	breast	0.55379575
+Human breast tissue	breast	0.66162044
+Human cancer cell		0.084778324
+Human cancer cell lines MHCC97H		0.0616999
+Human cardiac microvascular endothelial cells	cardia of stomach;microvascular endothelium	0.7311249
+Human cell		0.09354614
+human cerebral aneurysm tissue	heart	0.10772566
+human cervical cancer cell line	uterine cervix	0.6042138
+human cervical epithelial cell line	uterine cervix	0.631696
+Human chondrocyte	cartilage tissue	0.643173
+human colorectal adenoma	rectum;colon	0.5506197
+Human colorectal cancer	rectum;colon	0.55760086
+human colorectal carcinoma line	rectum;colon	0.5072425
+human colorectal healthy mucosa	colorectal mucosa	0.8579247
+Human cord blood derived CD34+ HSPC	blood;umbilical cord blood	0.55921537
+Human cortex	cortex	0.79590875
+Human cortical NPCs	cerebral cortex	0.50268835
+Human cortical organoids	cerebral cortex	0.4093082
+human CRC tissues	colon	0.24814203
+Human dental apical papilla	dentition	0.5978125
+human dental pulp from third molars	dental pulp	0.7354992
+human EC109 ESCC cells	esophagus	0.35465157
+Human embryonic kidney	pronephros	0.35401618
+human embryonic kidney cell lines	kidney	0.44883713
+Human embryonic kidney cells3	kidney	0.5274104
+Human embryonic kidney cells5	kidney	0.46557662
+human embryonic stem cell derived cardiomyocytes	myocardium;embryo	0.64361274
+Human embryonic stem cell(H1) induced cerebral organoids	brain	0.2554228
+Human embryonic stem cell(H2) induced cerebral organoids	brain	0.23470172
+Human embryonic stem cell(H3) induced cerebral organoids	brain	0.23668331
+Human embryonic stem cell(H4) induced cerebral organoids	brain	0.20948899
+human embryonic stem cells (hESC)	embryo	0.52405995
+Human embryonic stem cells (RUES1 cell line)	embryo	0.42301008
+Human endometrial cells	endometrium	0.8335913
+Human endometrial epithelium	endometrium	0.8656888
+human endometrial organoid	endometrium	0.7155715
+human endometrium of control women	endometrium	0.68496823
+human endometrium of endometriosis patients	endometrium	0.8826566
+Human epidermal equivalent	dermis	0.5250461
+Human epidermal tissue	dermis	0.6708977
+Human epithelium	epithelium	0.89227974
+Human ESC differentiated pNPC cells	embryo	0.266521
+human fetal cortex	cortex	0.61763656
+Human Fetal Kidney	kidney	0.61984575
+Human fetal liver derived CD34+ HSPC	liver	0.30216128
+Human fibroblast cell line BJ established from skin taken from normal foreskin from a neonatal male	blood;prepuce	0.26266128
+human fibroblasts	mesenchyme	0.42118093
+Human foot tissue	pes	0.09479758
+human GBM	brain	0.3224531
+human gingival tissue	gingiva	0.8500206
+human glioblastoma &amp; human iPSC-derived neuron	brain	0.3329648
+Human Glioblastoma Cell Line	brain	0.28240663
+human glioblastoma xenograft from mouse striatum	brain	0.20147535
+Human glioma cell line	brain	0.29250252
+Human Heart Organoids	heart	0.38053134
+Human Heart Organoids with Tissue-Resident Macrophages	heart;ear;blood	0.2563144
+Human heart tissue	heart	0.5243699
+Human HepaRG	liver	0.26453558
+Human Hepatocellular Carcinoma Cell Line	liver	0.4012167
+human histiocytic lymphoma	blood	0.1766065
+Human hypopharynx	hypopharynx	0.9313172
+human ileocecal adenocarcinoma cells	caecum;ileocecal valve;ovary	0.598452
+human induced pluoripotent cell-derived cardiomyocytes	blood;myocardium	0.39712715
+human induced pluripotent stem cells (hiPSC)	embryo	0.28167874
+Human induced pluripotent stem cells (hiPSCs)-derived 3D BrainSpheres	brain	0.19247559
+human intestinal organoid	small intestine	0.49979877
+human intestinal organoids &amp; human monocytes	blood;small intestine	0.44159675
+human intestine	intestine	0.8767686
+Human Intrahepatic Biliary Epithelial Cell	liver;intrahepatic bile duct	0.7286854
+Human iPSC Cortical Organoid	cerebral cortex	0.4379065
+human iPSC derived brain organoid	brain	0.4009181
+human iPSC derived CD45+CD34+ hematopoietic progenitor cells (HPCs)	embryo;blood	0.37279153
+Human iPSC derived neural organoids (HNOs)	brain	0.21517433
+Human iPSC-derived kidney organoids	kidney	0.46844527
+human iPSCs	embryo	0.1927733
+Human islets engrafted in mouse kidney capsule	islet of Langerhans;kidney	0.39326343
+Human kidney organoids	kidney	0.4980117
+Human kidney progenitor assembloid (KPA) in vivo	kidney	0.5035076
+human knee cartilage	cartilage tissue	0.80063593
+Human Leukemia	blood	0.3187419
+human leukemia monocytic cells	blood	0.35885036
+human liver	liver	0.7461537
+Human liver organoids	liver	0.46578902
+Human lung adenocarcinoma	lung	0.4127297
+human lung adenocarcinoma cell line, A549	lung	0.34335443
+Human lung airway	bronchus	0.5857419
+Human lung alveoli	alveolus of lung	0.7891671
+Human lung cancer cells	lung	0.45937505
+Human Lung Squamous Cell Carcinoma Cell line	lung	0.35568038
+Human LV heart	heart left ventricle;ear	0.3626462
+human melanocytes	skin of body	0.33488545
+Human monocyte-derived DCs	blood	0.33283308
+Human monocytic cell line from histiocytic lymphoma	blood	0.26753712
+Human naïve pluripotent stem cells	embryo	0.20678687
+Human organoid		0.112496495
+human ovary	ovary	0.84970915
+Human pancreatic cancer cells-4	pancreas	0.59277093
+Human pancreatic cell line	pancreas	0.7454497
+human patient lymphocytes	blood	0.39097673
+human patient right atrial appendage biopsy	right atrium auricular region	0.6043703
+Human PDX model		0.038083293
+Human periodontal ligament tissue	periodontal ligament	0.89789706
+human peripheral blood	blood	0.73861974
+Human peripherial blood	blood	0.6634556
+human placenta	placenta	0.924127
+Human placental tissue (cell culture)	placenta	0.6329899
+Human Pluripotent Stem Cell-Derived Liver Organoids	liver	0.3724595
+Human pre-implantation embryo	embryo	0.8141998
+human primary endothelial (HDMEC) cells	dermis;microvascular endothelium	0.5957498
+Human prostate cancer	prostate gland	0.75397027
+Human saphenous vein	saphenous vein	0.94747806
+human sarcoma cancer cell	connective tissue	0.24818683
+Human sebocytes. Sebaceous glands were isolate dfrom teh facial skin of a 87y old female patient undergoing surgery. For details see: doi: 10.1046/j.1523-1747.1999.00771.x.	sebaceous gland	0.5216046
+human skin	skin of body	0.8154688
+human spleen	spleen	0.8682291
+Human Stomach	stomach	0.80721545
+Human Subcutaneous White Adipose Tissue	subcutaneous adipose tissue;skin of body	0.81788325
+human superficial temporal artery tissue	superficial temporal artery	0.8421978
+Human Tenon's capsule	eye	0.08487704
+human testicular cells	testis	0.7485959
+human testis	testis	0.90210414
+human thymus	thymus	0.8635535
+human tissue		0.19312604
+Human TM primary cell line culture		0.055619374
+Human TNBC xenograft tumor	breast	0.17429617
+human trunk embryoid model version 1	embryo	0.6029302
+human trunk embryoid model version 2	embryo	0.6318977
+human trunk embryoid model version 3	embryo	0.55083776
+Human tumor tissue		0.11943743
+Human umbilical cord	umbilical cord	0.9618003
+human umbilical cord blood	umbilical cord blood	0.97446126
+human umbilical cord mesenchymal stem cells1	umbilical cord	0.6339674
+human umbilical cord mesenchymal stem cells10	umbilical cord	0.65524274
+human umbilical cord mesenchymal stem cells11	umbilical cord	0.64329845
+human umbilical cord mesenchymal stem cells12	umbilical cord	0.66336167
+human umbilical cord mesenchymal stem cells2	umbilical cord	0.63798374
+human umbilical cord mesenchymal stem cells3	umbilical cord	0.6297696
+human umbilical cord mesenchymal stem cells4	umbilical cord	0.64792496
+human umbilical cord mesenchymal stem cells5	umbilical cord	0.6498533
+human umbilical cord mesenchymal stem cells6	umbilical cord	0.64830905
+human umbilical cord mesenchymal stem cells7	umbilical cord	0.6521281
+human umbilical cord mesenchymal stem cells8	umbilical cord	0.6477034
+human umbilical cord mesenchymal stem cells9	umbilical cord	0.64599925
+human umbilical cord tissue	umbilical cord	0.8864065
+Human Umbilical Vein	umbilical vein	0.94760144
+human umbilical vein endothelial cells	umbilical vein;vein	0.6554617
+Human Uterine Fibroid xenografted in mouse	myometrium	0.4583175
+Human valve tissue	valve	0.7281699
+Human venous blood	venous blood;blood	0.85181564
+Humanized mouse bone marrow	bone marrow	0.66496634
+HUVEC cell1	umbilical vein	0.18301938
+HUVEC cell2	umbilical vein	0.23149392
+HUVEC cell3	umbilical vein	0.10909144
+HUVEC cell4	umbilical vein	0.2713371
+HUVEC cell5	umbilical vein	0.22771269
+HUVEC cell6	umbilical vein	0.21576074
+HUVEC cells and exosomes R1	umbilical vein	0.07254405
+HUVEC cells and exosomes R2	umbilical vein	0.12932342
+HUVEC cells and exosomes R3	umbilical vein	0.055595867
+HUVEC cells ovrexpressed BCR-ABL and exosomes R3	umbilical vein	0.072663456
+HUVEC cells ovrexpressed BCR-ABL R1	umbilical vein	0.10367166
+HUVEC cells ovrexpressed BCR-ABL R2	umbilical vein	0.14437287
+HUVEC cells ovrexpressed BCR-ABL R3	umbilical vein	0.076262265
+HUVEC cells R1	umbilical vein	0.14231257
+HUVEC cells R2	umbilical vein	0.2036481
+HUVEC cells R3	umbilical vein	0.09593694
+Hybrid oncocytic chromophobe tumor		0.07607111
+Hypermetabolic tumor (Zesto)		0.073422484
+hypertrophic scar	skin of body	0.3712347
+Hypometabolic tumor (Kryo)		0.021205887
+Hypopharyngeal carcinoma tissue	hypopharynx	0.74687797
+Hypothalamus (between optic chiasm and mammillary body)	hypothalamus;eye	0.71412235
+hypothalamus-pituitary organoid	hypothalamus;pituitary gland	0.8109614
+IA		0.15822488
+ICC-Lymph node	lymph node	0.745287
+ICC-Metastasis1	intrahepatic bile duct	0.17974752
+ICC-Metastasis2	intrahepatic bile duct	0.19248673
+ICC-Metastasis3	intrahepatic bile duct	0.22369221
+ICC-Normal	intrahepatic bile duct	0.13294314
+ICC-Tumor	intrahepatic bile duct	0.26088628
+iCCA xenograft tissue	intrahepatic bile duct	0.16024676
+iecur		0.19505265
+ileal enteroid	ileum	0.82000464
+ileal mucosa	ileal mucosa	1.0
+ileocecal	caecum;ileocecal valve;ovary	0.6714522
+ileocecal valve	ileocecal valve	1.0000001
+ileum organoid	ileum	0.7283989
+ileum/small intestine	ileum	0.85193723
+iliotibial band	bone tissue;fascia lata	0.36860207
+Iliotibial band tissue	bone tissue;fascia lata	0.44435364
+Illeum	ileum	0.67456007
+immortalized cell line		0.05533628
+immortalized cell lineage		0.078027464
+Immortalized Cell lines derived from Small Cell Lung Cancer patients	lung	0.2207897
+immortalized human juvenile costal chondrocyte	cartilage tissue	0.48308775
+Immune cells from peripheral blood	blood	0.5118044
+In-vitro cells		0.11725044
+induce pluripotent stem cell	embryo	0.29114118
+induced from ASF		0.16837868
+induced from EPC		0.24360766
+induced neural stem cells	brain	0.2777403
+induced pluripotent stem cell-derived culture	embryo	0.30279675
+Inferior Cava Vein	inferior vena cava	0.91045505
+Inferior turbinate nasal cells	inferior nasal concha	0.72603834
+Infilterating ductal carcinoma		0.04938958
+inflamed colon	colon	0.71589506
+Inflammatory pancreatic duct	pancreatic duct	0.82045525
+Intervertebral disc tissue	intervertebral disk	0.8674391
+Intestinal fibroblast	small intestine	0.53865546
+intestinal fibroblasts	small intestine	0.50323445
+Intestinal organoid	small intestine	0.52846026
+intestinal tissue	small intestine	0.7259657
+intimal sarcoma adrenal gland	kidney;adrenal gland	0.62771326
+intimal sarcoma heart	heart;ear	0.281689
+intimal sarcoma left pulmonary artery	lung;pulmonary artery	0.49859735
+intimal sarcoma lymph node #7	lymph node	0.5904369
+intimal sarcoma pulmonary artery	lung;pulmonary artery	0.48520747
+intimal sarcoma pulmonary artery and left lung	lung;pulmonary artery	0.57518804
+intimal sarcoma soft tissue, neck	connective tissue	0.36016995
+intimal sarcoma soft tissue, peripancreatic and pancreas	pancreas	0.5307783
+Intrahepatic Cholangiocyte Organoids in Expansion Medium	liver;intrahepatic bile duct	0.5217575
+Intrahepatic Cholangiocyte Organoids in Maturation Medium	liver;intrahepatic bile duct	0.53470063
+intraperitoneal xenograft human tumor	peritoneum	0.50777376
+Invasive ductal breast carcinoma	breast	0.45258534
+Invasive lobular breast carcinoma	breast	0.42948633
+IPF lung	lung	0.590288
+ips-cms		0.14019085
+iPS-derived cardiomyocytes	myocardium	0.578513
+iPS-derived microglia	brain	0.2859619
+IPSC	embryo	0.27551505
+iPSC 1	embryo	0.25829268
+iPSC 3	embryo	0.1700081
+iPSC Cardiac Differentiation	cardia of stomach;heart	0.30828834
+iPSC derived hypothalamic neurones	hypothalamus	0.6681524
+iPSC reprogrammed from skin fibroblast	skin of body	0.22636977
+iPSC-CMs	myocardium	0.19590221
+iPSC-derived (TECs) and thymus (thymocytes)	thymus	0.6207986
+iPSC-derived cardiomyocytes (2D/monolayer)	myocardium	0.44034183
+iPSC-derived engineered heart tissue (3D)	heart;ear	0.32674226
+iPSC-derived HIO	small intestine	0.18670513
+iPSC-derived kidney Organoid	kidney	0.53808916
+iPSC-derived macrophage	embryo;blood	0.15662047
+iPSC-derived macrophages	embryo;blood	0.13451599
+iPSC-derived microglia	brain	0.27987456
+iPSC-derived MSN	embryo	0.20058131
+iPSC-derived Neural Crest Stem Cells	neural crest	0.71888363
+iPSC-derived Neural Progenitor Cells	brain	0.23694609
+iPSC/ESC differentiated PMP cells	embryo	0.22332667
+iPSC_kidney organoid	kidney	0.53984463
+iPSCs derived	embryo	0.164758
+iPSCs were derived from human lymphocytes	blood	0.11026157
+iPSCs were derived from lymphoblasts	embryo;blood	0.12510294
+iPSC~MNs	embryo	0.16868827
+Ischemic hemispheres	brain	0.27577263
+Ishikawa cell	endometrium	0.19875017
+Islet tissue	islet of Langerhans	0.53144133
+Isogenic cell line		0.10891803
+Isolated eccrine sweat gland	eccrine sweat gland	0.9288999
+isolated from PBMC	blood	0.19771217
+jaw	maxilla;oral cavity	0.47237438
+jejunal epithelium	jejunal epithelium	1.0000001
+jejunum lamina propria	jejunum lamina propria	1.0000001
+Juvenile foreskin	prepuce	0.3231841
+Keloid scar	skin of body	0.4368558
+Keloid tissue	skin of body	0.42738277
+kidney (cell line)	kidney	0.68961424
+kidney - normal	kidney	0.6184512
+kidney - tumor	kidney	0.75541383
+kidney and blood mixded	kidney;blood	0.7087648
+Kidney biopsy	kidney	0.6314085
+kidney biopsy specimen	kidney	0.6060733
+kidney cancer tissue	kidney	0.5747993
+kidney cells	kidney	0.81257796
+kidney epithelial	kidney	0.6858388
+kidney epithelium	kidney epithelium	1.0
+Kidney organoids	kidney	0.5868112
+Kidney tissue	kidney	0.84863836
+kidney transplant biopsy	kidney	0.5616125
+Kidney Tubuloid	kidney	0.6474948
+Kidney Tumor Biopsy	kidney	0.5666289
+kidney, embryo	kidney	0.6168017
+kidney/peripheral blood	blood;kidney	0.76661515
+kidney; carcinoma	kidney	0.6090587
+Kidney; Cortex; Proximal tubule	proximal tubule;cerebral cortex	0.881693
+kindey, embryo	kidney;embryo	0.5729305
+knee cartilage	cartilage tissue	0.7707244
+knee joint synovium	synovial membrane of synovial joint	0.7390645
+knee meniscus	meniscus	0.7583241
+knee synovium	synovial membrane of synovial joint	0.72013384
+KSHV+ PEL cell line	blood	0.15912652
+KU812 cells	blood	0.20705394
+KYSE450	esophagus	0.13846801
+KYSE510	esophagus	0.097737625
+L02 cells	liver	0.19977815
+L1		0.17166278
+L2		0.19317877
+L3		0.18517035
+Labia majora	labium majora	0.89698154
+Labia minora	labium minora	0.9241875
+Labouring Myometrium	myometrium	0.8186611
+Lacrimal	lacrimal gland	0.8836922
+Lacrimal gland ACC	lacrimal gland	0.9260379
+large cells of bmmncs lin-	bone marrow;blood	0.26964593
+Large intestine of 70N	colon	0.44314203
+Large intestine, colon	colon	0.7844782
+Large intestine_Colon_1	colon	0.69807196
+Large intestine_Colon_10	colon	0.6453136
+Large intestine_Colon_11	colon	0.6796353
+Large intestine_Colon_12	colon	0.6130205
+Large intestine_Colon_2	colon	0.72706074
+Large intestine_Colon_3	colon	0.6530155
+Large intestine_Colon_4	colon	0.6804676
+Large intestine_Colon_5	colon	0.6518819
+Large intestine_Colon_6	colon	0.61508304
+Large intestine_Colon_7	colon	0.628082
+Large intestine_Colon_8	colon	0.611979
+Large intestine_Colon_9	colon	0.6617208
+laryngeal squamous cell carcinoma	larynx	0.6700567
+Laryngeal squamous cell carcinoma tissue	larynx	0.66717523
+laryngeal tumor	larynx	0.81249017
+laryngeal vocal fold	laryngeal vocal fold	1.0000001
+laryngo-pharyngeal tumor	oral cavity	0.3745278
+lateral plate mesoderm	lateral plate mesoderm	1.0000001
+LB (liver buds, hepatoblast)	liver	0.5487669
+LCM isolated Melanocytes from human belly skin	skin of body	0.3622064
+left atrial	left cardiac atrium	0.939047
+left atrium tissues adjacent to ASD	left cardiac atrium	0.7285898
+Left Breast, Lumpectomy	breast	0.5145296
+Left femoral head	femur;oral cavity	0.50923365
+Left humerus	humerus	0.81046665
+Left inguinal lymph node	lymph node	0.7502187
+left lower lung	lung	0.61761415
+Left Lower Lung Lobe	lung	0.5802966
+left maxilla	maxilla;oral cavity	0.69573843
+Left Middle Frontal Gyrus, Left Superior Temporal Gyrus, Left Inferior Parietal Lobe, Posterior Hippocampus	frontal cortex;oral cavity	0.41574398
+Left ovary and fallopian tube	ovary;fallopian tube	0.82959104
+Left sacral	fused sacrum	0.61998767
+Left scapula	scapula	0.75705993
+left upper lung	lung	0.64977497
+Left Upper Lung Lobe	lung	0.6126057
+left ventricular apex	heart left ventricle	0.8258047
+left-sided colon	descending colon	0.6643038
+left-sided colonic mucosal biopsy specimens	descending colon	0.50501335
+leptomeninges	meninx	0.2977195
+lesion_skin	skin of body	0.58479965
+Leucopheresis	blood	0.28319794
+Leukocytes	blood	0.5113301
+LEV		0.26434666
+lipoaspirates	adipose tissue	0.43478265
+liposarcoma	connective tissue	0.32628053
+Liver (fetal)	liver	0.71802807
+Liver biopsy tissue	liver	0.56308424
+liver cancer cell	liver	0.59690136
+liver cancer tissue	liver	0.610817
+liver cell	liver	0.8251419
+liver cells2	liver	0.6440358
+Liver hepatocellular carcinoma vertebral metastases	liver;vertebra	0.67129636
+liver metastases	liver	0.5065315
+Liver metastasess	liver	0.5118443
+liver metastasis	liver	0.53182346
+liver organoid	liver	0.6247839
+Liver Organoids	liver	0.53594625
+liver sinusoidal endothelial cell	liver	0.49815446
+Liver Sinusoidal Endothelial Cell (LSEC)	liver;hepatic sinusoid	0.6285476
+Liver tissue	liver	0.82957566
+Liver tissues	liver	0.7999227
+Liver tumor tissue	liver	0.61231923
+Liver tumour and non-cancerous tissue	liver	0.53047425
+Liver, gallbladder	liver;gallbladder;urinary bladder	0.83734024
+Liver/Bile Duct	liver;bile duct	0.8864218
+liver1	liver	0.73949087
+liver2	liver	0.70529145
+liver3	liver	0.6792467
+liver4	liver	0.65104336
+liver5	liver	0.6454123
+liver6	liver	0.6520676
+liver7	liver	0.6289394
+liver8	liver	0.66689783
+LMS	smooth muscle tissue	0.19884495
+LMS biopsy	smooth muscle tissue	0.22429204
+LMS Bx	smooth muscle tissue	0.14194658
+LMS Bx, stripping	smooth muscle tissue	0.12994306
+LMS(biopsy)	smooth muscle tissue	0.18909682
+LMS(laser)	smooth muscle tissue	0.14899018
+LMS, R)partial parotidectomy	parotid gland;smooth muscle tissue	0.57023764
+LMVEC	lung;microvascular endothelium	0.23286754
+LN tumor biopsy		0.09429866
+LNCaP-BICA1	prostate gland	0.14264782
+LNCaP-BICA2	prostate gland	0.066951096
+LNCaP-BICA3	prostate gland	0.13045855
+LNCaP1	prostate gland	0.2756452
+LNCaP2	prostate gland	0.21661893
+LNCaP3	prostate gland	0.23958118
+LOV-T	ovary	0.27779478
+low		0.14788786
+low grade glioma	brain	0.29838207
+lower alveolus	alveolar ridge	0.31550378
+Lower extremity skeletal muscle	skeletal muscle tissue	0.69660753
+lower lateral secondary incisor tooth	lower lateral secondary incisor tooth	1.0000001
+LPMC	intestinal mucosa	0.12967145
+LSEC	hepatic sinusoid	0.12782979
+LT1		0.15729272
+LT2		0.19353354
+LT3		0.15396386
+LUAD cell line	lung	0.2733453
+LuCaP173.1 PDX tumor	prostate gland	0.30892128
+LuCaP35 PDX tumor	prostate gland	0.17931402
+Lumbar bone	vertebra	0.46323383
+lumbar spine	lumbar region of vertebral column	0.8583577
+Lumber bone # 3	bone tissue	0.54229754
+Lumber bone # 4	bone tissue	0.45196986
+luminal breast cancer	breast	0.4696524
+Lung 1	lung	0.70529747
+Lung 2	lung	0.7044457
+Lung 3	lung	0.68582773
+Lung 4	lung	0.61258143
+Lung 5	lung	0.6285086
+Lung 6	lung	0.59791005
+Lung 6650_DTP-PC9-Osi	lung	0.39085314
+Lung 6650_Parental_PC9	lung	0.38287413
+Lung 6650_PC9_DTP-Gefi	lung	0.41019863
+Lung 6923_7_PC9_DTP_Untreated-T1	lung	0.3609894
+Lung 6923_8_PC9_DTP_Treated	lung	0.43355465
+Lung 6923_H358_DTP	lung	0.5339293
+Lung 6923_H358_Parental	lung	0.49133208
+Lung 6923_PC9_DTP_T0	lung	0.45737907
+Lung 6923_PC9_Parental_T0	lung	0.46763217
+Lung adenocarcinoa	lung	0.42491984
+Lung adenocarcinoma cells5	lung	0.39055154
+Lung adenocarcinoma vertebral metastases	lung;vertebra	0.6444901
+Lung BALF	lung	0.637074
+lung cancer	lung	0.64141834
+Lung cancer cells	lung	0.53583086
+lung cancer derived cells	lung	0.48846772
+Lung cancer epithelial cells	lung	0.42127094
+Lung cancer organoids	lung	0.3509104
+Lung cancer tissue	lung	0.5593559
+lung cancer tissues	lung	0.5246682
+Lung capillaries	lung	0.4831604
+Lung carcinomatous tissue	lung	0.4402114
+lung cell	lung	0.79562503
+Lung distal bronchiole	small intestine;bronchus	0.538876
+Lung fibroblasts	lung	0.48478988
+Lung granuloma	lung	0.5507791
+lung large cell carcinoma	lung	0.4164582
+Lung lymph node	lymph node;lung	0.89712393
+lung metastasis	lung	0.5250825
+lung on chip	lung	0.5753264
+Lung proximal basal cells	lung	0.4294807
+lung tissue	lung	0.8090838
+lung tissue with background or low 18F-FDG avidity	lung	0.38612232
+lung tumor	lung	0.66807926
+Lung tumor cell line	lung	0.5264391
+Lung tumor organoids	lung	0.37923712
+lung, primary cell line	lung	0.5438048
+lung, prostate, lymphoma, breast, melanoma, leukemia, colon, pancreas	colon;lung;pancreas;prostate gland;breast;blood	0.7368133
+Lung-on-chip	lung	0.53621775
+Lung/ Bone marrow	bone marrow;lung	0.8849067
+lung1	lung	0.7464177
+lung2	lung	0.7236004
+lung3	lung	0.68489945
+lung4	lung	0.6405734
+lung5	lung	0.64529467
+lung6	lung	0.6194447
+lung; bronchus	bronchus	0.81912667
+lung; pleural effusion	pleural effusion;lung	0.98576075
+lymhpocyte	blood	0.36898106
+lymph node fine needle biopsy	lymph node	0.7398392
+lymph node metastases	lymph node	0.7338573
+lymph node metastasis	lymph node	0.77120006
+Lymph node metastasis of OSCC	lymph node;oral cavity	0.5742145
+Lymph nodes	lymph node	0.89054585
+Lymph_node	lymph node	0.9176864
+lymphnode	lymph node	0.7636421
+lymphoblast	blood	0.2594463
+lymphoblastic leukemia	blood	0.24089874
+Lymphoid	blood	0.23785979
+Lymphoma tissue	blood	0.24684992
+lymphpblast		0.07719616
+m. vastus lateralis	skeletal muscle tissue	0.4161119
+Macro-metastatic lymph node site of esophageal carcinoma	lymph node;esophagus	0.65491873
+macula lutea tissue	macula lutea	0.94170725
+Macula Retina	retina	0.69843084
+MAIT cells	blood	0.18131194
+male		0.071863815
+Malignant ascites in patients with ovarian cancer	ovary;ascitic fluid	0.67926633
+Malignant melanoma	skin of body	0.29036918
+Malignant pleural effusion	pleural effusion;lung	0.7943363
+Malignant pleural mesothelioma tumor	pleura;lung	0.54553175
+Mammary	breast	0.60163486
+Mammary epithelial	breast	0.5086443
+mammary gland disease	breast	0.44376636
+Mammary gland/breast	breast	0.6631005
+mammary gland/breast; derived from metastatic site	breast	0.5241136
+Mammary gland; derived from metastatic site	breast	0.45160595
+marrow	bone marrow	0.93006045
+matched norm		0.16321166
+matched normal from the same patient		0.108671844
+MB tumor cells treated with PBS	brain	0.18440974
+MB tumor cells treated with T3	brain	0.21080467
+MCF-7	breast	0.075177394
+mCRC PDX	colon	0.13700674
+mDA neurons	brain	0.23444392
+MDA-MB-231/LM2-CTC	breast;blood	0.2029712
+Medial thalamus	dorsal plus ventral thalamus	0.57848626
+Medulla	medulla oblongata	0.7139582
+Melanocytes	skin of body	0.33512402
+Melanocytes (Passage 2)	skin of body	0.24409018
+melanoma	skin of body	0.3174059
+melanoma cell	skin of body	0.31842107
+Melanoma cells	skin of body	0.28561458
+melanoma PDX lymph node axillary metastasis	lymph node	0.49025506
+melanoma PDX lymph node mesenteric metastasis	lymph node;mesentery	0.59100294
+melanoma PDX primary	skin of body	0.17356163
+Melanoma primary tumour	skin of body	0.2919412
+melanoma tissues	skin of body	0.33750445
+melanoma, breast, lung, pancreas	lung;pancreas;breast	0.67401665
+meninge	meninx	0.48082334
+meninge fibroblast	mesenchyme;meninx	0.57312983
+meninges	meninx	0.48704582
+Mesenchymal stem cell	mesenchyme	0.8157257
+mesenchyme	mesenchyme	1.0
+Mesentery-T	mesentery	0.84384525
+mesonephric tubule	mesonephric tubule	0.9999999
+Metacarpal, digit I	metacarpal bone	0.75773793
+Metacarpal, digit II	metacarpal bone	0.72934544
+Metacarpal, digit IV	metacarpal bone	0.6737864
+Metacarpal, digit V	metacarpal bone	0.7446268
+metaphyseal bone (femoral neck)	femur;oral cavity	0.6417499
+metastasis		0.20519179
+metastasis from breast	breast	0.5505037
+Metastasis lymph nodes	lymph node	0.68485653
+metastasis of the lymph node	lymph node	0.7908675
+Metastasis triple-negative breast cancer	breast	0.3926514
+Metastatic Colorectal Cancer	rectum;colon	0.5041632
+Metastatic Colorectal Cancer 1	rectum;colon	0.44044402
+Metastatic Colorectal Cancer 2	rectum;colon	0.4411898
+Metastatic Liver	liver	0.6111172
+Metastatic lymph node site of esophageal carcinoma	lymph node;esophagus	0.7434127
+Metastatic prostate cancer (AR+)	prostate gland	0.59530324
+Metastatic prostate cancer (AR-)	prostate gland	0.57083935
+Metastatic; Not specified		0.18767814
+Metatarsal, digit III	metatarsal bone	0.7032027
+Metatarsal, digit IV	metatarsal bone	0.6437125
+Metatarsal, digit V	metatarsal bone	0.6905459
+METTL3-KO_dox		0.17118856
+METTL3-KO_no-dox		0.1450569
+mice xenografts after FACS sorting		0.1518803
+mice#1 and #4 Lung	lung	0.3012928
+mice#1 Kidney	kidney	0.49734792
+mice#1 Liver	liver	0.53801894
+mice#4 Kidney	kidney	0.39549983
+mice#4 Liver	liver	0.44191274
+Micro-metastatic lymph node site of esophageal carcinoma	lymph node;esophagus	0.6678379
+microdissected tumor tissue		0.16935718
+Microengineered lung tumor infused with CAR T cells	blood;lung	0.25948852
+Microengineered mesothelioma tumor infused with CAR T cells	blood	0.15552923
+microglia	brain	0.3320317
+microglia cell	brain	0.32410342
+microvesicles		0.21504177
+Midbrain -like Organoid (MLO)	midbrain	0.6149831
+midbrain oragnoid	midbrain	0.700131
+midbrain organoid	midbrain	0.726854
+Midbrain organoids	midbrain	0.6838296
+MII Oocyte	ovary	0.39168984
+minor salivary gland	minor salivary gland	1.0000001
+Minor salivary gland ACC	minor salivary gland	0.9475906
+misssing		0.13592747
+mitral valve	mitral valve	1.0000001
+mixed; stomach; intestine	stomach	0.5630461
+mixed; stomach; intestine（Hs738）stomach(H. pylori)	stomach	0.54798007
+MM1S cell-derived tumor tissue	bone marrow	0.4055334
+Mobilized peripheral blood	blood	0.5840767
+monocytes	blood	0.35649228
+Monocytes and Tregs, PBMCs	blood	0.30820084
+monocytes from PBMC	blood	0.35469604
+Monolayer of neural precursor cells	brain	0.21755803
+mononuclear cells	ear	0.17934936
+Mononuclear cells separated from the AML patient's bone marrow	bone marrow;ear	0.5060193
+morula	morula	0.9999999
+Mouse brain	brain	0.5106374
+mouse liver metastasis	liver	0.32714686
+Mouse Lungs	lung	0.555915
+Mouse xenograft tumor		0.12590757
+mPB-derived CD34+ HSPCs	blood	0.2566807
+MSC		0.22999486
+MT612		0.124539204
+MT614		0.20214535
+MT621		0.08176112
+MT622		0.13794371
+MT623		0.11568489
+MTG		0.21571493
+mucinous colorectal cancer tissue	rectum;colon	0.4127751
+mucosa of small intestine	mucosa of small intestine	1.0000001
+Multilineage biliary organoid	bile duct	0.60021204
+Multiple myeloma	bone marrow	0.5651838
+Multitissue TMAs (detailed in the description field)	embryo	-0.0151639115
+muscle tissue	muscle tissue	1.0
+MV4-11	blood	0.14619468
+MV4-11 cell line	blood	0.15094341
+myeloid cells	blood	0.33293605
+Myocardial tissue from the lateralleft ventricule wall	cardia of stomach;heart left ventricle	0.4778239
+MyoN: normal myometrium	myometrium	0.7892618
+Myxofibrosarcoma	mesenchyme	0.4370118
+N.A		0.1945142
+Naive		0.18914916
+naive CD4+ T-cells	blood	0.16204646
+naive hESCs	embryo	0.043709304
+Nasal brush biopsy	nose	0.48500353
+nasal cells	nose	0.55935323
+nasal epithelial	nose	0.52496845
+Nasal lavage	nose	0.52737886
+nasal mucosal tissue	nasal cavity mucosa	0.93123734
+nasal passages	nose	0.66010034
+Nasal polyps	nose	0.52667814
+nasal swab	nose	0.5989584
+Nasopharyngeal cancer	nasopharynx	0.8436913
+nasopharyngeal carcinoma	nasopharynx	0.8111911
+nasopharyngeal carcinoma tissue	nasopharynx	0.7942506
+nat		0.28344968
+Natural Killer cells	blood	0.1554033
+Nature killer/T-cell lymphoma	blood	0.1254968
+NCI-H838 xenograft tumor	lung	0.19476599
+NCSC derived tumor	neural crest	0.48360005
+Near-haploid human chronic myelogenous leukemia-derived cells	ear;blood	0.19888979
+neck_adenopathy		0.102075115
+neonatal foreskin	prepuce	0.35166562
+Neoplasm malignant, stage 2		0.10895488
+neoplastic human breast tissue	breast	0.57209104
+Nerve biopsy	nerve	0.6187744
+nervous tissue	neural tissue	0.89261633
+neurablastoma		0.08424653
+neural	brain	0.576494
+neural organoids	brain	0.27075547
+neural_prog	brain	0.3793691
+Neuroblasotma cell line xenograft	brain	0.20154785
+Neuroblastoma liver metastasis	liver;brain;nervous system	0.37790573
+neuroectodermal	dermis;brain;ectoderm	0.6700208
+neuroendocrine tumor	brain	0.26222438
+Neuroepithelium	brain	0.40955138
+neuromuscular tissue	skeletal muscle tissue;brain	0.62039346
+neuronal	brain	0.44906443
+neuronal tissue	brain	0.45226145
+Neurospheres	brain	0.293746
+Ninth thoracic vertebra (T9)	vertebra	0.49782082
+NO		0.19869465
+Non-cancerous tonsil tissule	lymph node	0.38595885
+non-gastric cancer stem cells		0.15614852
+Non-healing ulcer		-0.011324342
+Non-labouring Myometrium	myometrium	0.64431834
+Non-metastatic lymph node	lymph node	0.6847736
+non-mucinous colorectal cancer tissue	rectum;colon	0.36645964
+non-neoplastic human breast tissue	breast	0.36827415
+non-parenchymal cells		0.19958186
+Non-small cell lung cancer (organ chip)	lung	0.30271497
+Non-tumorigenic epithelial cell line		0.091827236
+non_lesion_skin	skin of body	0.4186321
+Noncancerous Ear Skin	skin of body;ear	0.5359779
+Noncancerous liver tissue	liver	0.4908901
+None3		0.23657644
+None4		0.21647927
+None5		0.24274783
+None6		0.28189448
+None8		0.26766995
+None9		0.23601176
+Nonunion bone tissue	bone tissue	0.63184005
+normal		0.16539855
+Normal Adult Human Lymphatic Microvascular Endothelial Cells, Dermal-Derived (HMVEC-dLy)	dermis;microvascular endothelium;lymphatic vessel	0.72440046
+normal aganglionic of Hirschsprung's disease (HSCR)	blood	0.02544228
+normal ascending aorta	ascending aorta	0.6150169
+Normal Breast	breast	0.51126766
+Normal breast tumor adjacent	breast	0.44471475
+normal bronchial/tracheal epithelia	bronchus	0.46039233
+Normal Colon	colon	0.69002885
+normal colorectal tissue1	rectum;colon	0.53443116
+normal colorectal tissue10	rectum;colon	0.49881792
+normal colorectal tissue11	rectum;colon	0.54666656
+normal colorectal tissue2	rectum;colon	0.54135966
+normal colorectal tissue3	rectum;colon	0.53901607
+normal colorectal tissue4	rectum;colon	0.59166926
+normal colorectal tissue5	rectum;colon	0.5624308
+normal colorectal tissue6	rectum;colon	0.5461781
+normal colorectal tissue7	rectum;colon	0.5531695
+normal colorectal tissue8	rectum;colon	0.55312955
+normal colorectal tissue9	rectum;colon	0.53553617
+Normal Control synovial tissues	synovial membrane of synovial joint	0.62191755
+normal epithelium	epithelium	0.7498741
+Normal gastric epithelial tissue	stomach	0.4028006
+Normal healthy human umbilical artery	umbilical artery	0.76689327
+normal human bronchial epithelium	epithelium of bronchus	0.7612699
+Normal human liver cells	liver	0.5283969
+normal human nasal epithelium	olfactory epithelium	0.5806772
+normal intestinal mucosal tissues	small intestine	0.5362997
+Normal liver tissue	liver	0.60320705
+normal lungs	lung	0.44895798
+Normal lymph node site of esophageal carcinoma	lymph node;esophagus	0.65827006
+Normal nasal mucosal tissue	nasal cavity mucosa	0.7255685
+normal nasopharyngeal epithelial tissues	nasopharynx	0.69878405
+Normal Omentum tissue	omentum	0.69747806
+Normal pancreatic duct	pancreatic duct	0.74626064
+normal skin	skin of body	0.5113826
+Normal skin at the periphery of the melanoma lesion	skin of body	0.45068467
+normal stomach tissue	stomach	0.5112335
+Normal tissue adjacent to the primary tumor of esophageal carcinoma	esophagus	0.4773052
+normal tissue adjacent to the tumor		0.11325312
+normal tissue of peritumoral localization	oral cavity	0.25435624
+normal tissues adjacent to tumors		0.1289823
+Normalcolontissue	colon	0.5328528
+nose swab sample	nose	0.6507937
+not applicable-1		0.11244516
+not applicable-2		0.14359012
+not applicable-3		0.14758618
+not applicable-4		0.12171432
+not applicable-5		0.14816122
+not applicable-6		0.18280882
+not applicable1		0.17955892
+not applicable10		0.14577071
+not applicable11		0.18619852
+not applicable12		0.17544682
+not applicable13		0.1918323
+not applicable14		0.18496977
+not applicable15		0.1745765
+not applicable16		0.1898171
+not applicable2		0.17253697
+not applicable3		0.18471962
+not applicable4		0.17356932
+not applicable5		0.19082887
+not applicable6		0.2279029
+not applicable7		0.20094448
+not applicable8		0.21521333
+not applicable9		0.20951772
+not applicable_1		0.11101968
+not applicable_2		0.12851742
+not applicable_3		0.14538029
+not applicable_4		0.11044055
+not applicable_5		0.14224133
+not applicable_6		0.17358163
+not applicable_7		0.13600035
+not applicable_8		0.14794107
+not applicable_9		0.13996749
+not application		0.113154575
+not known		0.17397353
+Not suitable		0.048038304
+not-applicable		0.12385144
+notcollect		0.11748958
+NP tissue	nucleus pulposus	0.33835515
+NSCKC Adenocarcinoma		0.11192732
+Nucleus pulposus-derived	nucleus pulposus	0.9323935
+OA synovial tissues	synovial membrane of synovial joint	0.704404
+obtained from a primary grade II chondrosarcoma of the right humerus	humerus	0.531926
+OCI-ly10	blood	0.055480357
+OCI-ly10-RX	blood	0.06738933
+Oligodendroglioma	brain	0.2579435
+OM-T	omentum	0.43624327
+omental metastases	omentum	0.5830107
+Omental metastasis from HGSOC post NACT	ovary;omentum	0.3574246
+Omental metastasis from HGSOC pre NACT	ovary;omentum	0.38222647
+omental tumour	omentum	0.6903271
+oocyte	ovary	0.74673164
+OPTN RGC axon	retina	0.46812508
+OPTN RGC soma	retina	0.2852379
+oral biopsy	oral cavity	0.6166099
+Oral cancer	oral cavity	0.69504774
+Oral cavity, tongue	tongue	0.7817872
+Oral mucosal tissue	mouth mucosa	0.84401596
+Oral Sqaumous cell carcinoma	oral cavity	0.5594212
+oral squamous cel line	oral cavity	0.6452965
+Oral submucous Fibrosis	oral cavity	0.49384928
+Oral tumor derived cell	oral cavity	0.5635072
+Orbit	eye	0.5145515
+orbital	eye	0.5102295
+orbitofrontal cortex	orbitofrontal cortex	1.0000001
+Organization		0.28980505
+organoid		0.11974522
+Organoid derived from iPSC	embryo	0.349243
+Organoid generated from a breast cancer tissue	breast	0.40912837
+organoid slice		0.16251145
+Organoid-derived cell		0.10941244
+organoids		0.1259866
+organoids generated from human induced pluripotent stem cell	embryo	0.37871274
+oropharyngeal	oropharynx	0.92430496
+Oropharyngeal small cell carcinoma	oropharynx	0.65071183
+Oropharyngeal squamous cell carcinoma	oropharynx	0.6908753
+Orophraryngeal biopsy	oropharynx	0.7803601
+OSCC in the background of OSF	oral cavity	0.29847625
+Ossified Posterior longitudinal ligament	ligament	0.6983798
+Osteoblasts	bone tissue	0.696472
+osteocyte-enriched subchondral bone	ovary;bone tissue	0.619067
+osteosarcoma bone; tumor	bone tissue	0.6730678
+osteosarcoma cells	bone tissue	0.5877577
+OV-T	ovary	0.45200306
+Ovarian	ovary	0.8632277
+Ovarian cancer	ovary	0.7234152
+Ovarian cancer ascites	ovary;ascitic fluid	0.7260168
+Ovarian cancer cell line	ovary	0.6154998
+Ovarian cancer in PDX	ovary	0.4889236
+ovarian cancer tissue	ovary	0.6741174
+Ovarian Clear Cell Carcinoma	ovary;ear	0.3474752
+ovarian endometrioma	ovary;endometrium	0.83251786
+ovarian granular cells1	ovary	0.5983295
+ovarian granular cells2	ovary	0.60531044
+ovarian granular cells3	ovary	0.5846993
+ovarian granular cells4	ovary	0.61196935
+ovarian granular cells5	ovary	0.54668754
+ovarian granular cells6	ovary	0.5445004
+Ovarian Primary Tumor	ovary	0.69754934
+ovarian tissue	ovary	0.8087527
+Ovarian Tumor Tissue	ovary	0.68972665
+Ovarian Tumour	ovary	0.72710896
+ovarian1	ovary	0.82865894
+ovarian2	ovary	0.808863
+ovarian3	ovary	0.7599937
+ovarian4	ovary	0.8048031
+ovarian5	ovary	0.765654
+ovarian6	ovary	0.6754668
+ovarian7	ovary	0.781989
+ovarian8	ovary	0.78460544
+ovarian9	ovary	0.7707489
+Ovarium	ovary	0.90988564
+Ovary tissue	ovary	0.8580222
+OVAT	ovary	0.5633311
+OVC		0.26903248
+oviduct epithelium	oviduct epithelium	1.0
+Pacnreatic Islet	islet of Langerhans	0.42683077
+paired normal tissue		0.1868104
+paired-end		0.18209058
+palatal gingival tissue	gingiva	0.80867094
+palcenta	placenta	0.3953425
+Palpebral adipose	adipose tissue	0.66094637
+PANC-1 subcutaneous tumor in nude mice	skin of body;pancreas	0.29448125
+pancrative cancer cell 1	pancreas	0.4524232
+pancrative cancer cell 2	pancreas	0.4058196
+pancrative cancer cell 3	pancreas	0.42617634
+pancrative cancer cell 4	pancreas	0.40092474
+pancrative cancer cell 5	pancreas	0.4391717
+pancrative cancer cell 6	pancreas	0.37404484
+pancrative cancer cell 7	pancreas	0.42396358
+pancrative cancer cell 8	pancreas	0.37851924
+pancrative cancer cell 9	pancreas	0.43964118
+Pancreas (tumor)	pancreas	0.8622933
+pancreas and adjacent tissues	pancreas	0.8428524
+Pancreas Cancer	pancreas	0.84075147
+pancreas islet	islet of Langerhans	0.44307768
+Pancreas stage	pancreas	0.82552814
+Pancreas tumor	pancreas	0.8422612
+Pancreas tumour	pancreas	0.8216339
+pancreas/duct	pancreatic duct	0.9075662
+Pancreas; Pancreatic duct; Epithelial cell carcinoma	pancreatic duct	0.7638336
+Pancreatic	pancreas	0.9429946
+Pancreatic Cancer	pancreas	0.81802344
+pancreatic cancer1	pancreas	0.7437059
+pancreatic cancer10	pancreas	0.68672657
+pancreatic cancer11	pancreas	0.7562535
+pancreatic cancer12	pancreas	0.71960974
+pancreatic cancer13	pancreas	0.72699016
+pancreatic cancer14	pancreas	0.7175852
+pancreatic cancer15	pancreas	0.76123583
+pancreatic cancer16	pancreas	0.69505376
+pancreatic cancer17	pancreas	0.72967273
+pancreatic cancer18	pancreas	0.74160135
+pancreatic cancer19	pancreas	0.71499836
+pancreatic cancer2	pancreas	0.71720517
+pancreatic cancer20	pancreas	0.6427687
+pancreatic cancer21	pancreas	0.6676039
+pancreatic cancer22	pancreas	0.7153555
+pancreatic cancer24	pancreas	0.7703377
+pancreatic cancer25	pancreas	0.76571214
+pancreatic cancer26	pancreas	0.7340214
+pancreatic cancer27	pancreas	0.7241894
+pancreatic cancer3	pancreas	0.7018324
+pancreatic cancer4	pancreas	0.77775085
+pancreatic cancer5	pancreas	0.74130076
+pancreatic cancer6	pancreas	0.7478423
+pancreatic cancer7	pancreas	0.7600444
+pancreatic cancer8	pancreas	0.77594984
+pancreatic cancer9	pancreas	0.76944727
+pancreatic duct	pancreatic duct	1.0000002
+Pancreatic ductal adenocarcinoma	pancreatic duct	0.758163
+pancreatic ductal adenocarcinoma cell line	pancreatic duct	0.7370734
+Pancreatic exocrine tissue	pancreas	0.80192643
+Pancreatic islets	islet of Langerhans	0.4595065
+Pancreatic somatostatinoma	pancreas	0.6695036
+Pancreatic tissue	pancreas	0.9065257
+Pancreatic tumor	pancreas	0.8234454
+pancreatic tumor tissue	pancreas	0.7852519
+Pancridia	pancreas	0.41747195
+Papillary thyroid carcinoma	thyroid gland	0.63609475
+paraaortic lymph node	paraaortic lymph node	1.0
+Paracancerous sample of BRCA sample ID:429752	breast	0.11338772
+Paracancerous sample of BRCA sample ID:430223	breast	0.11374348
+Paracancerous sample of BRCA sample ID:430299	breast	0.15166351
+Paracancerous sample of BRCA sample ID:440601	breast	0.106714234
+Paracancerous sample of BRCA sample ID:440634	breast	0.12945704
+Paracancerous sample of BRCA sample ID:440796	breast	0.118945405
+Paracancerous tissue		0.123773254
+Paraneoplastic tissue of laryngeal squamous cell carcinoma	larynx	0.6219973
+Paraspinal muscle	skeletal muscle tissue	0.53625065
+paraspinal_mass		0.16681722
+paratumor tissue of pancreas	pancreas	0.7604085
+paraxial mesoderm	paraxial mesoderm	1.0000001
+parotid	parotid gland	0.9031718
+parotid salivary gland	parotid gland	0.92008996
+Partial laryngectomy(laser)	larynx	0.551991
+patient ascites fluid 26 days post CAR T infusion	ascitic fluid;blood	0.36601588
+patient ascites fluid 7 days post CAR T infusion	ascitic fluid;blood	0.41365597
+Patient derived cells isolated from mouse PDX (Brain)	brain	0.19295649
+patient derived sAML	blood	0.1531958
+Patient Derived Xenograft cells	blood	0.25614026
+Patient knee cartilage 1	cartilage tissue	0.6441005
+Patient knee cartilage 2	cartilage tissue	0.63946337
+Patient knee cartilage 3	cartilage tissue	0.59960294
+Patient Normal Fat Sample	adipose tissue	0.45427492
+Patient resected meningies	meninx	0.3748945
+Patient resected tumor		0.12645657
+Patient Tumor Sample		0.14759481
+patient-derived glioma cells	brain	0.27070168
+Patient-derived lymphoma tissue	blood	0.25943956
+patient-derived organoid		0.1043775
+patient-derived organoid (lung cancer)	lung	0.4277591
+Patient-derived organoids		0.107267566
+Patient-derived tumor organoid		0.10868063
+Patient-derived tumor-infiltrating lymphocyes, CD137 positive	blood	0.30101964
+patient-derived xenograft		0.11818583
+PBMC derived cells	blood	0.270478
+PBMC from HIV-negative individual	blood	0.16828787
+PBMC from person living with HIV on suppressive ART	blood	0.11305746
+PBMC from umbilical cord blood	blood;umbilical cord blood	0.72358936
+PBMC1	blood	0.18623254
+PBMC10	blood	0.16712992
+PBMC11	blood	0.20417984
+PBMC12	blood	0.22195515
+PBMC13	blood	0.21367443
+PBMC14	blood	0.20705923
+PBMC15	blood	0.1951856
+PBMC16	blood	0.2372362
+PBMC17	blood	0.22066256
+PBMC18	blood	0.20816022
+PBMC19	blood	0.35339004
+PBMC2	blood	0.17359701
+PBMC20	blood	0.21699814
+PBMC21	blood	0.15196078
+PBMC22	blood	0.16502908
+PBMC23	blood	0.20927311
+PBMC24	blood	0.18181747
+PBMC26	blood	0.19569908
+PBMC27	blood	0.19734448
+PBMC28	blood	0.18974403
+PBMC29	blood	0.19420046
+PBMC3	blood	0.1883704
+PBMC30	blood	0.18139881
+PBMC31	blood	0.21823485
+PBMC32	blood	0.17201313
+PBMC33	blood	0.18231468
+PBMC34	blood	0.2512924
+PBMC35	blood	0.14470737
+PBMC36	blood	0.18615699
+PBMC37	blood	0.1840637
+PBMC38	blood	0.18992886
+PBMC39	blood	0.17001906
+PBMC4	blood	0.19415683
+PBMC40	blood	0.19466123
+PBMC41	blood	0.23145327
+PBMC42	blood	0.17922853
+PBMC43	blood	0.20419686
+PBMC44	blood	0.18858111
+PBMC45	blood	0.20131035
+PBMC46	blood	0.23191448
+PBMC47	blood	0.17173308
+PBMC48	blood	0.1994761
+PBMC49	blood	0.23583236
+PBMC5	blood	0.14105727
+PBMC51	blood	0.15197995
+PBMC52	blood	0.11838708
+PBMC53	blood	0.14506653
+PBMC54	blood	0.16268432
+PBMC55	blood	0.15671593
+PBMC56	blood	0.14444622
+PBMC57	blood	0.12033039
+PBMC58	blood	0.15690121
+PBMC59	blood	0.17812644
+PBMC6	blood	0.13790089
+PBMC60	blood	0.08269617
+PBMC61	blood	0.12444018
+PBMC62	blood	0.122086965
+PBMC63	blood	0.13991374
+PBMC64	blood	0.09475213
+PBMC65	blood	0.09175146
+PBMC66	blood	0.13799454
+PBMC67	blood	0.119635776
+PBMC68	blood	0.1532129
+PBMC7	blood	0.13663773
+PBMC8	blood	0.190575
+PBMC9	blood	0.25460112
+PBMC_1	blood	0.23089606
+PBMC_2	blood	0.19921544
+PBMCs from one individual	blood	0.27916417
+PBMCs from the same one individual	blood	0.2904959
+PBMCs from Whole blood	blood	0.57090086
+PBMCs, in vitro culture	blood	0.1817813
+PBMNCs	blood	0.25196448
+PCLS in EM for 144 h	lung	0.12391124
+PCSS from SSc patients	skin of body	0.019236496
+pDCs differentiated from human hematopoietic stem and progenitor cells from cord blood	umbilical cord blood	0.4332937
+PDLSC	periodontal ligament	0.28425273
+Pdo		0.2307084
+PDX tumor tissue 1		0.07257371
+PDX tumor tissue 2		0.13550591
+PDX tumor tissue 3		0.13550784
+PDX tumor tissue 4		0.16500248
+PDX tumor tissue 5		0.15998663
+PDX tumor tissue 6		0.14469083
+PDX, primary		0.13630646
+PDX, X-radiation therapy resistant		0.040664647
+Pectoralis major muscle tissue	pectoralis major	0.86577773
+Pediatric hepatocellular carcinoma	liver	0.3797475
+PEL, ascites	ascitic fluid	0.53058887
+pelvic bone	innominate bone	0.4778724
+Pelvic mass	pelvic girdle region	0.75655293
+Pelvis	bone tissue	0.26589355
+Peri-T		0.18992636
+Perianal Fistula	anus	0.2935832
+Pericardial effusion	cardia of stomach	0.31751007
+perientheseal bone	bone tissue;cartilage tissue	0.42431965
+periheral blood	blood	0.5973458
+periodontal granulation tisse	periodontium	0.530919
+Periodontal granulation tissue	periodontium	0.6795724
+periodontal ligament stem cell	ligament;periodontal ligament	0.75500816
+periodontal ligament stem cells	ligament;periodontal ligament	0.76763713
+Periodontal ligament tissue	periodontal ligament	0.9580986
+periodontal tissue	periodontium	0.9242888
+periodontium	periodontium	0.9999999
+Periosteum long bone	bone tissue;periosteum	0.79242206
+Peripehral blood	blood	0.5636222
+periperal blood mononuclar cells	blood	0.46586165
+Peripheral B cells	blood	0.4391731
+peripheral blood	blood	0.7413395
+peripheral blood (Lymphocytes)	blood	0.5934963
+Peripheral blood (monocyte)	blood	0.5413679
+peripheral blood + endometrium	blood;endometrium	0.827027
+peripheral blood and tumor tissue	blood	0.55725384
+Peripheral blood B cells	blood	0.5421364
+peripheral blood monocyte	blood	0.5001621
+peripheral blood mononuclear cell (PBMC)	blood;ear	0.3321776
+Peripheral Blood Mononuclear Cells	blood;ear	0.35477537
+peripheral blood mononuclear cells (PBMCs)	blood;ear	0.31277326
+Peripheral blood mononuclear cells induced macrophages	blood;ear	0.24979693
+Peripheral blood mononuclear cells or tumor	blood;ear	0.35663402
+peripheral blood neutrophils	blood	0.478477
+Peripheral blood of CRC patients	blood;colon	0.37252238
+Peripheral blood of humanized mice	blood	0.25655958
+Peripheral Blood/PBMCs	blood	0.5127481
+Peripheral nerve tumor	nerve	0.6055009
+Peripheral NK cells	blood	0.23217638
+peripheral region of retina tissue	peripheral region of retina	0.9518546
+peripheral vasculature	blood vessel	0.6153868
+Peripheral Vein	vein	0.7407311
+Peripheral venous blood	blood	0.67584676
+peripheral-blood derived CD4+ T cells	blood	0.3746568
+Peripheralblood	blood	0.3316661
+Peripheric blood	blood	0.6841723
+Periphery (Akri)		0.10344395
+peritoneal cavity	peritoneal cavity	1.0000001
+Peritumoral Colon	colon;oral cavity	0.5910485
+Peritumoral Liver	liver;oral cavity	0.45477086
+Periumbilical Adipose Tissue	adipose tissue of abdominal region	0.62367237
+PF (anterior-posterior foregut)	foregut;endoderm	0.5587275
+Phosphaturic mesenchimal tumor	connective tissue	0.16487077
+Pilocytic astrocytoma, CNS WHO 1	central nervous system	0.2892557
+pilocyticastrocytoma	brain	0.18949398
+PitNET	pituitary gland	0.3772615
+PitNETs	pituitary gland	0.36459732
+Pituitary	pituitary gland	0.933685
+pituitary adenoma	pituitary gland	0.8048353
+Pituitary neuroendocrine tumor (PitNET)	brain;pituitary gland	0.6538155
+PKD kidney cyst	kidney	0.5668391
+PKD kidney microcystic	kidney	0.5598952
+Placenta (Deep placenta)	placenta	0.7751061
+Placenta (Maternal - Fetal interface)	placenta	0.83103377
+placenta villous explants	chorionic villus	0.531103
+placental choriocarcinoma	placenta	0.5918523
+placental villous macrophages of fetal origin	chorionic villus;blood	0.458717
+placental villous tissue	chorionic villus	0.66986305
+placental villus tissues	chorionic villus	0.6944734
+Plasma	blood	0.61804897
+plasma before radical prostatectomy.	blood;prostate gland	0.5723177
+plasma-derived extracellular vesicles	blood	0.27847788
+Plasmacytoma	blood	0.25142783
+plasmid library		0.034866624
+Platelet CD147	blood	0.3349696
+Platelets of venous blood	blood	0.5852007
+Pleural Mesothelium Re-biopsy	pleura;lung	0.5148409
+Pleural_effusion	pleural effusion	0.95581764
+PLNB		0.19585414
+PLNH		0.17701961
+PLNH_Rep1B		0.16362992
+PLNH_Rep2B		0.20155929
+PLNs	lymph node	0.123832755
+PLNT		0.23724411
+PMP tumor		0.19836433
+Polyp		0.14947334
+Pooled Tumor		0.12876728
+pooled:blood,bone marrow	blood;bone marrow	0.76897424
+pooled:blood,colonic epithelium,jejunal epithelium,lung,bone marrow,mesenteric lymph node,lamina propria of mucosa of colon,thoracic lymph node,epithelial lining fluid,jejunum lamina propria	blood;colonic epithelium;jejunal epithelium;lung;bone marrow;mesenteric lymph node;lamina propria of mucosa of colon;thoracic lymph node;epithelial lining fluid;jejunum lamina propria	0.8975652
+pooled:blood,jejunal epithelium,inguinal lymph node,lung,mesenteric lymph node,thoracic lymph node,epithelial lining fluid,jejunum lamina propria	blood;jejunal epithelium;inguinal lymph node;lung;mesenteric lymph node;thoracic lymph node;epithelial lining fluid;jejunum lamina propria	0.8997465
+pooled:blood,jejunal epithelium,inguinal lymph node,lung,spleen,bone marrow,mesenteric lymph node,thoracic lymph node,epithelial lining fluid,jejunum lamina propria	blood;jejunal epithelium;inguinal lymph node;lung;spleen;bone marrow;mesenteric lymph node;thoracic lymph node;epithelial lining fluid;jejunum lamina propria	0.89851624
+pooled:blood,jejunal epithelium,inguinal lymph node,lung,spleen,bone marrow,mesenteric lymph node,thoracic lymph node,jejunum lamina propria	blood;jejunal epithelium;inguinal lymph node;lung;spleen;bone marrow;mesenteric lymph node;thoracic lymph node;jejunum lamina propria	0.89433056
+pooled:blood,jejunal epithelium,inguinal lymph node,lung,spleen,mesenteric lymph node,thoracic lymph node,epithelial lining fluid,jejunum lamina propria	blood;jejunal epithelium;inguinal lymph node;lung;spleen;mesenteric lymph node;thoracic lymph node;epithelial lining fluid;jejunum lamina propria	0.9002503
+pooled:blood,jejunal epithelium,jejunum lamina propria	blood;jejunal epithelium;jejunum lamina propria	0.87089443
+pooled:blood,jejunal epithelium,lung,spleen,bone marrow,mesenteric lymph node,thoracic lymph node,jejunum lamina propria	blood;jejunal epithelium;lung;spleen;bone marrow;mesenteric lymph node;thoracic lymph node;jejunum lamina propria	0.8922057
+pooled:blood,jejunal epithelium,lung,spleen,bone marrow,thoracic lymph node	blood;jejunal epithelium;lung;spleen;bone marrow;thoracic lymph node	0.84059274
+pooled:blood,jejunal epithelium,lung,spleen,bone marrow,thoracic lymph node,epithelial lining fluid,jejunum lamina propria	blood;jejunal epithelium;lung;spleen;bone marrow;thoracic lymph node;epithelial lining fluid;jejunum lamina propria	0.88949823
+pooled:blood,jejunal epithelium,lung,spleen,bone marrow,thoracic lymph node,jejunum lamina propria	blood;jejunal epithelium;lung;spleen;bone marrow;thoracic lymph node;jejunum lamina propria	0.8794445
+pooled:blood,jejunal epithelium,spleen,bone marrow,mesenteric lymph node,thoracic lymph node,jejunum lamina propria	blood;jejunal epithelium;spleen;bone marrow;mesenteric lymph node;thoracic lymph node;jejunum lamina propria	0.8961079
+pooled:blood,spleen,bone marrow,mesenteric lymph node,thoracic lymph node	blood;spleen;bone marrow;mesenteric lymph node;thoracic lymph node	0.8435502
+pooled:blood,spleen,liver,bone marrow,mesenteric lymph node,thoracic lymph node	blood;spleen;liver;bone marrow;mesenteric lymph node;thoracic lymph node	0.8359889
+pooled:blood,spleen,thymus,bone marrow,mesenteric lymph node,thoracic lymph node	blood;spleen;thymus;bone marrow;mesenteric lymph node;thoracic lymph node	0.84401315
+pooled:bone marrow,mesenteric lymph node	bone marrow;mesenteric lymph node	0.8364178
+pooled:jejunal epithelium	jejunal epithelium	0.7751531
+pooled:jejunal epithelium,jejunum lamina propria	jejunal epithelium;jejunum lamina propria	0.8514223
+pooled:jejunal epithelium,lung,liver,jejunum lamina propria	jejunal epithelium;lung;liver;jejunum lamina propria	0.8102183
+pooled:jejunal epithelium,thoracic lymph node,jejunum lamina propria	jejunal epithelium;thoracic lymph node;jejunum lamina propria	0.8662951
+pooled:liver,jejunum lamina propria	liver;jejunum lamina propria	0.8281892
+pooled:lung,jejunum lamina propria	lung;jejunum lamina propria	0.8500451
+pooled:lung,liver	lung;liver	0.6306565
+pooled:lung,spleen,bone marrow,mesenteric lymph node,thoracic lymph node	lung;spleen;bone marrow;mesenteric lymph node;thoracic lymph node	0.8200319
+pooled:lung,spleen,thoracic lymph node	lung;spleen;thoracic lymph node	0.76726365
+pooled:mesenteric lymph node	mesenteric lymph node	0.7981056
+pooled:skin of body,mesenteric lymph node	skin of body;mesenteric lymph node	0.7862918
+pooled:skin of body,mesenteric lymph node,jejunum lamina propria	skin of body;mesenteric lymph node;jejunum lamina propria	0.8272085
+pooled:skin of body,spleen,bone marrow,mesenteric lymph node,thoracic lymph node	skin of body;spleen;bone marrow;mesenteric lymph node;thoracic lymph node	0.8091511
+pooled:skin of body,thymus	skin of body;thymus	0.7152174
+pooled:spleen,bone marrow	spleen;bone marrow	0.78883
+pooled:spleen,bone marrow,mesenteric lymph node,thoracic lymph node	spleen;bone marrow;mesenteric lymph node;thoracic lymph node	0.8242148
+pooled:spleen,mesenteric lymph node	spleen;mesenteric lymph node	0.7869752
+pooled:spleen,mesenteric lymph node,thoracic lymph node	spleen;mesenteric lymph node;thoracic lymph node	0.8163846
+pooled:spleen,thoracic lymph node	spleen;thoracic lymph node	0.7892726
+portal vein	portal vein	1.0
+Post-mortem brain (DLPFC) tissue	dorsolateral prefrontal cortex	0.39509562
+post_NACT tumor		0.13172573
+Posterior Foregut stage	foregut;endoderm	0.61349005
+postmortem cerebellum tissue	cerebellum	0.65208846
+Postmortem Prefrontal Cortex	prefrontal cortex	0.77233094
+Postnatal Thymus	thymus	0.6776673
+PRAD	prostate gland	0.37783158
+Pre-access vein	vein	0.57938
+pre_NACT tumor		0.14348216
+precancerous tissue		0.06578179
+Precision-cut skin slices (PCSS) from SSc patients	skin of body	0.24397059
+Preipheral blood	blood	0.6423673
+Primary activated CD4 cells from PBMC	blood	0.24205709
+primary aortic vascular smooth muscle cell	aorta;smooth muscle tissue	0.7299219
+Primary B cells	blood	0.25308895
+Primary Breast Tumor	breast	0.60332614
+Primary bronchial airway epithelial cells	bronchus	0.5893319
+primary ccRCC	kidney	0.2305631
+Primary CD14+ cells	blood	0.22381598
+Primary Cell Culture		0.0555348
+primary coronary artery	coronary artery	0.7915919
+Primary erythroid cells	blood	0.33050263
+Primary GBM tumor patient 39	brain	0.18750067
+Primary GICs patient 39	brain	0.13890883
+Primary GICs patient 67	brain	0.15500453
+Primary glioblastoma tumor	brain	0.35142165
+Primary Granulocytes	blood	0.26404098
+Primary hepatocellular carcinoma tissue	liver	0.43848932
+Primary Human Bronchial Epithelial Cells	bronchus	0.60249496
+Primary human CD4+ T cells	blood	0.2674694
+primary human endometrial stromal cells	endometrium	0.7057147
+Primary human hepatic stellate cells from liver tissues	liver	0.5016254
+primary human hepatocytes	liver	0.4553383
+Primary human islets	islet of Langerhans	0.45649812
+primary human lymphocytes	blood	0.24040605
+primary human T cells	blood	0.20074885
+Primary Human Trabecular Meshwork Cells	eye trabecular meshwork	0.74251086
+Primary human umbilical vein endothelial cells1	umbilical vein;vein	0.5851289
+Primary human umbilical vein endothelial cells2	umbilical vein;vein	0.5941218
+Primary human umbilical vein endothelial cells3	umbilical vein;vein	0.60155976
+primary internal thoracic artery	internal thoracic artery	0.90586084
+primary invasive EOC tumor	ovary	0.3135591
+primary keratinocyte	skin epidermis	0.51096976
+primary lung	lung	0.6746707
+primary nasal epithelial cells	nose	0.3611518
+primary nucleus pulposus cells	nucleus pulposus	0.81323206
+primary osteoarthritic chondrocytes	cartilage tissue	0.6026103
+Primary T cell	blood	0.20259507
+primary tumor resection		0.15719023
+Primary tumor site of esophageal carcinoma xenografts	esophagus	0.5290025
+Primary tumor tissue(HepG2)	liver	0.3190415
+Primary tumor tissue(SW480)		0.08201942
+Primary tumour		0.18538786
+Primay Tumor		0.14133964
+Primitive Neuro-Ectodermal Tumor	dermis;brain;ectoderm	0.5916023
+pro-B mix linage leukemia (MLL) cell line	blood	0.25444514
+pro-monocytic model cell line		0.09569584
+Proliferative vitreoretinopathy membranes, Male, Proliferative vitreoretinopathy stage C	retina	0.46935824
+Prostate	prostate gland	0.90257883
+Prostate adenocarcinoma vertebral metastases	prostate gland;vertebra	0.6852056
+Prostate cancer adjacent tissue	prostate gland	0.75807047
+prostate cancer cell line	prostate gland	0.7078516
+prostate cancer cell lines	prostate gland	0.60521114
+Prostate cancer epithelial cells	prostate gland	0.60403115
+Prostate cancer PDX	prostate gland	0.5642099
+Prostate cancer tissue	prostate gland	0.7892349
+prostate gland biopsy	prostate gland	0.82437235
+prostate tumor cell line	prostate gland	0.7021289
+prostate, lung, breast, liver, neuroblastoma, lymphoma, bone	lung;liver;prostate gland;bone tissue;brain;breast;nervous system	0.7270013
+prostate; derived from brain metastatic site	prostate gland;brain	0.69259626
+prostate; derived from LNCaP cells grown in the absence of androgens	prostate gland	0.5210149
+prostate; derived from xenograft serially propagated in mice	prostate gland	0.42579618
+prostatectomy	prostate gland	0.69741374
+prostatic cancer	prostate gland	0.77420646
+proximal ascending aorta	ascending aorta	0.8510233
+Pterygium	conjunctiva	0.327349
+pulmonary	lung	0.7641038
+Pulmonary endarterectomy specimen	lung;heart	0.3315765
+pulmonary fibroblast	lung	0.4870255
+Pulmonary pleomorphic carcinoma	lung	0.3799649
+Pulp tissue	dental pulp	0.8520946
+PVNS synovial tissues	synovial membrane of synovial joint	0.56310904
+Quad		0.18161437
+quadriceps		0.06672617
+RBC depleted leukocytes	blood	0.26651374
+RBNS		0.18072784
+RDD lesion		0.14106224
+rectal cancer	rectum;colon	0.7340027
+rectal tissue sample	rectum;colon	0.67897063
+rectum**	rectum	0.90867746
+rectum/rectal sigmoid	rectum;sigmoid colon	0.9061202
+rectus abdominis muscle	rectus abdominis muscle	1.0
+Recurrent		0.19040295
+Recurrent GBM tumor patient 39	brain	0.20546845
+Recurrent GBM tumor patient 67	brain	0.21764395
+Recurrent GICs patient 39	brain	0.17609519
+Recurrent GICs patient 67	brain	0.17151849
+recurrent tumor TILs		0.12347376
+REH		0.2467395
+ReN		0.26453912
+Renal cancer	kidney	0.6297622
+renal cell carcinoma	kidney	0.5076465
+renal mesangial	kidney	0.5880575
+renal papilla	renal papilla	1.0
+resected lung tumor tissue	lung	0.50597304
+resected tissue, FFPE		0.2126213
+resected tumor		0.18581551
+resected tumor sample from 10 mg cohort - Replicate 1		0.105107136
+resected tumor sample from 10 mg cohort - Replicate 2		0.13347073
+resected tumor sample from 10 mg cohort - Replicate 3		0.1175991
+resected tumor sample from 12.5 mg cohort - Replicate 1		0.2007645
+resected tumor sample from 12.5 mg cohort - Replicate 2		0.21920559
+resected tumor sample from 12.5 mg cohort - Replicate 3		0.20720866
+resected tumor sample from 15 mg cohort - Replicate 1		0.18275519
+resected tumor sample from 15 mg cohort - Replicate 2		0.20670119
+resected tumor sample from 15 mg cohort - Replicate 4		0.20549685
+resected tumor sample from 15 mg cohort - Replicate 5		0.20737046
+resected tumor sample from 15 mg cohort - Replicate 6		0.19868642
+resected tumor sample from 2.5 mg cohort - Replicate 1		0.20145896
+resected tumor sample from 2.5 mg cohort - Replicate 2		0.21335569
+resected tumor sample from 2.5 mg cohort - Replicate 3		0.21349472
+resected tumor sample from 5 mg cohort - Replicate 1		0.17697084
+resected tumor sample from 5 mg cohort - Replicate 2		0.20477563
+resected tumor sample from 5 mg cohort - Replicate 3		0.1923473
+Residual xenograft tumor		0.083017446
+Retina Tumor	retina	0.73069733
+retinal endothelial cells	retina	0.66341007
+retinal organoid	retina	0.62578565
+retinal organoids	retina	0.56887585
+retinas	retina	0.93182033
+retinoblastoma	eye	0.35135964
+Retromolar	dentition;cheek	0.2870631
+Retronolar	cheek	0.12758006
+rhabdomyosarcoma	skeletal muscle tissue	0.4082845
+Rhabdomyosarcoma cell line	skeletal muscle tissue	0.41053724
+Rhabdomyosarcoma patient-derived xenograft	skeletal muscle tissue	0.37736988
+Right acetabulum	hip joint	0.3954838
+Right femoral head	femur;oral cavity	0.55322134
+Right femural head	femur	0.68076444
+Right hip lesion	hip joint	0.69457775
+Right Illiac lesion	pelvic girdle region	0.19248329
+Right knee	knee joint	0.59541124
+Right lower alveolus	alveolar ridge	0.44123384
+right lower lung	lung	0.6697983
+Right Lower Lung Lobe	lung	0.64532185
+right pelvic peritoneum	peritoneum	0.7915266
+Right semicolon	colon	0.60480654
+Right semicolon**	colon	0.552723
+Right thigh lesion	skeletal muscle tissue	0.3347268
+right upper lung	lung	0.5805727
+Right Venricular	heart right ventricle	0.78900117
+Right ventricular septum	cardiac septum	0.83581966
+right-sided colon	colon	0.6710329
+RKO		0.13680422
+RL		0.19597602
+RL_NAWM	cerebral hemisphere white matter	0.12749377
+RL_NAWM/AL foamy_NAWM	cerebral hemisphere white matter	0.08835683
+Rostral halves of microfluidic neural tube-like structures	neural tube	0.5430207
+ROV-T	ovary	0.24138516
+RP Cell Culture		0.10599547
+RPM T58A MYC Cell Culture		0.101330996
+RPM T58A MYC Xenograft		0.15099394
+RPM WT MYC Cell Culture		0.03331649
+RPM WT MYC Xenograft		0.09586718
+RPM Xenograft		0.13929859
+Rt. Tube	fallopian tube	0.45696348
+RV Heart	heart;ear	0.2821723
+RVOT myocardium	myocardium	0.6402148
+Salivary	saliva-secreting gland	0.786733
+Salivary extracellular vesicles	saliva-secreting gland	0.62061566
+Salivary gland organoid	saliva-secreting gland	0.78383726
+salivary gland tumor	saliva-secreting gland	0.85327417
+Salivary grand of humanized mice	saliva-secreting gland	0.44420585
+Sarcoma	connective tissue	0.29231596
+Sarcoma vertebral metastases	vertebra	0.52312195
+sarcoma, fibroblast, melanoma, colon, kidney, bladder	colon;kidney;urinary bladder	0.49620557
+SCBC	urinary bladder	0.15149458
+SCLC PDX tumor	lung	0.19594496
+SCLC tumor	lung	0.21951962
+scrotum	scrotum	1.0
+serous ovarian cancer	ovary	0.5083481
+serum	blood	0.5601623
+Serum derived Evs	blood	0.41511652
+SEV		0.3072257
+SF		0.2789193
+SFG		0.2284841
+Shoulder Capsule	articular capsule	0.6334061
+shoulder_mass	shoulder joint	0.68871915
+SHSHY-5 cell line	nervous system	0.1862781
+Sigma		0.20023091
+Sigmoid colon**	sigmoid colon	0.9284181
+SiHA	uterine cervix	0.010866059
+single cell human iPSC-derived neuron, astrocyte and microglia	brain	0.2890608
+single nuclei human iPSC-derived neuron, astrocyte and microglia	brain	0.30253947
+Sinonasal inverted papilloma tissue	nose	0.3064808
+skeletal muscle (paravertebral)	vertebra;skeletal muscle tissue	0.6665906
+Skeletal muscle - Vastus lateralis	skeletal muscle tissue	0.578099
+Skeletal muscle tissue near knee joint	skeletal muscle tissue;ear	0.5289396
+Skin (arm)	skin of body	0.67785
+skin (dermis)	dermis	0.9101007
+Skin (leg)	skin of body	0.62281203
+skin 6923_A375_DTP	skin of body	0.52556044
+skin 6923_A375_Parental	skin of body	0.38547897
+skin and soft tissue, thigh, left	skin of body;skeletal muscle tissue	0.56019115
+Skin biopsy	skin of body	0.5696998
+skin biopsy from the forearm	skin of body;ear	0.28163707
+Skin Cutaneous Melanoma vertebral metastases	skin of body;vertebra	0.5862359
+skin fibroblast	skin of body	0.48364955
+Skin fibroblasts	skin of body	0.46275455
+Skin keloid	skin of body	0.63958913
+skin lesion biopsy	skin of body	0.54075843
+Skin melanoma	skin of body	0.4417311
+skin of body,thymus	thymus;skin of body	0.94795454
+Skin tape strip	skin of body	0.44977778
+Skin tissue	skin of body	0.8077839
+skin tumor	skin of body	0.6407475
+Skin, inguinal area	skin of body	0.47786653
+skin, lesional	skin of body	0.64604414
+Skin; Epidermis	skin epidermis	0.88428926
+Skin; Foreskin	prepuce	0.19832882
+skin_biopsy	skin of body	0.5097158
+SKOV3 cells	ovary	0.14679551
+SKOV3ip1 tumors		0.13331936
+Small bowel muscularis externa	small intestine	0.6671076
+small cells of bmmncs lin-	bone marrow;blood	0.20319004
+small extracellular vesicles		0.13225687
+Small Intestinal Tumor	small intestine	0.82529813
+SNU-1 cells	stomach	0.0958744
+SNU1-derived tumor	stomach	0.09566735
+soft tissue biopsy from right foot	connective tissue	0.34761456
+soft tissue tumour biopsy from left thigh	connective tissue;skeletal muscle tissue	0.45001277
+soft tissue tumour biopsy from left thumb	connective tissue	0.34660932
+soft tissue tumour biopsy from leg	connective tissue	0.42416042
+soft tissue tumour biopsy from right arm	connective tissue	0.3826488
+soft tissue tumour biopsy from right foot	connective tissue	0.3479842
+soft tissue tumour biopsy from right groin	skin of body	0.33288142
+soft tissue tumour biopsy from right hand	connective tissue	0.3725022
+soft tissue tumour biopsy from right leg	connective tissue	0.40180176
+soft tissue tumour biopsy from right thigh	connective tissue;skeletal muscle tissue	0.46478295
+soft tissue, pelvis	bone tissue	0.32589594
+soft tissue, spine	vertebra	0.38025537
+soft tissue, thigh	connective tissue;skeletal muscle tissue	0.53511816
+soft ttisue tumour biopsy from left leg		0.08872748
+Soft_tissue	external soft tissue zone	0.73474914
+Soleus skeletal muscle	skeletal muscle tissue	0.7454704
+solid tumor		0.17394027
+Somatic mesoderm (Lateral plate-derived)	lateral plate mesoderm	0.8863439
+sorted CLL cells	blood	0.3338379
+SP		0.3148099
+sperm	semen	0.7440718
+Spheroids derived from Primary Human Hepatocytes	liver	0.32605776
+Spinal cord (conus)	spinal cord	0.6918051
+Spinal cord (lumbar)	spinal cord	0.7815012
+Spinal cord (thoracic)	spinal cord	0.78819126
+spinal cord and Cultured cells	spinal cord	0.61218387
+spinal cord organoid	spinal cord	0.5441958
+spinal cord organoids	spinal cord	0.50145674
+Spinal Cord-1	spinal cord	0.7618592
+Spinal Cord-10	spinal cord	0.59864855
+Spinal Cord-11	spinal cord	0.6096944
+Spinal Cord-12	spinal cord	0.65367395
+Spinal Cord-13	spinal cord	0.7185499
+Spinal Cord-14	spinal cord	0.73293287
+Spinal Cord-15	spinal cord	0.62275875
+Spinal Cord-16	spinal cord	0.6739002
+Spinal Cord-17	spinal cord	0.679621
+Spinal Cord-18	spinal cord	0.61962634
+Spinal Cord-2	spinal cord	0.76646936
+Spinal Cord-3	spinal cord	0.6911013
+Spinal Cord-4	spinal cord	0.6667528
+Spinal Cord-5	spinal cord	0.67399573
+Spinal Cord-6	spinal cord	0.6892121
+Spinal Cord-7	spinal cord	0.69736755
+Spinal Cord-8	spinal cord	0.6500938
+Spinal Cord-9	spinal cord	0.6366359
+spine	vertebra	0.5668766
+Spine enthesis	vertebra;cartilage tissue	0.39364097
+Spleen of humanized mice	spleen	0.5439732
+spleen of PDX mouse	spleen	0.51923895
+Spleen_Rep1B	spleen	0.6532604
+Spleen_Rep2B	spleen	0.67347133
+Spleen_TEA	spleen	0.64186233
+splenic flexture	colon	0.24283776
+splenic metastasis	spleen	0.63263446
+Splenocytes	spleen	0.7727759
+squamous cell		0.078784175
+squamous cell carcinoma		0.045514293
+Squamous lung cancer	lung	0.4984846
+SSCT		0.21987575
+Stable GBM cell cultures from tumor's core	brain	0.23387893
+Stable GBM cell cultures from tumor's periphery	brain	0.2044699
+stage I LUAD tumor	lung	0.2342099
+stem cell derived microglia	brain	0.3315667
+stem cell line		0.086471006
+Stem cell-derived islet	islet of Langerhans	0.3965712
+Stem cells		0.15561792
+Sternum bone marrow	bone marrow	0.77953786
+STG		0.22714892
+Stomach (fundus)	fundus of stomach	0.93700755
+stomach antrum region	pyloric antrum	0.71384263
+stomachs	stomach	0.87677
+striated muscle tissue	striated muscle tissue	1.0000001
+Stromal vascular fractions	blood vessel	0.47082132
+subcortex	cerebral cortex	0.7059883
+subcortical	cerebral cortex	0.63968545
+Subcutaneous adipose	subcutaneous adipose tissue;skin of body	0.91113496
+Subcutaneous Adipose (thigh)	subcutaneous adipose tissue;skin of body;skeletal muscle tissue	0.7801407
+subcutaneous adipose tissue (gluteus-femoral zone)	subcutaneous adipose tissue;skin of body;oral cavity	0.78049284
+subcutis	hypodermis	0.37664735
+Subependymal Giant Cell Astrocytoma CNS WHO 1	blood;central nervous system	0.20064715
+Submucosal gland epithelium		0.060159095
+SUP-B15	blood	0.23666993
+superficial fascia	superficial fascia	0.99999994
+superior frontal gyrus	superior frontal gyrus	1.0000001
+Superior parietal (Brodmann area 7)	cerebral cortex	0.31840944
+superior temporalis gyrus	oral cavity	0.28884846
+Supermere		0.09064822
+supraspinatus muscle	supraspinatus muscle	1.0000001
+Surface airway epithelium	bronchus	0.43612218
+surgical samples or transbronchial biopsies of lungcancer patients	bronchus	0.40739673
+SVF	adipose tissue	0.08772346
+SVZ	ganglionic eminence	0.046977982
+Swab		0.18245858
+synovial fibroblast	synovial membrane of synovial joint	0.7268797
+Synovial fluid (SF)	synovial fluid	0.92274743
+Synovial Sarcoma	synovial membrane of synovial joint	0.7040647
+Synovial tisssue	synovial membrane of synovial joint	0.750936
+synovial tissue biopsie	synovial membrane of synovial joint	0.69532293
+synovial tissue in the joint capsule	synovial membrane of synovial joint	0.8101295
+Synovial tissues from Rheumatoid arthritis patients	synovial membrane of synovial joint	0.7185799
+synovium	synovial membrane of synovial joint	0.86497533
+Synovium tissue	synovial membrane of synovial joint	0.8476578
+synthetic implantation chip		0.11701699
+T acute lymphoblastic leukemia	blood	0.22051764
+T lymphocyte	blood	0.34013355
+T Lymphocytes CD4	blood	0.31680325
+T Lymphocytes CD8	blood	0.30489352
+T-cell, peripheral blood	blood	0.48700857
+tape-stripped skin	skin of body	0.47350192
+TART	testis;adrenal gland	0.20369464
+teeth	dentition	0.7862153
+teeth or blood1	dentition	0.37991944
+teeth or blood10	dentition	0.32401904
+teeth or blood11	dentition	0.37430042
+teeth or blood12	dentition	0.38931847
+teeth or blood2	dentition	0.37820557
+teeth or blood3	dentition	0.3327895
+teeth or blood4	dentition	0.36529356
+teeth or blood5	dentition	0.3663189
+teeth or blood6	dentition	0.32123917
+teeth or blood7	dentition	0.3391102
+teeth or blood8	dentition	0.35020152
+teeth or blood9	dentition	0.35924512
+TEM		0.24936718
+Temporal artery from a patient with giant cell arteritis	blood;artery;oral cavity	0.33995315
+temporomandibular joint condyle	skeletal joint;mandible	0.6154346
+testiclar biopsies	testis	0.6778114
+Testis-derived	testis	0.80792856
+TFE3-rearranged/TFEB-altered renal cell carcinoma	kidney;ear	0.35324746
+Th1 lymphocytes	blood	0.24249583
+the cancerous tissue in patient 4 with colorectal cancer	rectum;colon	0.4988007
+The first people's Hospital of Yunnan Province		-0.066319875
+the greater omentum adipose tissue	adipose tissue;omentum	0.8831153
+The inferior turbinate mucosa	inferior nasal concha	0.7232254
+the margin of the excised lung tissue	lung	0.5279716
+the matched normal tissue in patient 3 with colorectal cancer	rectum;colon	0.3803276
+the matched normal tissue in patient 5 with colorectal cancer	rectum;colon	0.43635136
+The only blood sample from a patient with primary lung cancer	blood;lung	0.4879956
+the placenta tissue	placenta	0.9158602
+The primary tumor site of esophageal carcinoma	esophagus	0.6106429
+The Second Affiliated Hospital of Anhui Medical University		0.097144604
+the spinal cord organoid	spinal cord	0.52120626
+thigh	skeletal muscle tissue	0.33677316
+Thigh, left posterior	skeletal muscle tissue	0.2704749
+tHIO, hiPSC differentiated into proximal small intestine	small intestine	0.55691946
+thoracic artery	thoracic cavity artery	0.90728307
+thoracic cavity artery	thoracic cavity artery	1.0
+THP1	blood	0.20510724
+THP1-derived macrophages	blood	0.20424885
+thymic epithelial cells derived from TEC4D6 lines	thymus	0.47602844
+thymic organoid	thymus	0.70245826
+Thymocytes	thymus	0.7903403
+Thymoma vertebral metastases	vertebra	0.50329465
+thymus epithelium	thymus epithelium;thymus	0.883746
+Thyroid	thyroid gland	0.9070331
+Thyroid cancer cell line	thyroid gland	0.67561173
+thyroid carcinoma	thyroid gland	0.7209365
+thyroid normal	thyroid gland	0.6437362
+Thyroid,Lymph node	thyroid lymph node	0.9288106
+Tibial tumor	bone tissue	0.4010302
+Tissue culture of B-lymphocyte	blood	0.28457963
+Tissue-derived SMG organoids	submandibular gland	0.34746382
+Tissue-engineered cartilage	cartilage tissue	0.86803627
+tissue17		0.34626395
+tissues		0.3563535
+TNBC	breast	0.18953776
+TNBC cell lines	breast	0.12543184
+Tongue squamous cell carcinoma	tongue	0.5858666
+Tonsils	lymph node	0.2716101
+tooth root apical papilla	tooth root apical papilla	1.0
+tooth1	dentition	0.50179213
+tooth2	dentition	0.45123178
+Total clear cell renal cell carcinoma with sarcomatoid differentiation Homogenate	kidney;ear	0.22261585
+Total laryngectomy both neck Dissection	larynx	0.5142356
+total sperm	semen	0.5464149
+Tracheal	trachea	0.9570862
+Tracheal Brush	trachea	0.6427803
+Tracheal fenestration, tracheal mass excision, laryngeal mass diagnostic esophagoscopy, LN excision	esophagus;trachea;larynx	0.6708533
+tracheal/bronchial epithelial cells	bronchus	0.6058037
+Transitional liver cell tumor	liver	0.5081355
+Transplanted human induced vascular organoid (iVO) under cranial window	blood vessel	0.27178267
+Transverse_colon	transverse colon	0.9350431
+Treated1		0.22465463
+Treated2		0.28928903
+Treated3		0.24039544
+triple negetive breast cancer	breast	0.4877817
+triple-negative breast cancer cell line	breast	0.32133648
+trophoblast cell line	blood;placenta	0.41594118
+trophoblast cells 1	blood;placenta	0.38439357
+trophoblast cells 10	blood;placenta	0.27645445
+trophoblast cells 11	blood;placenta	0.37968412
+trophoblast cells 12	blood;placenta	0.3487605
+trophoblast cells 2	blood;placenta	0.34270155
+trophoblast cells 3	blood;placenta	0.37948883
+trophoblast cells 4	blood;placenta	0.40967715
+trophoblast cells 5	blood;placenta	0.35874742
+trophoblast cells 6	blood;placenta	0.39764526
+trophoblast cells 7	blood;placenta	0.32574537
+trophoblast cells 8	blood;placenta	0.31966412
+trophoblast cells 9	blood;placenta	0.3624242
+trophoblast stem cells	placenta	0.49008948
+Trophoblast tissue exposed to 0.5 µM hypericin	placenta	0.32528684
+Trophoblast tissue exposed to 1.0 µM hypericin	placenta	0.32303455
+Trophoblast tissue exposed to 2.0 µM hypericin	placenta	0.2999381
+Trophoblast tissue without hypericin	placenta	0.30091906
+tumor		0.29745138
+tumor (bone marrow biopsy)	bone marrow	0.7649806
+Tumor (V)		0.2712645
+Tumor Biopsy, FFPE		0.20147139
+Tumor Biopsy, Fresh		0.13804089
+tumor cell		0.16388364
+Tumor Cell10		0.072731666
+Tumor Cell11		0.19599728
+Tumor core of OSCC	oral cavity	0.36928588
+tumor disscociated single cell		0.062274717
+Tumor infiltrating human immune cells of engrafted humanized mice		0.09379011
+Tumor infiltrating T cells	blood	0.23056248
+tumor of the cheek	cheek	0.7270097
+tumor of the jaw	maxilla;oral cavity	0.44962835
+tumor of the oral cavity	oral cavity	0.74256396
+tumor of the tongue	tongue	0.7020189
+Tumor organoid model		0.12806515
+Tumor periphery of OSCC	oral cavity	0.31535244
+Tumor relapse		0.071991324
+tumor samples from Korean patients with ICC	intrahepatic bile duct	0.13547635
+Tumor satellite		0.15526116
+Tumor Site		0.24458018
+tumor sphere		0.15322535
+Tumor tisseue		0.09751347
+tumor tissue of pancreas	pancreas	0.78084433
+Tumor tissue of pancreatic cancer	pancreas	0.7568623
+tumor tissues from epithelial ovarian cancer patient(Patient100)	ovary	0.39666003
+tumor tissues from epithelial ovarian cancer patient(Patient103)	ovary	0.36742845
+tumor tissues from epithelial ovarian cancer patient(Patient104)	ovary	0.38597482
+tumor tissues from epithelial ovarian cancer patient(Patient112)	ovary	0.4739104
+tumor tissues from epithelial ovarian cancer patient(Patient113)	ovary	0.5020722
+tumor tissues from epithelial ovarian cancer patient(Patient117)	ovary	0.4787403
+tumor tissues from epithelial ovarian cancer patient(Patient120)	ovary	0.46335104
+tumor tissues from epithelial ovarian cancer patient(Patient137)	ovary	0.45023167
+tumor tissues from epithelial ovarian cancer patient(Patient3)	ovary	0.4895263
+tumor tissues from epithelial ovarian cancer patient(Patient31)	ovary	0.406795
+tumor tissues from epithelial ovarian cancer patient(Patient34)	ovary	0.4150608
+tumor tissues from epithelial ovarian cancer patient(Patient37)	ovary	0.4123073
+tumor tissues from epithelial ovarian cancer patient(Patient49)	ovary	0.5209728
+tumor tissues from epithelial ovarian cancer patient(Patient54)	ovary	0.43594524
+tumor tissues from epithelial ovarian cancer patient(Patient56)	ovary	0.3998615
+tumor tissues from epithelial ovarian cancer patient(Patient6)	ovary	0.3848816
+tumor tissues from epithelial ovarian cancer patient(Patient65)	ovary	0.25480926
+tumor tissues from epithelial ovarian cancer patient(Patient77)	ovary	0.4256883
+tumor tissues from epithelial ovarian cancer patient(Patient78)	ovary	0.44233307
+tumor tissues from epithelial ovarian cancer patient(Patient99)	ovary	0.4670951
+tumor xenograft		0.118822604
+Tumor-infiltrating lymphocyte (TIL)	blood	0.20715375
+tumor-like cells		0.042899817
+tumorous prostate tissue	prostate gland	0.75004417
+Tumors		0.29810703
+tumour bladder	urinary bladder	0.6593343
+U2OS	bone tissue	0.1419224
+U937	blood	0.20685108
+UC colon	colon	0.7575865
+UCC tissue	urinary bladder	0.41265458
+UCC urinary cell	urinary bladder	0.66904473
+Umbilical cord blood-derived	umbilical cord blood	0.94460106
+umbilical cord tissue	umbilical cord	0.9292736
+umbilical cord vein	umbilical cord;vein	0.92668635
+umbilical cord1	umbilical cord	0.9051772
+umbilical cord2	umbilical cord	0.85799074
+umbilical cord3	umbilical cord	0.8578356
+umbilical cord4	umbilical cord	0.92268956
+umbilical cord5	umbilical cord	0.8853596
+umbilical cord6	umbilical cord	0.8388889
+Umbilical vascular endothelium	blood vessel	0.53274536
+UMSCs	umbilical cord	0.4124512
+Unclassified type of renal cell carcinoma	kidney	0.36941764
+Undifferentiated Pleomorphic Sarcoma	connective tissue	0.18919663
+Unfermented Black Soybean-treated cells		0.10549662
+Unfermented Yellow Soybean-treated cells		0.09719102
+unknow		0.09039446
+untreated DIPG Tumor	brainstem	0.093597166
+Upper alveolus	alveolar ridge	0.4703669
+Upper neck biopsy	neck	0.50482357
+Upper-thigh Skin	skin of body;skeletal muscle tissue	0.46914053
+upper_chest		0.1027066
+urinary	urinary bladder	0.77780664
+urinary exosomes		0.09027224
+USTS	connective tissue	0.12681098
+UTA-SF2-2		0.19082254
+Uterine fluid derived Extracellular Vescicles	uterus	0.57090056
+Uterine Leiomyoma	myometrium	0.6236508
+uterine muscle	uterus	0.81461936
+uterine neck	uterus	0.689547
+uterine niche	uterus	0.7708037
+uterus endometrium	endometrium	0.88998055
+Uterus, cervix	uterus;uterine cervix	0.95054084
+uterus, kidney, ovary, colon, bone, melanoma	colon;kidney;ovary;uterus;bone tissue	0.7162943
+Uterus: Cervix	uterus;uterine cervix	0.92837554
+Uterus;Endometrium	endometrium	0.8620077
+uveal	uvea	0.94621205
+vaginal biopsy	vagina	0.72240007
+valvular endothelial cells	cardiac valve	0.50383145
+vascularized cerebral organoid-neural cells	blood vessel;brain	0.52782416
+vascularized cerebral organoid-vasclar cells	blood vessel	0.5290211
+vastus laterlis	skeletal muscle tissue	0.3049991
+Vdelta2 T cells	blood	0.10361585
+Venous blood sample	venous blood;blood	0.84390664
+Venous Peripheral bloods	blood	0.6972954
+Venous tissue	vein	0.72065854
+venous ulcer	vein	0.5710666
+Ventral hind brain	brain	0.42224967
+ventral stromal progenitor from human iPSC	mesenchyme	0.5413061
+vertebra	vertebra	1.0000002
+vertebral bone 1	vertebral bone 1	1.0
+vertebral bone 2	vertebral bone 2	1.0000002
+vestibular schwannoma	nerve	0.34434947
+vitreous bodies	vitreous body	0.92829865
+vocal cord	laryngeal vocal fold;larynx	0.6599956
+vocal cord leukoplakia	blood;larynx	0.4708659
+vocal cord polyps	larynx	0.51974785
+vulva	mammalian vulva	0.68282527
+W		0.28196874
+WBC from Bone marrow	bone marrow	0.7197172
+well-healed cesarean scar	uterus	0.24928163
+white hair focilles	hair follicle	0.48585463
+Whole blood cells were isolated from umbilical cord blood +RNA protector	blood;umbilical cord blood	0.53764373
+Whole bone marrow	bone marrow	0.83202094
+whole brain tissue	brain	0.5105174
+whole cells		0.09039708
+whole knee joint	knee joint	0.82080764
+Whole peripheral blood	blood	0.72484064
+whole semen	semen	0.82343364
+whole valve	cardiac valve	0.6992309
+Whole-blood	blood	0.74758023
+WholeEmbryo	embryo	0.7610374
+XENOGRAFT		0.16952357
+xenograft (mouse host)		0.13892627
+Xenograft derived GICs; modelled-recurrence, PDX seeded with primary GICs; patient 67	brain	0.16426308
+Xenograft derived GICs; PDX seeded with primary GICs; patient 39	brain	0.13285825
+Xenograft derived GICs; PDX seeded with primary GICs; patient 67	brain	0.14615636
+Xenograft derived GICs; PDX seeded with recurrent GICs; patient 39	brain	0.1333027
+Xenograft derived GICs; PDX seeded with recurrent GICs; patient 67	brain	0.15155935
+xenograft tumor tissue		0.1211972
+Xenograft tumour		0.098988526
+xrTestis	testis	0.36866552

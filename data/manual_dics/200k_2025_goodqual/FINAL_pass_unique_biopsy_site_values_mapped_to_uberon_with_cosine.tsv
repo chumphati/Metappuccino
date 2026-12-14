@@ -1,0 +1,110 @@
+value	uberon_name	cosine_similarity
+Abdominal Mass	abdomen	0.7187691
+acetabulum	acetabular part of hip bone	0.7559096
+Adjacent normal gastric mucosa	mucosa of stomach	0.72248966
+adrenal cortex	adrenal cortex	1.0000001
+alveolus	alveolus of lung	0.8250805
+Anterior Mediastinal Mass	mediastinum	0.6648156
+aortic node	paraaortic lymph node	0.6632271
+aqueous humour	aqueous humor of eyeball	0.75066936
+artificially derived by direct conversion		0.14879529
+artificially derived from induced pluripotent stem cells		0.1262823
+Back	skin of back	0.54717845
+biceps	biceps brachii	0.85716295
+Bicepsâ	biceps brachii	0.820294
+Bone, calvaria	vault of skull	0.35944104
+Bone, jaw, mandible	mandible	0.7718848
+Bone, scapula	scapula	0.76068586
+Bone, spine, epidural space	vertebral column;epidural space	0.7700796
+Brain, frontal lobe	frontal lobe	0.8792431
+buccal gland	buccal gland	1.0000001
+bursa	synovial bursa	0.7767931
+Cervical lymph node	cervical lymph node	1.0
+cheek	cheek	1.0000001
+dental apical papilla	odontogenic papilla	0.7951424
+Ear, auditory canal	external acoustic meatus	0.6315131
+Esophagus, epithelium	epithelium of esophagus	0.9441848
+external soft tissue zone	external soft tissue zone	1.0000001
+Eye, choroid	optic choroid	0.8237223
+Eye, cornea, endothelium	corneal endothelium	0.90731007
+Eye, muscle	extra-ocular muscle	0.7075935
+Eye, trabecular meshwork	eye trabecular meshwork	0.96184087
+femur	femur	1.0
+Fetal brain	brain	0.5613124
+Fetal colon	colon	0.71331215
+Fetal kidney	kidney	0.671512
+Fetal oral cavity, mouth, labial vestibule	oral cavity;buccal vestibule	0.6863565
+Fetal small intestine	small intestine	0.82530844
+floor	mouth floor	0.6180977
+gingival mucosa	gingiva	0.88700414
+hemisphere	cerebral hemisphere	0.85123277
+hip	hip	1.0000001
+induced from peripheral blood	blood	0.52393717
+intercostal	intercostal muscle	0.8349028
+knee joint	knee joint	1.0
+Knee joint, synovium	knee joint;synovial membrane of synovial joint	0.8997579
+Larynx, glottis	glottis	0.8623917
+latissimus dorsi	latissimus dorsi muscle	0.9389173
+Left Breast	breast	0.6362236
+Left Groin	inguinal part of abdomen	0.41771537
+Left Para Aortic	paraaortic lymph node	0.6561733
+Left Para-Aortic Node	paraaortic lymph node	0.8360859
+Left Tonsil	palatine tonsil	0.59774005
+Left Tonsil Biopsy	palatine tonsil	0.60108495
+Left Tonsil Excision	palatine tonsil	0.5244451
+Lymph Node Right Axilla Core Bx	axillary lymph node	0.78734195
+Mesenteric Lymph Node Mass	mesenteric lymph node	0.9511503
+Mesenteric Nodes	mesenteric lymph node	0.8820865
+metacarpal	metacarpal bone	0.90863276
+metatarsal	metatarsal bone	0.8875636
+nasal mucosa	nasal cavity mucosa	0.97815806
+Nodes Both Groins	inguinal lymph node	0.5153875
+non-malignant gastric mucosa	mucosa of stomach	0.61881477
+oral soft tissue	oral cavity;external soft tissue zone	0.78821725
+Oral-Soft Tissue	oral cavity;external soft tissue zone	0.79728174
+palpebra	eyelid	0.16137931
+para-aortic lymph node	paraaortic lymph node	0.9353976
+paraspinal mass	paraspinal region	0.8740753
+parietal	parietal lobe	0.8986106
+pectoralis major muscle	pectoralis major	0.92543906
+penis	penis	1.0
+Perinephric space	perirenal space	0.79904246
+Peripheral nervous system	peripheral nervous system	1.0000001
+Peritoneal effusion	peritoneal fluid	0.89955664
+Pseudocapsule		0.105636016
+rectal	rectum	0.9129882
+Retroperitoneal	retroperitoneal space	0.93849117
+Retroperitoneal/Renal	retroperitoneal space;kidney	0.84818965
+Right Axilla	axilla	0.7866571
+Right Cervical Lymph Node	cervical lymph node	0.86175144
+Right Cervical Lymph Node Bx	cervical lymph node	0.7917721
+Right Elbow Lump	elbow	0.6551315
+Right Inguinal Lymph Node	inguinal lymph node	0.91300845
+right supraclavicular lymph node	supraclavicular lymph node	0.93583834
+Right Tonsil	palatine tonsil	0.58728474
+sacral	fused sacrum	0.7491061
+sacrum	fused sacrum	0.7739436
+scapula	scapula	0.99999994
+semen	semen	1.0
+Skin Bx	skin of body	0.6400289
+Skin, dermis	dermis	0.8643804
+Skin, epidermis	skin epidermis	0.92568386
+somite	somite	1.0000001
+spinal bone	vertebral column	0.55466956
+spinal ligament	ligament of vertebral column	0.7847842
+Stomach, cardia	cardia of stomach	0.89196897
+Stomach, pyloric antrum	pyloric antrum	0.9272075
+submandibular lymph node	submandibular lymph node	1.0000001
+Supraspin.	supraspinatus muscle	0.6722162
+temporal artery	temporal artery	1.0000002
+testicle	testis	0.9260256
+thumb	manual digit 1	0.34797513
+triceps	triceps brachii	0.83258516
+Tricepsâ	triceps brachii	0.80781347
+Trophoblast	trophoblast	1.0000001
+trunk	trunk	1.0
+Vastus Lat.â	vastus lateralis	0.8232014
+vertebral body	bony vertebral centrum	0.7227825
+vestibule	mouth	0.290653
+vitreous body	vitreous body	1.0000002
+vocal fold	laryngeal vocal fold	0.8404585

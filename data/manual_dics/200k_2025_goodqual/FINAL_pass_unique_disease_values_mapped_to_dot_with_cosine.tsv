@@ -1,0 +1,1649 @@
+value	dot_names	cosine_similarity
+0060081		0.1438992
+150-24h-1		0.12798768
+150-24h-2		0.13985564
+150-CT-1		0.20763162
+150-CT-2		0.22908482
+30-24h-1		0.07269313
+30-24h-2		0.093350746
+30-CT-1		0.13767983
+30-CT-2		0.17843366
+898		0.23557314
+AC	adenocarcinoma	0.40650502
+Accelerated_phase		0.15485552
+achondroplasia	achondroplasia	1.0
+AChR-positive MG	myasthenia gravis	0.21737286
+achromatopsia	achromatopsia	1.0
+active infection	disease by infectious agent	0.62618774
+active RA	rheumatoid arthritis	0.3220396
+active sarcoidosis	sarcoidosis	0.9239188
+active tattoo uveitis	uveitis	0.6098102
+Active UC	ulcerative colitis	0.3024592
+acute anterior uveitis	uveitis	0.78755623
+acute cardiac failure	congestive heart failure	0.7422244
+acute cardiac insufficiency	congestive heart failure	0.6969732
+acute cardiopulmonary arrest, acute septic shock, incarcerated small bowel obstruction	cardiac arrest	0.5730493
+Acute coronary syndrome	coronary artery disease	0.7709065
+acute erythroid leukemia	acute erythroid leukemia	1.0000001
+acute generalized exanthematous pustulosis	acute generalized exanthematous pustulosis	0.051616654
+acute generalized exanthematous pustulosis ; psoriasis	psoriasis	0.68422437
+acute ischaemic heart failure, cardiogen shock	congestive heart failure	0.6743477
+acute kidney injury	acute kidney injury	0.043242466
+acute lung injury, acute respiratory distress syndrome	adult respiratory distress syndrome	0.74213624
+acute lymphoblastic leukemia, brain abscess	acute lymphoblastic leukemia	0.8064139
+Acute Lymphocytic Leukemia	acute lymphoblastic leukemia	0.95973265
+acute myeloid leukemia ; myelodysplastic syndromes	acute myeloid leukemia;myelodysplastic syndrome	0.98028445
+acute myeloid leukemia ; neutropenia	acute myeloid leukemia	0.8629263
+acute myeloid leukemia ; poor risk	acute myeloid leukemia	0.7650837
+Acute myelomonocytic leukemia	acute myelomonocytic leukemia	1.0
+acute promyelocytic leukemia , cutaneous T cell lymphoma	acute promyelocytic leukemia;primary cutaneous T-cell non-Hodgkin lymphoma	0.92328745
+Acute rejection		0.06993541
+acute rejection , interstitial fibrosis and tubular atrophy	fibrosis	0.04790075
+acute respiratory insufficiency	respiratory failure	0.832014
+acute septic shock	acute septic shock	0.087603465
+acute T cell leukaemia	T-cell acute lymphoblastic leukemia	0.90314317
+acute T-cell leukemia	leukemia	0.04810109
+acute tubular injury	acute tubular injury	-0.000573216
+AD/DLBD/OA/LGN	Alzheimer's disease	0.21654445
+adapted to hypoxia		0.081224814
+ADAR		0.17493445
+ADC	adenocarcinoma	0.46936032
+adenocarcinoma ; invasive adenocarcinoma	adenocarcinoma	0.8971876
+adenocarcinoma of cervix uteri	cervical adenocarcinoma	0.8084461
+adenocarcinoma, prostate cancer	prostate cancer;adenocarcinoma	0.94156903
+Adenocarcinoma; Colorectal	adenocarcinoma	0.8152331
+Adenoic Cystic Carcinoma	adenoid cystic carcinoma	0.986604
+adenoma ; benign	adenoma	0.78724587
+adenomatous polyps	adenoma	0.7405535
+adenomyosis	endometriosis of uterus	0.2942101
+Adenosquamous	adenosquamous carcinoma	0.7988174
+adenosquamous carcinoma ; cervical cancer	adenosquamous carcinoma;cervical cancer	0.99999994
+adenovirus infection and reactive infectious mucocutaneous eruptions ; DRESS syndrome	obsolete adenovirus infectious disease;drug allergy	0.56719315
+Adenovirus infection and reactive infectious mucocutaneous eruptions, 3 timepoints: active infection, post treatment, recovered state	obsolete adenovirus infectious disease	0.45222956
+ADR	drug allergy	0.14422208
+adrenal carcinoma	adrenal carcinoma	0.9999999
+adrenal gland pheochromocytoma	adrenal gland pheochromocytoma	1.0
+adrenal medullary tumor	adrenal medulla cancer	0.9122348
+adrenocortical tumor	adrenocortical carcinoma	0.8855795
+adrenocortical tumor ; medullary tumor	adrenocortical carcinoma	0.71994257
+adrenocortical tumor, adrenal medullary tumor, pituitary adenoma	adrenocortical carcinoma	0.72401184
+Adrenoleukodystrophy	adrenoleukodystrophy	0.99999994
+ADS		0.25517622
+Adult onset leukoencephalopathy with axonal spheroids and pigmented glia (ALSP)	adult-onset leukoencephalopathy with axonal spheroids and pigmented glia	0.9612414
+Adult onset leukoencephalopathy with axonal spheroids and pigmented glia ; ALSP	adult-onset leukoencephalopathy with axonal spheroids and pigmented glia	0.97186697
+Adult T-ALL	T-cell acute lymphoblastic leukemia	0.33654374
+Adult-onset Still’s disease (AOSD)	adult-onset Still's disease	0.8194709
+adverse drug reaction	drug allergy	0.6675423
+age-related macular degeneration ; epiretinal membranes	age related macular degeneration	0.8937304
+AGEP		0.24752602
+alcohol-related liver disease	alcoholic hepatitis	0.81602776
+Alcoholic	alcoholic hepatitis	0.60705745
+Alcoholic_Liver_Disease	alcoholic hepatitis	0.7935805
+alkali burn , laser induced cornea neurodegeneration		0.02119461
+Allan-Herndon-Dudley syndrome	Allan-Herndon-Dudley syndrome	1.0000001
+alpha thalassemia major	alpha thalassemia	0.9593725
+alpha-gal syndrome	drug allergy	0.16710612
+ALS C9orf72	amyotrophic lateral sclerosis	0.17777278
+ALSP	adult-onset leukoencephalopathy with axonal spheroids and pigmented glia	0.03290437
+alveolar cell-like cells		0.038396668
+Alzheimer's disease , Down syndrome	Alzheimer's disease	0.7379855
+Alzheimer's disease ; mild cognitive impairment	Alzheimer's disease	0.6745782
+Alzheimer's disease ; Parkinson's disease dementia ; dementia with Lewy bodies	Parkinson's disease;Alzheimer's disease;Lewy body dementia	0.9614595
+Alzheimer's disease ; sporadic early-onset Alzheimer's Disease	Alzheimer's disease	0.86252445
+Alzheimer's disease, dementia with Lewy bodies, Parkinson's disease dementia	Parkinson's disease;Alzheimer's disease;Lewy body dementia	0.9357083
+aMD	age related macular degeneration	0.040092323
+AML ; relapse	acute myeloid leukemia	0.3762621
+ampullary carcinoma	ampulla of Vater carcinoma	0.69748974
+Amyotrophic lateral sclerosis 10, with or without frontotemporal dementia	amyotrophic lateral sclerosis type 10	0.88340795
+Amyotrophic Lateral Sclerosis ; ALS	amyotrophic lateral sclerosis	0.9323244
+amyotrophic lateral sclerosis ; amyotrophic lateral sclerosis, familial ; amyotrophic lateral sclerosis, sporadic	amyotrophic lateral sclerosis	0.85367095
+amyotrophic lateral sclerosis ; healthy ( control )	healthy	0.7741588
+amyotrophic lateral sclerosis ; juvenile amyotrophic lateral sclerosis	amyotrophic lateral sclerosis	0.90677726
+amyotrophic lateral sclerosis ; neuroblastoma	amyotrophic lateral sclerosis;neuroblastoma	0.99999994
+Amyotrophic Lateral Sclerosis ; unknown	amyotrophic lateral sclerosis	0.8023248
+amyotrophic lateral sclerosis, frontotemporal dementia	amyotrophic lateral sclerosis;frontotemporal dementia	0.9852608
+anaplastic carcinoma of the thyroid gland	anaplastic thyroid carcinoma	0.9539811
+anaplastic ependymoma	anaplastic ependymoma	1.0000001
+Anaplastic large cell lymphoma, ALK-negative	anaplastic large cell lymphoma	0.7503351
+anaplastic large cell lymphoma, Cancer	anaplastic large cell lymphoma;cancer	0.96186435
+anca associated vasculitis	vasculitis	0.73831385
+aneurysm	aortic aneurysm	0.86390215
+Angleman Syndrome	Angelman syndrome	0.77455807
+Ankylosing Spondylitis (AS)	ankylosing spondylitis	0.96331453
+anoxia	brain ischemia	0.3910202
+antenatal hydronephrosis	hydronephrosis	0.8248145
+anti-N-methyl-D-aspartate receptor encephalitis	encephalitis	0.58686507
+aortic stenosis, hypertrophic cardiomyopathy	aortic valve stenosis;hypertrophic cardiomyopathy	0.94284153
+AOs		0.18306169
+APECED	autoimmune polyendocrine syndrome type 1	0.08425251
+aplastic anaemia	aplastic anemia	0.9555677
+aplastic anemia, hypoplastic myelodysplastic neoplasms	anemia	0.5952258
+ARC syndrome	ARC syndrome	1.0
+ARLD	alcoholic hepatitis	0.20033735
+arthrofibrosis; aseptic knee implant loosening	arthrofibrosis; aseptic knee implant loosening	0.103786595
+ascending aorta dilatation	aortic aneurysm	0.70390105
+aseptic hip implant loosening	aseptic hip implant loosening	0.026973806
+aseptic knee implant loosening	aseptic knee implant loosening	0.035618987
+aseptic loosening of hip implant	aseptic loosening of hip implant	0.031480845
+aseptic loosening of knee implant	aseptic loosening of knee implant	0.037633933
+aspergillosis	aspergillosis	1.0000001
+aspiration pneumonia	aspiration pneumonia	1.0
+ASS-ILD	interstitial lung disease	0.20988302
+asthma ; unknown	asthma	0.7084131
+astroblastoma	astroblastoma	0.9999999
+Astrocytoma, IDH-mutant, WHO grade 3	high grade glioma	0.5099279
+Astrocytoma, IDH-mutant, WHO grade 4	high grade glioma	0.44797975
+Astrocytoma, IDH-wt, WHO grade 3	high grade glioma	0.5263243
+Asymptomatic		0.056796685
+asymptomatic parasitemia	parasitic infectious disease	0.47925577
+asymptomatic, reduced plasmablast and class-switched memory B-cells		0.028964594
+asymptomatic, reduced plasmablast B-cells		0.028078116
+Ataxia-oculomotor apraxia type 1		-0.03362434
+atherosclerosis , coronary artery disease	coronary artery disease	0.8647692
+atherosclerosis ; coronary artery disease	coronary artery disease	0.8612383
+atherosclerosis, coronary artery disease	coronary artery disease	0.8647692
+atopic dermatitis (AD)	atopic dermatitis	0.91084784
+atrial fibrillation and sinus rhythm	atrial fibrillation	0.81222665
+atrial fibrillation, sinus rhythm	atrial fibrillation	0.79527736
+atrophic gastritis	atrophic gastritis	1.0
+attention deficit hyperactivity disorder	attention deficit hyperactivity disorder	1.0000002
+atypical adenomatous hyperplasia	adenomatous hyperplasia	0.056383267
+atypical endometriosis	endometriosis	0.80340683
+atypical hemolytic uremic syndrome	hemolytic-uremic syndrome	0.9036281
+autism spectrum disorder (ASD)	autism spectrum disorder	0.8662377
+autism spectrum disorder ; unknown	autism spectrum disorder	0.73904943
+autoinflammatory disease	autoinflammatory disease	0.99999994
+autoinflammatory disease ; Type I interferonopathy	autoinflammatory disease	0.7579025
+autosomal dominant polycystic kidney disease	autosomal dominant polycystic kidney disease	1.0
+B cell acute lymphoblastic leukemia	acute lymphoblastic leukemia	0.92238015
+B lymphoma	lymphoma	0.8557136
+B-cell acute lymphoblastic leukemia ( B ALL )	B-cell acute lymphoblastic leukemia	0.9161992
+B-cell leukemia	leukemia	0.7934539
+B-cell lymphoblastic leukemia ( B-ALL )	B-cell acute lymphoblastic leukemia	0.9135906
+bacterial disease	bacterial infectious disease	0.9212494
+Bacterial Infection	bacterial infectious disease	0.8855966
+basal cell carcinoma, squamous cell carcinoma	squamous cell carcinoma	0.8102319
+BBS patients	Bardet-Biedl syndrome	0.4426822
+BCP-ALL	B-cell acute lymphoblastic leukemia	0.2748894
+Becker muscular dystrophy	Becker muscular dystrophy	1.0000002
+Beckwith-Wiedemann syndrome	Beckwith-Wiedemann syndrome	1.0000001
+Before flare		0.12704076
+benign epithelial ovarian tumor	ovarian benign neoplasm	0.8956463
+benign liver disease	liver disease	0.62837213
+benign neurofibroma, MPNST	neurofibroma	0.73858714
+benign pancreas	pancreas disease	0.5826804
+benign prostatic hyperplasia	prostate disease	0.6606368
+bicuspid aortic valve	bicuspid aortic valve disease	0.9741386
+Biphenotypic B Myelomonocytic Leukemia	leukemia	0.01734416
+bipolar	bipolar disorder	0.8984157
+bipolar disorder	bipolar disorder	1.0
+bipolar_sporadic_Li_non-responsive	bipolar disorder	0.6508016
+bipolar_sporadic_Li_responsive	bipolar disorder	0.69089276
+bladder cancer ; active	bladder carcinoma	0.743524
+bladder cancer ; prostate cancer ; renal cell carcinoma	prostate cancer;renal cell carcinoma;bladder carcinoma	0.97766966
+bladder cancer, healthy	urinary bladder cancer	0.56175053
+Blast_phase		0.101010546
+bone marrow failure	bone marrow disease	0.88293475
+borderline epithelial ovarian cancer	ovarian cancer	0.752348
+borderline ovarian cancer	ovarian cancer	0.7379383
+Borderline ovarian tumor	ovarian cancer	0.6821526
+brain arteriovenous malformation	cerebrovascular disease	0.5325105
+breast cancer &amp; monocytic leukemia	breast cancer	0.6219188
+breast cancer ; erectile dysfunction	breast cancer	0.46678028
+breast cancer ; glioblastoma	glioblastoma;breast cancer	0.98594797
+breast cancer ; invasive ductal breast carcinoma	breast cancer	0.80149686
+breast cancer ; lymph node metastasis	breast cancer	0.6696828
+breast cancer ; monocytic leukemia	breast cancer	0.5765132
+breast cancer ; multiple sclerosis	breast cancer;multiple sclerosis	1.0
+breast cancer ; myasthenia gravis ; non alcoholic fatty liver disease	breast cancer;myasthenia gravis	0.8482087
+breast cancer ; non tumorigenic	breast cancer	0.46442658
+breast cancer ; triple-negative breast cancer	breast cancer	0.76289725
+breast cancer with leptomeningeal disease	breast cancer	0.5917608
+breast cancer, lung cancer, melanoma	breast cancer;lung cancer;melanoma	0.909181
+breast cancer, prostate cancer	breast cancer;prostate cancer	0.93565315
+breast cancer, unknown, lung cancer, ovarian cancer	breast cancer;lung cancer	0.65207314
+Breast carcinoma	breast carcinoma	0.99999994
+bronchial cancer ; respiratory failure	respiratory failure	0.677954
+Bronchopneumonia ; Multiple sclerosis ; unknown	multiple sclerosis	0.5149146
+bronchopneumonia, COPD, cerebrovascular disease	bronchopneumonia;chronic obstructive pulmonary disease;cerebrovascular disease	0.77259946
+brucella	brucellosis	0.8792485
+brucella spondylitis	brucellosis	0.7947124
+BSA_1		0.13816413
+BSA_2		0.19039254
+BSA_3		0.16064031
+bT		0.20778291
+Bthal	beta thalassemia	0.3049099
+bullous pemphigoid ( patients ) ; healthy ( healthy individuals )	bullous pemphigoid	0.7028363
+bullous pemphigoid ( remission )	bullous pemphigoid	0.76329136
+bullous pemphigoid ; healthy	bullous pemphigoid	0.77472377
+C1		0.25284314
+C2		0.2882467
+C4		0.26889122
+C5		0.26189747
+calcific aortic valve disease, healthy	aortic valve disease	0.65669155
+calcified aortic valve disease	aortic valve disease	0.78688514
+Canavan disease, healthy	Canavan disease	0.70969987
+cancer ( squamous cell carcinoma )	squamous cell carcinoma	0.9229283
+cancer ( unknown if healthy or not )	cancer	0.60201156
+cancer ( unknown specific type )	cancer	0.60014814
+cancer ; adenoma	adenoma	0.8258581
+cancer ; CRC ; colorectal cancer	colorectal cancer	0.7475045
+cancer ; head and neck cancer	cancer;head and neck cancer	0.9999998
+cancer ; hepatocellular carcinoma	hepatocellular carcinoma	0.8964719
+cancer of esophagus	esophageal carcinoma	0.9031572
+cancer of oesophagus	esophageal carcinoma	0.7736981
+cancerous colorectal cancer	colorectal cancer	0.94827694
+candida esophagitis, upper respiratory infections, hypogammaglobulinemia and low class-switched memory and plasmablast B cells	esophageal candidiasis	0.6245073
+carcinoma colorectal	colorectal carcinoma	0.9636747
+carcinoma of unknown primary	obsolete carcinoma of unknown primary	0.89943874
+carcinoma, colorectal	colorectal carcinoma	0.90864104
+cardiac failure	congestive heart failure	0.85762167
+cardiac insufficiency	congestive heart failure	0.7830845
+cardiac insufficiency ; pulmonary embolism	pulmonary embolism	0.7836519
+cardiac insufficiency, pulmonary embolism	pulmonary embolism	0.7848172
+cardiorespiratory insufficiency	respiratory failure	0.70054674
+caries, pulpitis	dental caries	0.7983848
+Castleman disease , Kikuchi-Fujimoto disease	Castleman disease	0.6850231
+ccRCC, lung metastasis	clear cell renal cell carcinoma	0.42438066
+ccRCC; lung metastasis	clear cell renal cell carcinoma	0.39267102
+CD4		0.21351719
+CD56dim		0.12594098
+CD56hi		0.14942528
+CD8		0.2292493
+CEAS	MEDNIK syndrome	0.105728745
+Celiac disease ; unknown	celiac disease	0.7316828
+cell senescence		0.0132267205
+cell senescence 1		-0.0032997718
+cell senescence 2		0.06199951
+cell senescence 3		0.045624807
+Central neurocytoma,	central neurocytoma	0.9717258
+cerebral aneurysm	intracranial berry aneurysm	0.77090734
+cerebral anoxia	brain ischemia	0.6911255
+cerebral trauma	traumatic brain injury	0.7998871
+cerebrovascular dysfunction	cerebrovascular disease	0.91775435
+cerebrovascular stroke	cerebral infarction	0.71832913
+cervical cell carcinoma	cervical cancer	0.9488057
+cervical disc herniation	degenerative disc disease	0.7184341
+cervical dysplasia	obsolete dysplasia of cervix	0.687979
+CES		0.25918996
+CG		0.2756534
+Charcot Marie Tooth disease	Charcot-Marie-Tooth disease	0.93859714
+CHD-PAH	pulmonary hypertension	0.2263746
+chemotherapy-induced peripheral neuropathy	neuropathy	0.7270936
+chlamydia trachomatis infection	chlamydia	0.8441178
+Cholangiocarcinoma	cholangiocarcinoma	1.0
+cholangiocarcinoma, colorectal cancer	colorectal cancer	0.7434248
+cholecystitis	cholecystitis	1.0
+cholestatic liver disease ; primary sclerosing cholangitis	primary sclerosing cholangitis	0.910008
+cholestatic liver disease, primary sclerosing cholangitis	primary sclerosing cholangitis	0.90182054
+choroidal neovascularization	choroidal neovascularization	0.09767946
+chronic active Epstein-Barr virus infection	Epstein-Barr virus infectious disease	0.8763782
+chronic allograft nephropathy	kidney disease	0.70150554
+chronic antibody-mediated rejection	obsolete chronic rejection of renal transplant	0.67814386
+Chronic atrophic gastritis	atrophic gastritis	0.9467374
+chronic cholangiocarcinoma ; healthy	cholangiocarcinoma	0.7343471
+chronic cholecystitis	cholecystitis	0.9301535
+chronic enteropathy	gastrointestinal system disease	0.60397583
+chronic enteropathy associated with CEAS	MEDNIK syndrome	0.13517234
+chronic hepatitis B , liver cirrhosis , hepatocellular carcinoma	hepatocellular carcinoma;hepatitis B	0.89593637
+chronic hepatitis B , metabolic dysfunction-associated steatotic liver disease	hepatitis B	0.7255056
+chronic kidney disease ; acute kidney injury	kidney disease;chronic kidney disease	0.8647198
+chronic kidney disease, end-stage renal disease	chronic kidney disease	0.8424757
+chronic kidney disease, FSGS	kidney disease;chronic kidney disease	0.75224423
+chronic kidney disease, FSGS recurrence in the renal allograft	focal segmental glomerulosclerosis	0.5293708
+chronic kidney disease, peripheral artery disease	kidney disease;chronic kidney disease	0.8319467
+chronic kidney disease, pneumonia	pneumonia;kidney disease;chronic kidney disease	0.9408917
+chronic kidney injury	kidney disease	0.7985433
+chronic limb threatening ischemia	limb ischemia	0.91591734
+Chronic limb-threatening ischemia	limb ischemia	0.9254991
+chronic liver disease , hepatocellular carcinoma	hepatocellular carcinoma	0.8724548
+chronic low back pain	degenerative disc disease	0.47360513
+chronic lower back pain	degenerative disc disease	0.5005542
+chronic lung allograft dysfunction	lung disease	0.65529794
+chronic lung diseases such as asthma and chronic bronchitis	chronic obstructive pulmonary disease	0.7652097
+Chronic lymphocytic leukemia	chronic lymphocytic leukemia	0.99999994
+chronic lymphocytic leukemia ; B-cell lymphoma ; acute myeloid leukemia	acute myeloid leukemia	0.7780206
+chronic lymphocytic leukemia ; progressor disease	chronic lymphocytic leukemia	0.8507079
+chronic myeloid leukemia ; leukemia	chronic myeloid leukemia;leukemia	1.0000002
+chronic myeloid leukemia CML	leukemia	0.016208962
+chronic non atrophic gastritis	gastritis	0.7410929
+chronic non bacterial osteomyelitis	osteomyelitis	0.73327506
+Chronic non-atrophic gastritis	gastritis	0.7096479
+Chronic non-bacterial osteomyelitis	osteomyelitis	0.7187661
+chronic obstructive pulmonary disease (COPD)	chronic obstructive pulmonary disease	0.8310263
+chronic obstructive pulmonary disease , healthy	chronic obstructive pulmonary disease	0.7398289
+chronic obstructive pulmonary disease , lung cancer	lung cancer;chronic obstructive pulmonary disease	0.9628235
+chronic obstructive pulmonary disease ; lung disease	chronic obstructive pulmonary disease	0.9322382
+chronic obstructive pulmonary disease, asthma, healthy	asthma;chronic obstructive pulmonary disease	0.773224
+chronic obstructive pulmonary disease, COPD	chronic obstructive pulmonary disease	0.79381377
+chronic obstructive pulmonary disease, lung cancer	lung cancer;chronic obstructive pulmonary disease	0.9628235
+chronic pain ; multiple sclerosis	multiple sclerosis	0.77792704
+chronic pancreatitis	pancreatitis	0.03317648
+chronic pancreatitis, pancreatic adenocarcinoma	pancreatic adenocarcinoma;adenocarcinoma	0.8577575
+chronic pruritis of unknown origin	chronic pruritis	0.010169757
+chronic rhinosinusitis with nasal polyps	chronic rhinosinusitis with nasal polyps	0.06530442
+chronic traumatic encephalopathy ; unknown	chronic traumatic encephalopathy	0.822135
+Chronic_phase		0.18449074
+cirrhosis , hepatocellular carcinoma	liver cirrhosis	0.8702853
+cirrhosis ; liver failure	liver cirrhosis	0.88408715
+cirrhosis ; unknown	liver cirrhosis	0.7032323
+cirrhosis, alcohol associated cirrhosis, alcohol associated hepatitis	liver cirrhosis	0.14105028
+cirrhosis, alcohol associated cirrhosis, alcohol associated hepatitis, fibrosis, steatotic liver disease	steatotic liver disease	0.73390746
+cirrhosis, compensated cirrhosis	liver cirrhosis	0.85264385
+cirrhosis, decompensated cirrhosis	liver cirrhosis	0.7983189
+cirrhosis, hepatitis	liver cirrhosis	0.8612284
+classic galactosemia	classic galactosemia	1.0000002
+clear cell ovarian carcinoma	ovarian clear cell carcinoma	0.9882405
+clear cell renal carcinoma ; ccRCC	clear cell renal cell carcinoma	0.88406837
+clear cell renal cell carcinoma ; metastatic clear cell renal cell carcinoma	renal cell carcinoma	0.8142313
+clear cell renal cell carcinoma ccRCC	clear cell renal cell carcinoma	0.90908504
+cM		0.1888511
+Coeliac	celiac disease	0.7829579
+Coeliac disease	celiac disease	0.9179358
+Cognitive frailty		0.061990075
+collagenous gastritis	gastritis	0.7862732
+colon cancer ; hepatocellular carcinoma	hepatocellular carcinoma;colon cancer	0.985119
+colon epithelial cancer	colon cancer	0.8837592
+colorectal adenoma	colorectal adenoma	0.9999999
+colorectal cancer (CRC)	colorectal cancer	0.82983226
+colorectal cancer , non AA disease	colorectal cancer	0.69443333
+colorectal cancer , unknown	colorectal cancer	0.7175452
+colorectal cancer ; non AA disease	colorectal cancer	0.7041179
+colorectal cancer ; unknown	colorectal cancer	0.71233994
+colorectal cancer, cholangiocarcinoma	colorectal cancer	0.7799509
+colorectal cancer, metastatic colorectal cancer	colorectal cancer	0.8898357
+colorectal cancer, unknown	colorectal cancer	0.71754533
+colorectal cancer, unknown disease stage	colorectal cancer	0.7109349
+colorectal neoplasia	colorectal cancer	0.89108557
+colorectal pancreatic cancer	colorectal cancer	0.76304823
+colorectal tissue with adenomatous polyps	adenoma	0.69233125
+colorectal tissue with inflammatory polyps	inflammatory polyps	0.08609605
+combined immunodeficiency	combined immunodeficiency	1.0
+common variable immunodeficiency ( CVID )	common variable immunodeficiency	0.8323552
+complex atypical hyperplasia	hyperplasia	0.106524
+Complex I Primary Mitochondrial Disorder	Complex I Primary Mitochondrial Disorder	0.06917588
+Con, replicate 1		0.26555106
+Con, replicate 2		0.29469207
+Con, replicate 3		0.28896564
+Con1, replicate 1		0.24044569
+Con1, replicate 2		0.28299183
+Con1, replicate 3		0.2709219
+congenital biliary dilatation	biliary tract disease	0.71806836
+control (CO)	healthy	0.24268687
+Control (dCas)	healthy	0.098876014
+Control (donor)	healthy	0.16338214
+Control (empty vector)	healthy	0.12416664
+Control (Gastrointestinal cancer)	healthy	0.7069078
+Control (other cause of death)	healthy	0.13069563
+control alveolar septae	healthy	0.12054538
+control cells	healthy	0.19955952
+Control Failed Donor	healthy	0.097062096
+control, epiretinal membranes	healthy	0.20252335
+Convalescent CRKP pneumonia	pneumonia	0.55297387
+COPA		0.23912907
+COPD and Healthy	chronic obstructive pulmonary disease	0.17282182
+COPD, asthma	chronic obstructive pulmonary disease	0.43499315
+coronary artery disease ; no coronary artery disease	coronary artery disease	0.5537431
+coronary atherosclerosis	coronary artery disease	0.84239745
+Coronavirus infected disease-19 (COVID-19)	COVID-19	0.71952397
+cortisol producing adenoma	adenoma	0.709127
+COVID-19 , acute respiratory distress syndrome (ARDS)	COVID-19	0.57110375
+COVID-19 , ARDS	COVID-19	0.72917104
+COVID-19 , long COVID	COVID-19	0.899282
+COVID-19 , SDRA	adult respiratory distress syndrome	0.058745474
+Covid-19 , severe acute respiratory distress syndrome (ARDS)	COVID-19	0.54242814
+COVID-19 non-ventilator weaning group	COVID-19	0.50484633
+COVID-19 ventilator weaning group	COVID-19	0.56882656
+COVID-19, convalescence	COVID-19	0.7509343
+Covid19_SDRA	adult respiratory distress syndrome	0.059040733
+COVIDneg	healthy	0.20750827
+COVIDpos	COVID-19	0.5143739
+coxarthritis	coxarthritis	0.09765281
+CPAM ; lung disease	CPAM ; lung disease	0.58721215
+CPAM Lesion	CPAM	0.16023344
+Crohn's disease remission	Crohn's disease	0.7756807
+cryoglobulinemic vasculitis	vasculitis	0.76702493
+Ctrl		0.16832781
+Cushing's disease, Congenital adrenal hyperplasia	congenital adrenal hyperplasia	0.8017603
+cutaneous lupus	systemic lupus erythematosus	0.7785058
+cutaneous lupus ; healthy	systemic lupus erythematosus	0.57240707
+cutaneous Paget's disease	cutaneous Paget's disease	1.0000001
+cutaneous squamous cell carcinoma	squamous cell carcinoma	0.938055
+cutaneous squamous cell carcinoma ; healthy	squamous cell carcinoma	0.68542737
+CVH		0.2012586
+cystadenoma, endometriosis	endometriosis	0.75804305
+cystic echinococcosis	cystic echinococcosis	1.0
+cystic fibrosis	cystic fibrosis	1.0000001
+Cystic fibrosis (CF)	cystic fibrosis	0.92854416
+cytokine release syndrome	cytokine release syndrome	0.054619696
+DAPI-eGFP-CD3-TCRab-CD8a-CD4-		0.16396669
+Deafness, autosomal recessive 12	nonsyndromic deafness	0.43318692
+decompression sickness		-0.014283724
+deep caries	dental caries	0.8172294
+dementia with Lewy bodies	Lewy body dementia	0.9702947
+dementia, Alzheimer's disease	Alzheimer's disease	0.8064493
+dementia, unknown	dementia	0.718693
+demyelination	demyelinating disease	0.92124045
+dengue	dengue disease	0.95576584
+dengue viral infection	dengue disease	0.91550654
+dengue virus	dengue disease	0.93402207
+Dent disease type I	Dent disease type I	-0.04366491
+developing		0.30567247
+diabetes	diabetes mellitus	0.84415424
+diabetes , prediabetes	diabetes mellitus	0.6715573
+diabetes ; congenital heart defects	diabetes mellitus	0.6103813
+diabetes ; diabetic retinopathy	diabetes mellitus	0.72387946
+diabetes mellitus , hypertension	diabetes mellitus;hypertension	0.9696041
+diabetes mellitus ; emphysema	diabetes mellitus	0.7408702
+diabetes mellitus ; moderate emphysema	diabetes mellitus	0.6855638
+diabetes mellitus type 1 ; diabetes mellitus type 2	type 1 diabetes mellitus;type 2 diabetes mellitus;diabetes mellitus	0.9177157
+diabetes mellitus type 2 ; unknown	maturity-onset diabetes of the young type 1	0.37077576
+diabetes mellitus+obesity	diabetes mellitus;obesity	0.72878253
+diabetes no	healthy	0.114236
+diabetic foot ulceration	diabetes mellitus	0.0050446633
+diabetic ischaemic cardiomyopathy	cardiomyopathy	0.72915137
+diabetic kidney disease	kidney disease	0.78611827
+diabetic nephropathy	kidney disease	0.7198224
+diarrheal disease	diarrhea	0.930667
+diffuse cutaneous systemic sclerosis (dcSSc)	systemic scleroderma	0.6512609
+Diffuse hemispheric glioma, IDH wild-type, WHO Grade 4	hemispheric glioma	0.042406414
+DiGeorge syndrome	DiGeorge syndrome	0.9999998
+dilated cardiomyopathy, unknown disease ( bridge to transplant )	dilated cardiomyopathy	0.5974166
+Disc degeneration	degenerative disc disease	0.93451315
+diseased		0.13876519
+distal renal tubular acidosis	distal renal tubular acidosis	-0.03374525
+DLBD /AD, early	Lewy body dementia	0.25565392
+dM		0.21007739
+DMG		0.1415847
+DND1-/-		0.1313575
+DND1-/-,NANOS3-/-		0.1454783
+DND1-ADAR		0.14337495
+DND1-rAPOBEC1, NANOS3-ADAR		0.16692893
+DONOR		0.15547521
+Down syndrome ; myeloid leukemia of Down syndrome ; transient abnormal myelopoiesis	Down syndrome;transient myeloproliferative syndrome	0.8584162
+doxorubicin cardiomyopathy (DoxCM)	doxorubicin cardiomyopathy (DoxCM)	-0.0021604975
+doxycicline inducible		0.12403114
+drug induced liver injury	drug allergy	0.4191261
+drug-induced liver injury	drug allergy	0.44608238
+dry eye	healthy	0.03882463
+Duchenne muscular dystrophy associated cardiomyopathy	Duchenne muscular dystrophy	0.8681407
+Duchenne muscular dystrophy, Becker muscular dystrophy	Duchenne muscular dystrophy	0.86616933
+Duodenal tubulovillous adenoma, pancreatic adenocarcinoma	pancreatic adenocarcinoma	0.7985536
+Dysplasia	dysplasia	0.15504068
+Dysplasia+Tumor	dysplasia	0.13001013
+dystonia	dystonia	1.0
+dystrophin deficiency	Duchenne muscular dystrophy	0.81831163
+dystrophin-deficiency	Duchenne muscular dystrophy	0.81820023
+E-COPD		0.22352783
+early pregnancy loss	early pregnancy loss	0.013515983
+Early-onset Alzheimer's Disease	Alzheimer's disease	0.8235326
+early-onset schizophrenia	schizophrenia	0.6661938
+ECRS		0.2443053
+ectopically expressed full length MYB B		0.06270087
+ectopically expressed MYB with 20 amino acid N-terminal deletion A		0.021559874
+ectopically expressed MYB with 20 amino acid N-terminal deletion B		0.013518892
+Eczema	atopic dermatitis	0.656638
+eczema ; none	atopic dermatitis	0.45729938
+EDMD	Emery-Dreifuss muscular dystrophy	0.29827848
+embryonal rhabdomyosarcoma KD	embryonal rhabdomyosarcoma	0.022537382
+embryonal rhabdomyosarcoma scrambled	embryonal rhabdomyosarcoma	0.011539841
+emphysema	emphysema	0.15594696
+encephalopathy	encephalopathy	0.17402916
+end stage CAVD		0.14263856
+end stage renal disease ; chronic kidney disease	kidney disease;chronic kidney disease	0.8554605
+end stage renal disease ; ESRD	end stage renal disease	0.8670199
+end stage renal failure, multiple myeloma	multiple myeloma;kidney failure	0.8803745
+end-stage ankle osteoarthritis	osteoarthritis	0.7517657
+end-stage heart failure	congestive heart failure	0.77523667
+endocarditis	endocarditis	1.0000001
+endometrial atypical hyperplasia	hyperplasia	0.07902417
+Endometrial serous adenocarcinoma	endometrial serous adenocarcinoma	1.0000001
+endometrial serous carcinoma	carcinoma	0.11775706
+Endometrial undifferentiated carcinoma	carcinoma	0.034933213
+endometrioid ovarian carcinoma	carcinoma	0.17516218
+endometrioma	endometriosis	0.9332859
+endometriosis ; healthy	endometriosis	0.7337912
+endometriosis, clear cell ovarian carcinoma, endometrioid ovarian carcinoma	endometriosis	0.66606927
+endometriosis, ovarian cancer	endometriosis	0.77054304
+EoE Active fibrosis	eosinophilic esophagitis	0.4316057
+EoE Active no fibrosis	eosinophilic esophagitis	0.3186748
+EoE Remission fibrosis	eosinophilic esophagitis	0.34861392
+EoE Remission no fibrosis	eosinophilic esophagitis	0.33710587
+Eosinophilic Asthma	asthma	0.81210923
+ependymoma	ependymoma	0.16572988
+ependymoma anaplastic	anaplastic ependymoma	0.9705703
+Epidermal keratinocytes were isolated from the distant periphery of a melanoma located on the upper half of the back (not extensively sun-exposed) skin of a 62-year-old male patient. Histological observation did not reveal any obvious abnormalities. For details see: doi.org/10.1083/jcb.106.3.761.	melanoma	0.35510305
+epidermolysis bullosa simplex	epidermolysis bullosa simplex	1.0000001
+epilepsy ; tuberous sclerosis complex	epilepsy;tuberous sclerosis	0.9723498
+epilepsy, intellectual disability	epilepsy;intellectual disability	0.9664319
+epiretinal membranes ; age-related macular degeneration	age related macular degeneration	0.8652235
+epiretinal membranes ; neovascular age-related macular degeneration	age related macular degeneration	0.84806633
+Epithelial		0.2049816
+epithelial carcinoma	carcinoma	0.7690371
+epithelial carcinoma ; cancer	carcinoma	0.7442905
+epithelial ovarian cancer ; borderline ovarian cancer	ovarian cancer	0.8410437
+Erdheim-Chester disease	Erdheim-Chester disease	1.0000001
+erythroleukemia ; myeloproliferative neoplasm, blast phase	myeloproliferative neoplasm	0.758881
+erythroleukemia, myeloproliferative neoplasm, blast phase myeloproliferative neoplasm	myeloproliferative neoplasm	0.8330889
+esophageal cancer ; healthy	esophageal cancer	0.6529907
+esophageal carcinoma ; healthy ( normal lymph node site of esophageal carcinoma )	esophageal carcinoma	0.5378159
+esophagitis, upper respiratory infections	esophagitis	0.8085697
+essential hypertension	essential hypertension	0.99999994
+essential thrombocythemia	essential thrombocythemia	1.0
+essential thrombocythemia at megakaryoblastic leukemic transformation		0.06061408
+European		0.17070696
+External auditory canal squamous cell carcinoma	squamous cell carcinoma	0.7027106
+extramammary Paget's disease	cutaneous Paget's disease	0.7859392
+Fabry disease	Fabry disease	1.0
+Fabry disease , cardiomyopathy	Fabry disease;cardiomyopathy	0.9837342
+Familial Adenomatous Polyposis FAP	familial adenomatous polyposis	0.96139276
+Familial Adenomatous Polyposis, colorectal cancer	familial adenomatous polyposis	0.91520345
+familial ALS		0.2304946
+familial partial lipodystrophy 2	familial partial lipodystrophy 2	0.06382948
+febrile seizures	febrile seizures	0.0491588
+fetal alcohol syndrome	fetal alcohol syndrome	1.0000001
+Fibrodysplasia ossificans progressiva (FOP)	fibrodysplasia ossificans progressiva	0.95256263
+fibroid ; unknown	uterine fibroid	0.5639725
+fibroid tumor	uterine fibroid	0.6895237
+fibrotic hypersensitivity pneumonitis	extrinsic allergic alveolitis	0.62171376
+Fibrous Dysplasia/McCune-Albright syndrome	fibrous dysplasia	0.680564
+FiC		0.23948124
+Flare		0.1164949
+flexible		0.21403036
+Flu		0.077904746
+focal cortical dysplasia	dysplasia	0.04786171
+Follicular ameloblastoma	ameloblastoma	0.81332505
+follicular thyroid adenoma	thyroid adenoma	0.85863656
+fracture pseudarthrosis	fracture pseudarthrosis	0.035269044
+Friedreich's Ataxia	Friedreich ataxia	0.9706095
+frontotemporal dementia (GRN-FTD)	frontotemporal dementia	0.81330335
+frontotemporal dementia ; unknown	frontotemporal dementia	0.8046224
+frontotemporal lobar degeneration	frontotemporal dementia	0.78754735
+frontotemporal lobar degeneration ; unknown	frontotemporal dementia	0.650295
+frontotemporal lobar degeneration with TDP 43 inclusions	frontotemporal lobar degeneration with TDP 43 inclusions	0.0027177557
+FSGS ; renal cancer	kidney cancer	0.58022
+fungal keratitis	keratitis	0.72022533
+Gallstone Disease	cholelithiasis	0.6836468
+Ganglioneuroma, myosteatosis	ganglioneuroma	0.70917344
+gastric cancer-Chemotherapy	stomach cancer	0.6258098
+gastric cancer-Chemotherapy+Anti-PD1	stomach cancer	0.5352707
+gastric signet ring cell carcinoma	stomach cancer	0.57968915
+gastric tumor	stomach cancer	0.7532476
+gastritis , gastric cancer	stomach cancer	0.7798265
+gastroesophageal adenocarcinoma	gastroesophageal adenocarcinoma	1.0000001
+Gastrointestinal Cancer	gastrointestinal system cancer	0.9545251
+gastrointestinal cancer, Crohn's disease	Crohn's disease	0.77876294
+Gastrointestinal stromal tumor	gastrointestinal stromal tumor	1.0000001
+Gaucher disease	Gaucher's disease	0.96730626
+GCMN	large congenital melanocytic nevus	0.2257117
+GDM		0.20394875
+geleophysic dysplasia	geleophysic dysplasia	1.0
+generalized pustular psoriasis	psoriasis	0.8378111
+genital infection	genital infection	0.16339403
+gestational age-matched controls diagnosed with congenital intestinal atresia	healthy	0.16627961
+gestational diabetes (GDM)	gestational diabetes	0.85460585
+gestational diabetes ; gestational hypertension	diabetes mellitus;hypertension	0.74689424
+gestational diabetes mellitus, preeclampsia, healthy	diabetes mellitus;pre-eclampsia	0.7111747
+giant congenital melanocytic nevus	large congenital melanocytic nevus	0.96481216
+Glaucoma	glaucoma	1.0000001
+glioblastoma , glioblastoma , glioblastoma , glioblastoma , glioblastoma	glioblastoma	0.7941082
+glioblastoma , glioblastoma , glioblastoma , glioblastoma , glioblastoma , glioblastoma , glioblastoma , glioblastoma , glioblastoma , glioblastoma , glioblastoma , glioblastoma , glioblastoma , glioblastoma , glioblastoma , glioblastoma	glioblastoma	0.7104072
+glioblastoma , low grade astrocytoma	glioblastoma	0.78377855
+glioblastoma , low grade glioma	glioblastoma	0.79403746
+glioblastoma , low grade gliomas	glioblastoma	0.7629622
+glioblastoma , pancreatic adenocarcinoma	glioblastoma;pancreatic adenocarcinoma;adenocarcinoma	0.9185585
+glioblastoma , traumatic brain injury	glioblastoma	0.82345116
+glioblastoma ; cancer	glioblastoma	0.8480215
+glioblastoma ; embryonal brain tumor	glioblastoma	0.7424754
+glioblastoma ; glioblastoma multiforme ; glioblastoma multiforme glioblastoma ; glioblastoma glioblastoma multiforme ; glioblastoma glioblastoma glioblastoma multiforme glioblastoma glioblastoma glioblastoma glioblastoma glioblastoma glioblastoma glioblastoma	glioblastoma	0.7446521
+glioblastoma ; low grade astrocytoma	glioblastoma	0.7726045
+glioblastoma ; low-grade astrocytoma	glioblastoma	0.75973594
+glioblastoma ; malignant glioma	glioblastoma	0.8517449
+glioblastoma ; medulloblastoma ; atypical teratoid rhabdoid tumor	glioblastoma;medulloblastoma	0.8506214
+glioblastoma ; prostate cancer ; renal cell carcinoma ; bladder cancer	glioblastoma;prostate cancer;renal cell carcinoma;bladder carcinoma	0.9942858
+glioblastoma glioma	glioblastoma	0.96262306
+glioblastoma multiform	glioblastoma	0.8798919
+glioblastoma multiforme ; glioblastoma ; glioblastoma glioblastoma multiforme ; glioblastoma glioblastoma glioblastoma glioblastoma glioblastoma glioblastoma glioblastoma glioblastoma glioblastoma glioblastoma glioblastoma glioblastoma glioblastoma glioblast	glioblastoma	0.705912
+glioblastoma, astrocytoma	glioblastoma	0.83433014
+glomerulotubular nephropathy	kidney disease	0.70828533
+gluteal muscle contracture	gluteal muscle contracture	0.0954623
+glycogen storage disease type 1a ; mucopolysaccharidosis type IVB ; mucopolysaccharidosis type VI	mucopolysaccharidosis type IVB	0.7776171
+glycogen storage disease type 1a ; mucopolysaccharidosis type IVB ; mucopolysaccharidosis type VI ; healthy	mucopolysaccharidosis type IVB	0.6839403
+Glycogen storage disease type Ia	Glycogen storage disease type Ia	0.009239484
+glycogen storage disease type III	glycogen storage disease III	0.9810679
+Gonadotroph adenoma	pituitary adenoma	0.7956489
+gonarthritis	osteoarthritis	0.5773926
+gonarthrosis	osteoarthritis	0.50761664
+gouty arthritis	gout	0.8733413
+granuloma annulare	granuloma annulare	1.0000001
+Granulomatous lobular mastitis	mastitis	0.74116826
+Grave disease	Graves' disease	0.5703171
+Griscelli like disease	Griscelli syndrome	0.8493769
+Griscelli-like disease	Griscelli syndrome	0.8472884
+GWI patient	persian gulf syndrome	0.3802604
+gynecologic cancer	gynecologic cancer	0.11362169
+gynecological tumor	gynecologic cancer	0.15846261
+HA		0.17301232
+Hashimoto's thyroiditis ; healthy	autoimmune thyroiditis	0.53266966
+HBV infected liver failure	liver failure	0.031236101
+HBV infected patients with compensated liver function	liver failure	0.031168919
+HBV liver cirrhosis	liver cirrhosis	0.7703002
+HBV related liver failure	liver failure	0.04205723
+HBV related liver failure patients received liver transplantation	liver failure	0.04541531
+HBV+		0.07577251
+HBV+HDV+		0.04858272
+HBV-related HCC		0.05983813
+HBV-related liver failure	liver failure	0.039124057
+HBV-related liver failure patients received liver transplantation	liver failure	0.029905736
+HBV/HDV-associated BNHL		0.009570073
+HCMP	hypertrophic cardiomyopathy	0.25445428
+HCO		0.15019087
+head and neck squamous cell carcinoma ; breast cancer ; colorectal cancer	breast cancer;colorectal cancer;squamous cell carcinoma	0.86933017
+head and neck squamous cell carcinoma ; cancer	squamous cell carcinoma	0.7888354
+Head trauma	traumatic brain injury	0.7442319
+health control	healthy	0.16346383
+Healthy + Osteoarthitis	healthy	0.1354522
+Healthy + Sepsis	bacterial sepsis	0.5959227
+Healthy Biopsy	healthy	0.12013424
+healthy breast epithelium	healthy	0.04294437
+healthy colon of patient with colorectal cancer	colorectal cancer	0.760746
+healthy control, healthy	healthy	0.17276159
+Healthy controls	healthy	0.1616962
+healthy donor	healthy	0.0828899
+healthy expanded	healthy	0.2036132
+Healthy individual	healthy	0.094703525
+healthy parenchyma	healthy	0.123171225
+Healthy participant	healthy	0.12277276
+Healthy pregnancy	healthy	0.1105775
+healthy volunteer	healthy	0.11261418
+Healthy volunteer_1	healthy	0.10506879
+Healthy volunteer_10	healthy	0.06076033
+Healthy volunteer_11	healthy	0.15490995
+Healthy volunteer_12	healthy	0.14346643
+Healthy volunteer_13	healthy	0.18523926
+Healthy volunteer_14	healthy	0.2221694
+Healthy volunteer_15	healthy	0.19324747
+Healthy volunteer_2	healthy	0.15635446
+Healthy volunteer_3	healthy	0.1560911
+Healthy volunteer_4	healthy	0.14727399
+Healthy volunteer_5	healthy	0.14603217
+Healthy volunteer_6	healthy	0.15029581
+Healthy volunteer_7	healthy	0.1551715
+Healthy volunteer_8	healthy	0.15315127
+Healthy volunteer_9	healthy	0.12664461
+healthy, asthma	asthma	0.7684074
+healthy, COVID-19	COVID-19	0.8107326
+healthy, melanoma	melanoma	0.575347
+Healthy_Liver	healthy	0.13581806
+healthy_mixture_10	healthy	0.1248616
+healthy_mixture_11	healthy	0.22172858
+healthy_mixture_12	healthy	0.19808212
+healthy_mixture_13	healthy	0.23247904
+healthy_mixture_15	healthy	0.22394802
+healthy_mixture_17	healthy	0.22935602
+healthy_mixture_19	healthy	0.14584903
+Heart Failure	congestive heart failure	0.87293494
+heart failure ; dilated cardiomyopathy	congestive heart failure	0.8187989
+heat stroke	cerebral infarction	0.51753205
+Heathy individual	healthy	0.016591381
+heatstroke	heatstroke	-0.015535345
+hEDS	Ehlers-Danlos syndrome	0.26996008
+Helthy	healthy	0.11887427
+Hepatic hemangioma	Hepatic hemangioma	0.12419002
+hepatic ischemia/reperfusion injury	ischemia	0.6720459
+hepatitis A virus infection	hepatitis A	0.9216113
+hepatitis B ; hepatoma	hepatitis B	0.8339298
+hepatitis B associated liver cancer	hepatocellular carcinoma	0.7476158
+hepatitis B associated liver cancer , hemangioma	hepatocellular carcinoma	0.6999184
+hepatitis B associated liver cancer ; hemangioma	hepatocellular carcinoma	0.69727457
+hepatitis E infection	hepatitis E	0.95176303
+Hepatitis virus-associated B cell non-Hodgkin's lymphoma	Hepatitis virus-associated B cell non-Hodgkin's lymphoma	0.0130784055
+Hepatitis_B_+_hepatocellular_carcinoma	hepatocellular carcinoma	0.81054366
+hepatobiliary tumor	hepatobiliary system cancer	0.86786646
+hepatocellular carcinoma ; cirrhosis	hepatocellular carcinoma	0.8642548
+hepatocellular carcinoma ; colon cancer	hepatocellular carcinoma;colon cancer	1.0000001
+hepatocellular carcinoma ; colorectal adenocarcinoma	hepatocellular carcinoma;adenocarcinoma	0.9351491
+hepatocellular carcinoma ; hepatic fibrosis	hepatocellular carcinoma	0.8734455
+hepatocellular carcinoma ; hepatitis B	hepatocellular carcinoma;hepatitis B	1.0000002
+hepatocellular carcinoma ; hepatocellular carcinoma, liver cancer	hepatocellular carcinoma	0.84990007
+hepatocellular carcinoma ; metastatic breast cancer	hepatocellular carcinoma;breast cancer	0.95169324
+hepatocellular carcinoma ; myelodysplastic syndrome	myelodysplastic syndrome;hepatocellular carcinoma	0.9820668
+hepatocellular carcinoma ; non-alcoholic steatohepatitis	hepatocellular carcinoma	0.8489604
+hepatocellular carcinoma ; nonalcoholic steatohepatitis	hepatocellular carcinoma	0.83495367
+hepatocellular carcinoma ; ruptured hepatocellular carcinoma	hepatocellular carcinoma	0.84472406
+hepatocellular carcinoma, thyroid cancer, prostate cancer	hepatocellular carcinoma;prostate cancer	0.87069905
+hepatocellular carcinoma; hepatoblastoma	hepatocellular carcinoma	0.85830534
+hepatoma	hepatitis B	0.12677766
+Hepatosplenic T cell lymphoma	hepatosplenic T-cell lymphoma	0.994943
+hereditary diffuse leukoencephalopathy with axonal spheroids	adult-onset leukoencephalopathy with axonal spheroids and pigmented glia	0.8459427
+hereditary hypertrophic cardiomyopathy	hypertrophic cardiomyopathy	0.9587499
+Herpesviridae infectious disease		0.13225147
+high altitude pulmonary edema		0.08544311
+high blood pressure, primary hypertension	hypertension	0.8550511
+high blood pressure, unknown		0.061304383
+high grade serous cancer	cancer	0.09750541
+High spermine content		0.08936388
+high-altitude pulmonary edema		0.07484321
+High-CDC-sensitive		0.04810068
+high-grade ovarian carcinoma	carcinoma	0.12854089
+high-grade serous ovarian cancer	ovarian cancer	0.11985171
+High-Grade Serous Ovarian Carcinoma	carcinoma	0.12631655
+Histiocytosis	histiocytosis	1.0000001
+HIV Negative		0.05882179
+HIV Positive		0.047729652
+HIV; PCNSL		0.19009148
+HMA resistant		0.014495596
+HMA sensitive		0.07473098
+HP		0.29525596
+HPV positive		0.06836723
+HPVOPC		0.18214357
+HR+ breast cancer, luminal A	luminal breast carcinoma A	0.7728043
+HR+ breast cancer, luminal B	luminal breast carcinoma B	0.8173943
+HSD		0.13010602
+Hunner type interstitial cystitis bladder pain syndrome	interstitial cystitis	0.6855841
+Huntington disease and related disorders	Huntington's disease	0.89014095
+Hutchinson-Gilford Progeria Syndrome	progeria	0.54186755
+HyC		0.21917868
+hydatidiform mole, gestational trophoblast neoplasia	gestational trophoblastic neoplasm	0.78415024
+hyper IgD syndrome	hyper IgD syndrome	0.0015671141
+hyper IgM syndrome type 1	X-linked hyper IgM syndrome	0.74861
+hypercontractile muscle disease	hypercontractile muscle disease	0.037219614
+hypermobile Ehlers-Danlos syndrome	Ehlers-Danlos syndrome	0.8591716
+hypermobile Ehlers-Danlos syndrome ; hypermobility spectrum disorders	Ehlers-Danlos syndrome	0.7280459
+hypertensive renal disease	hypertensive renal disease	0.05867484
+hypopharyngeal tumor	hypopharynx cancer	0.90944296
+hypophosphatemic rickets	X-linked dominant hypophosphatemic rickets	0.84875715
+ichthyosis vulgaris	ichthyosis vulgaris	0.99999994
+ichthyosis vulgaris (IV)	ichthyosis vulgaris	0.94421124
+ICI.Ecz		0.14949207
+ICI.LP		0.17198274
+idiopathic carpal tunnel syndrome	idiopathic carpal tunnel syndrome	0.03418874
+idiopathic granulomatous mastitis	idiopathic granulomatous mastitis	0.001970172
+idiopathic intracranial hypertension ; functional neurological disorders	hypertension	0.6724297
+idiopathic intracranial hypertension, functional neurological disorder	pseudotumor cerebri	0.36889008
+Idiopathic Multicentric Castleman Disease	Idiopathic Multicentric Castleman Disease	0.046829432
+idiopathic normal pressure hydrocephalus	idiopathic normal pressure hydrocephalus	0.00962626
+idiopathic PD		0.053221516
+idiopathic pulmonary fibrosis (IPF)	idiopathic pulmonary fibrosis	0.925188
+idiopathic pulmonary fibrosis , chronic obstructive pulmonary disease	chronic obstructive pulmonary disease;idiopathic pulmonary fibrosis	0.9646746
+idiopathic pulmonary fibrosis ; chronic obstructive pulmonary disease	chronic obstructive pulmonary disease;idiopathic pulmonary fibrosis	0.9793739
+idiopathic pulmonary fibrosis ; multiple sclerosis ; unknown	multiple sclerosis;idiopathic pulmonary fibrosis	0.8566764
+idiopathic pulmonary fibrosis ; unknown	idiopathic pulmonary fibrosis	0.8141597
+Idiopathic sweet syndrome	Idiopathic sweet syndrome	-0.038042426
+Idiophatic ASD	autism spectrum disorder	0.30829147
+idiosyncratic drug-induced liver injury	drug allergy	0.47759852
+IgA nephropathy (IgAN)	IgA glomerulonephritis	0.7985945
+IgG4-related eye disease	IgG4-related disease	0.8727195
+IgG4-related ophthalmic disease	IgG4-related disease	0.8565503
+IHD		0.14745948
+IHD plus tension stenocardy	coronary artery disease	0.4267484
+IHD_plus_tension_stenocardy_fk3	coronary artery disease	0.42251056
+IL-13+IL4		0.28930694
+In labor	healthy	0.20891552
+inactive tattoo uveitis	uveitis	0.54767567
+Inactive UC		0.12786849
+infantile spasms	West syndrome	0.10508453
+infection with Hepatitis B virus	hepatitis B	0.90374696
+infectious disease	disease by infectious agent	0.88314235
+infective endocarditis	infective endocarditis	1.0000002
+Inflamed		0.1505079
+inflammatory polyps	inflammatory polyps	0.091614015
+Inflexibile		-0.01655232
+influenza A (H1N1)	influenza	0.7792752
+inhalation injury	inhalation injury	0.048641548
+inherited retinal degeneration ; vision loss	retinal degeneration	0.8492403
+inherited retinal degeneration IRD	retinal degeneration	0.59123707
+insulin resistance	type 2 diabetes mellitus	0.5477939
+insulinoma	insulinoma	1.0000002
+intellectual disability syndrome	intellectual disability	0.91746545
+intellectual disability, autism spectrum disorders	autism spectrum disorder	0.8261907
+interstitial cystitis ; Hunner type interstitial cystitis ; bladder pain syndrome	interstitial cystitis	0.8043855
+interstitial fibrosis and tubular atrophy with T cell mediated rejection	fibrosis	0.030086618
+interstitial lung disease ; anti-synthetase syndrome associated interstitial lung disease	interstitial lung disease	0.7467062
+interstitial nephritis	interstitial nephritis	1.0
+intestinal ischemia-reperfusion injury	ischemia	0.7303362
+intestinal tuberculosis	intestinal tuberculosis	1.0000001
+intimal sarcoma	sarcoma	0.6210766
+intracerebral hemorrhage	intracerebral hemorrhage	0.023278736
+intrahepatic cholestasis of pregnancy	intrahepatic cholestasis of pregnancy	1.0000001
+invasive		0.26580518
+IPF alveolar septae	idiopathic pulmonary fibrosis	0.45632195
+IPF fibrobalst foci	idiopathic pulmonary fibrosis	0.4148414
+iron deficiency anemia	iron deficiency anemia	1.0000001
+IRU CAR		0.0017000954
+ischaemic cardiomyopathy	cardiomyopathy	0.81180704
+ischemic	ischemia	0.94946146
+ischemic cardiomyopathy	cardiomyopathy	0.8389757
+ischemic colitis	ischemic colitis	1.0
+ischemic retinopathies, unknown	ischemic retinopathies	0.06835534
+Isogenic Control	healthy	0.15253364
+Job's Syndrome	hyper IgE recurrent infection syndrome 1	0.11740391
+Juvenile Huntington disease	Huntington's disease	0.8347606
+juvenile polyposis syndrome	juvenile polyposis syndrome	1.0000002
+Juvenile Sjogren Syndrome	Sjogren's syndrome	0.8630874
+Kabuki syndrome type 1	Kabuki syndrome	0.8076488
+Kaposi's sarcoma associated herpesvirus causes the B cell malignancy primary effusion lymphoma	Kaposi's sarcoma	0.039419085
+Kashin Beck disease	Kashin Beck disease	-0.08604072
+keloid disorder	keloid disorder	0.0047769994
+keratinocyte carcinoma	squamous cell carcinoma	0.67870396
+KFD		0.12553778
+kidney adenocarcinoma	renal carcinoma	0.8264079
+kidney cancer ; ccRCC	clear cell renal cell carcinoma	0.6621615
+kidney carcinoma	renal carcinoma	0.8941271
+kidney injury	kidney disease	0.8276266
+kidney stone disease	nephrolithiasis	0.7433012
+kidney transplant injury	kidney disease	0.6903026
+kidney transplantation	kidney disease	0.6627072
+Kikuchi-Fujimoto disease ; Castleman disease	Castleman disease	0.62154514
+knee osteoarthritis	osteoarthritis	0.7939336
+Knee-OA	osteoarthritis	0.35598427
+KSHV		0.117868744
+Kuhnt-Junius degeneration	Kuhnt-Junius degeneration	1.0000001
+L 2 hydroxyglutaric aciduria	L-2-hydroxyglutaric aciduria	0.97442037
+lacrimal gland prolapse	lacrimal gland prolapse	0.017215613
+LAMP1		0.10120367
+large B-cell lymphoma	large B-cell lymphoma	1.0
+large diffuse B cell lymphoma	diffuse large B-cell lymphoma	0.9737168
+large-artery atherosclerotic ischemic stroke	cerebral infarction	0.6774738
+large-artery atherosclerotic ischemic stroke patient	cerebral infarction	0.6267048
+laryngo-pharyngeal tumor	pharynx cancer	0.79554784
+Late-onset Alzheimer disease (LOAD)	Alzheimer's disease	0.797594
+late-stage knee osteoarthritis	osteoarthritis	0.74524075
+latent endometrial tuberculosis	tuberculosis	0.49889633
+latent tuberculosis infection , HIV co infection	tuberculosis	0.5806351
+latent tuberculosis infection, HIV infection	tuberculosis	0.5742526
+latent tuberculosis infection, HIV positive	tuberculosis	0.5418139
+LC		0.21901193
+LC1		0.18508436
+LC1/3		0.13196577
+LC2		0.22258256
+LC2/3		0.14937218
+Leber congenital amaurosis ; senior Løken Syndrome	Leber congenital amaurosis	0.8138736
+Leber hereditary optic atrophy	Leber hereditary optic neuropathy	0.8896039
+Leber's hereditary optic neuropathy	Leber hereditary optic neuropathy	0.965505
+left ventricular hypertrophy	left ventricular hypertrophy	0.05816999
+Legg-Calve-Perthes disease	Legg-Calve-Perthes disease	0.99999994
+leukemia , lymphoma	leukemia;lymphoma	0.93647975
+leukemia ; multiple myeloma	multiple myeloma	0.7633251
+leukemia ; myelodysplastic neoplasm	myelodysplastic syndrome	0.79744774
+leukemia ; myelodysplastic syndrome	myelodysplastic syndrome	0.8500514
+leukemia ; myeloid leukemia with abnormal karyotype ; acute megakaryocytic leukemia	leukemia;acute megakaryocytic leukemia	0.9622333
+leukemia ; myeloid leukemia with unknown subtype	leukemia	0.7896063
+leukemia ; nasal polyps	leukemia	0.64471704
+leukemia ; neuroblastoma	neuroblastoma	0.7632691
+leukemia ; unknown	leukemia	0.7321843
+leukemia cutis	aleukemic leukemia cutis	0.89977306
+leukemia, lymphoma, unknown	leukemia;lymphoma	0.77621025
+leukemia, myeloid blast crisis	chronic myeloid leukemia	0.7811505
+leukemia, neuroblastoma	neuroblastoma	0.7824047
+Leukemia-cutis	aleukemic leukemia cutis	0.87411094
+leukoencephalopathy with axonal spheroids and pigmented glia ; ALSP	adult-onset leukoencephalopathy with axonal spheroids and pigmented glia	0.911531
+Lewy body disorder	Lewy body dementia	0.8969633
+lichen sclerosus	lichen sclerosus	-0.018512417
+limb girdle muscular dystrophy type 2D	limb-girdle muscular dystrophy	0.8399437
+limited cutaneous systemic sclerosis (lcSSc)	systemic scleroderma	0.6153408
+liposarcoma	liposarcoma	1.0
+lissencephaly, epilepsy	lissencephaly;epilepsy	0.96696174
+liver cancer , liver cirrhosis	liver cirrhosis	0.88557583
+liver cirrhosis, liver cancer	liver cirrhosis	0.8945562
+Localised prostate cancer	prostate cancer	0.86666447
+Localized prostate cancer	prostate cancer	0.8014918
+Low spermine content		0.09588351
+Low-CDC-sensitive		0.053338416
+low-risk myelodysplastic syndromes	myelodysplastic syndrome	0.7569163
+loxP_integration_month0_replicate1		0.18600065
+loxP_integration_month0_replicate2		0.21843815
+loxP_integration_month12_replicate1		0.16978456
+loxP_integration_month12_replicate2		0.20172447
+loxP_integration_month2_replicate1		0.20599793
+loxP_integration_month2_replicate2		0.21684277
+loxP_integration_month9_replicate1		0.17858185
+loxP_integration_month9_replicate2		0.21390751
+Lp(a) control/Lp(a) low	healthy	0.0018345248
+Lp(a) high		0.04650053
+LS		0.2431402
+LS ; SSc		0.2065054
+lumbar spinal stenosis	spinal stenosis	0.87888086
+lung adenocarcinoma, melanoma	melanoma;adenocarcinoma	0.8255821
+lung cancer ( small cell lung cancer )	lung cancer	0.75232244
+lung cancer ; breast cancer ; ovarian cancer	breast cancer;lung cancer	0.86798924
+lung cancer ; carcinosarcoma	lung cancer	0.68577933
+lung cancer ; invasive mucinous adenocarcinoma	lung cancer;adenocarcinoma	0.84024626
+lung cancer ; lung adenocarcinoma ; lung squamous cell carcinoma	lung cancer;squamous cell carcinoma;adenocarcinoma	0.97842616
+lung cancer ; lung cancer, non-small cell lung cancer	lung cancer	0.8051044
+lung cancer ; lymphatic carcinoma	lung cancer	0.7163471
+lung cancer ; malignancy	lung cancer	0.73757654
+lung cancer ; non small cell lung cancer ; large cell carcinoma	lung cancer	0.7429406
+lung cancer adenocarcinoma	lung adenocarcinoma	0.9696719
+lung cancer small cell carcinoma	lung cancer	0.64261514
+lung cancer, healthy	lung cancer	0.59136754
+lung cancer, liver cancer	lung cancer	0.69639504
+lung cancer, non small cell lung cancer, large cell carcinoma	lung cancer	0.740883
+lung cancer, prostate cancer, lymphoma, breast cancer, melanoma, leukemia, colon cancer, pancreatic cancer	breast cancer;prostate cancer;lung cancer;colon cancer;pancreatic cancer;melanoma	0.92060685
+lung cancer, small cell lung cancer	lung cancer	0.79157406
+lung carcinoid	lung carcinoid	0.056206614
+lung SCC	lung squamous cell carcinoma	0.5019572
+lung squamous carcinoma	lung squamous cell carcinoma	0.99196684
+lupus erythematosus, healthy	lupus erythematosus	0.7254909
+LVHT	left ventricular noncompaction	0.08659923
+lymphoblastic leukemia lymphoma	lymphoblastic lymphoma	0.9223077
+lymphoid leukemia	lymphoid leukemia	1.0000002
+lymphoma, multiple myeloma	multiple myeloma	0.7850787
+lymphoma, unknown disease for cell line	lymphoma	0.646224
+M0		0.1799335
+M1		0.24274412
+MAA		0.14174023
+MAFLD	metabolic dysfunction-associated steatotic liver disease	0.09024827
+MAFLD, MASH	metabolic dysfunction-associated steatotic liver disease;metabolic dysfunction-associated steatohepatitis	0.16652378
+MAFLD/MASH	metabolic dysfunction-associated steatotic liver disease;metabolic dysfunction-associated steatohepatitis	0.22362721
+major depression, schizophrenia	schizophrenia;major depressive disorder	0.89886993
+major depressive diorder	major depressive disorder	0.80954003
+male severe covid19 positive patient	COVID-19	0.5464611
+Malignant peripheral nerve sheath tumor	malignant peripheral nerve sheath tumor	1.0000001
+malignant peripheral nerve tumor	malignant peripheral nerve sheath tumor	0.9712602
+Malocclusion	Malocclusion	0.026422942
+MALT lymphoma	extranodal marginal zone lymphoma of mucosa-associated lymphoid tissue	0.66484785
+Mantle cell lymphoma	mantle cell lymphoma	1.0000001
+Maroteaux-Lamy syndrome	mucopolysaccharidosis VI	0.37922978
+MASLD	metabolic dysfunction-associated steatotic liver disease	0.09535148
+mastitis	mastitis	1.0000001
+MBM		0.15461846
+MCD		0.19477807
+MCPH1 KO		0.07145607
+MCTO	multicentric carpotarsal osteolysis syndrome	0.10214796
+MDS-h	myelodysplastic syndrome	0.32618055
+MDS/ AML	myelodysplastic syndrome	0.25074127
+MDSfast	myelodysplastic syndrome	0.21974082
+MDSslow	myelodysplastic syndrome	0.33801126
+medication-related osteonecrosis of the jaw	osteonecrosis	0.7146869
+medulloblastoma	medulloblastoma	1.0000001
+medulloblastoma, leptomeningeal dissemination	medulloblastoma	0.7252572
+Medulloblastoma, WHO grade 4	medulloblastoma	0.7424643
+megalencephaly, drug resistant epilepsy, severe intellectual disability	intellectual disability	0.5515381
+Melanoma	melanoma	1.0000001
+melanoma brain metastasis	melanoma	0.73769623
+melanoma, breast cancer, lung cancer, pancreatic cancer	breast cancer;lung cancer;pancreatic cancer;melanoma	0.908399
+melanoma, breast, lung, pancreas	melanoma	0.5685733
+melanoma, healthy	melanoma	0.58478105
+melanotic schwannoma	melanotic neurilemmoma	0.7355729
+membranous nephropathy ; healthy	membranous glomerulonephritis	0.72664976
+meningeal solitary fibrous tumor	meningeal solitary fibrous tumor	0.12686794
+meningioma, unknown	meningioma	0.78213435
+Menkes disease	Menkes disease	1.0
+Mesenchymal		0.20764123
+metabolic associated fatty liver disease	metabolic associated fatty liver disease	0.16123109
+metabolic associated fatty liver disease MAFLD	metabolic dysfunction-associated steatotic liver disease	0.5826056
+metabolic dysfunction associated steatohepatitis ; MASH	metabolic dysfunction-associated steatohepatitis	0.7899473
+metabolic dysfunction associated steatohepatitis ; NASH	metabolic dysfunction-associated steatohepatitis	0.8323982
+Metabolic_syndrome	metabolic syndrome	0.18507293
+Metaplasia		0.20773137
+Metaplasia+Dysplasia	dysplasia	0.16239186
+Metaplasia+Dysplasia+Tumor	dysplasia	0.15519458
+Metaplasia+Tumor	cancer	0.18868592
+metastatic breast cancer	breast cancer	0.820711
+Metastatic castration resistant prostate cancer	castration-resistant prostate carcinoma	0.91853803
+metastatic castration-resistant prostate cancer	castration-resistant prostate carcinoma	0.92693126
+Metastatic ependymoma		0.1555559
+metastatic hormone naive prostate cancer	prostate cancer	0.7294855
+metastatic hormone naÃ¯ve prostate cancer	prostate cancer	0.7976932
+methylmalonic aciduria	methylmalonic acidemia	0.97048163
+MIBC		0.22933611
+microcephaly with pontocerebellar hypoplasia	microcephaly	0.8082928
+microphthalmia, aniridia	microphthalmia;aniridia	0.96501166
+migraine without vertigo symptoms	migraine	0.7275656
+Mild		0.16269192
+mitochondrial cardiomyopathy	cardiomyopathy	0.84523296
+mitochondrial encephalopathy with lactic acidosis and stroke like episodes ; healthy	MELAS syndrome	0.1476925
+Mitochondrial encephalopathy with lactic acidosis and stroke like episodes ; unknown	MELAS syndrome	0.18691428
+Mitochondrial encephalopathy with lactic acidosis and stroke-like episodes (MELAS)	MELAS syndrome	0.5187747
+mitochondrial neurogastrointestinal encephalomyopathy	mitochondrial neurogastrointestinal encephalomyopathy	0.09132968
+Mitochondrial neurogastrointestinal encephalomyopathy (MNGIE)	mitochondrial neurogastrointestinal encephalomyopathy	0.06512381
+mitochondrial neurogastrointestinal encephalomyopathy ; healthy	mitochondrial neurogastrointestinal encephalomyopathy	0.11215765
+Mixed		0.18112834
+MKS ; BBS	Meckel syndrome	0.22237612
+MKS patients	Meckel syndrome	0.30974892
+MMC		0.15551597
+Moderate CRKP pneumonia	pneumonia	0.6056941
+Mohr-Tranebjaerg syndrome	deafness-dystonia-optic neuronopathy syndrome	0.20427224
+Mohr-Tranebjaerg syndrome (MTS)	deafness-dystonia-optic neuronopathy syndrome	0.21693528
+Monogenic diabetes	diabetes mellitus	0.57892394
+morphea } The sample is associated with a disease called morphea. The sample is from a male individual. The sample was collected in Ann Arbor, MI, USA. The sample was collected on March 7, 2025. The sample was obtained from skin tissue. The sample was isolated from the 205	morphea	0.054025732
+morphea } The sample is associated with a disease called morphea. The sample is from a male individual. The sample was collected in Ann Arbor, MI, USA. The sample was collected on March 7, 2025. The sample was obtained from skin tissue. The sample was isolated from the 423	morphea	0.073471464
+morphea } The sample is associated with a disease. The disease is morphea. The sample is from skin tissue. The sample was collected from a male individual. The sample was collected in Ann Arbor, MI, USA. The sample was collected on March 7, 2025. The sample provider is Johann E G	morphea	0.06544977
+morphea } The sample is associated with a disease. The disease is morphea. The sample is from skin tissue. The sample was collected from a male individual. The sample was collected on March 7, 2025. The sample was collected in Ann Arbor, MI, USA. The sample provider is Johann E G	morphea	0.06513757
+motor neuron disease ; healthy	motor neuron disease	0.7621361
+motor neuron disease ; unknown	motor neuron disease	0.8049775
+motor neuron disease, healthy	motor neuron disease	0.78701985
+Mouse erythroid leukemia	leukemia	0.08958923
+moyamoya disease	Moyamoya disease	1.0000001
+MRSA sepsis ; healthy	bacterial sepsis	0.43369472
+MSSA sepsis	bacterial sepsis	0.49629813
+MTrPs participant		0.11576964
+Multicentric Carpo Tarsal Osteolysis, healthy	Multicentric Carpo Tarsal Osteolysis	0.0882336
+multiple myeloma ; healthy ; MGUS	multiple myeloma	0.59129214
+multiple myeloma ; monoclonal gammopathy of undetermined significance	multiple myeloma	0.79139256
+Multiple sclerosis , breast cancer	breast cancer;multiple sclerosis	0.9409648
+multiple strokes, acute renal failure, pneumonia	pneumonia;kidney failure	0.65213084
+Multiplex		0.21964765
+muscle strain injury	muscle strain injury	0.07738131
+muscular dystrophy , rare developmental disorder	muscular dystrophy	0.8416631
+Mutant carrying the C9orf72 hexanucleotide repeat expansion (C9)		0.1346644
+myalgic encephalomyelitis/chronic fatigue syndrome ; healthy	myalgic encephalomyelitis ; chronic fatigue syndrome	0.097347975
+Myasthenia Gravis	myasthenia gravis	1.0000001
+myasthenia gravis, non alcoholic fatty liver disease	myasthenia gravis	0.71995544
+Mycosis fungoides	mycosis fungoides	1.0
+mycosis fungoides, unknown	mycosis fungoides	0.788417
+myelodysplastic neoplasm	myelodysplastic syndrome	0.8834599
+myelodysplastic syndrome	myelodysplastic syndrome	0.99999994
+myelodysplastic syndrome ; acute myeloid leukemia	acute myeloid leukemia;myelodysplastic syndrome	0.9893267
+myelodysplastic syndrome ; CMML	myelodysplastic syndrome	0.7887164
+Myelodysplastic syndrome, Rheumatoid arthritis	myelodysplastic syndrome;rheumatoid arthritis	0.9740757
+myelodysplastic syndromes ; chronic myelomonocytic leukemia	myelodysplastic syndrome	0.8598934
+myelodysplastic syndromes ; clonal hematopoiesis of indeterminate potential	myelodysplastic syndrome	0.78595865
+myeloid leukemia ; myeloproliferative neoplasm	myeloproliferative neoplasm	0.8752528
+myeloid leukemia ; myeloproliferative neoplasm transformed to acute myeloid leukemia	acute myeloid leukemia;myeloproliferative neoplasm	0.9447415
+myelomeningocele	myelomeningocele	1.0000001
+myeloproliferative neoplasm (MPN) ; blast phase MPN	myeloproliferative neoplasm	0.8265415
+myeloproliferative neoplasm, erythroleukemia	myeloproliferative neoplasm	0.8488206
+myocardial infarction ; COVID-19	myocardial infarction;COVID-19	0.99999994
+myocardial infarction ; healthy	myocardial infarction	0.60425514
+myocardial infarction MI	myocardial infarction	0.93312037
+myocardial infarction, stroke	myocardial infarction	0.8299037
+myocardial infarction, sudden cardiac death	myocardial infarction	0.84652436
+myocardial injury	heart disease	0.54600346
+myoclonus dystonia	myoclonus dystonia	-0.029412286
+myofascial pain syndrome	myofascial pain syndrome	1.0
+myoma	myoma	1.0000001
+myxofibrosarcoma ; undifferentiated pleomorphic sarcoma	myxofibrosarcoma;sarcoma	0.889915
+myxomatosis	myxomatosis	0.06324506
+Ménétrier's disease	gastric mucosal hypertrophy	0.19391832
+NAFL donor		0.07375714
+NANOS3-/-		0.14109682
+NANOS3-ADAR		0.095475614
+NASH donor		0.06776529
+naïve AOSD	adult-onset Still's disease	0.1075688
+NCI		0.24911958
+NE-COPD		0.19458157
+necrobiosis	necrobiosis lipoidica	0.6466975
+neonatal acute respiratory distress syndrome	neonatal respiratory failure	0.8896078
+neonates with surgically confirmed NEC	perinatal necrotizing enterocolitis	0.6066259
+neovascular age-related macular degeneration	age related macular degeneration	0.9136489
+neovascular AMD	age related macular degeneration	0.22381213
+NEPC pT4N1M0 and ARPC pT2aN0M0, Gleason score of 4+4	prostate cancer	0.36616552
+nephrotic syndrome	nephrotic syndrome	1.0000001
+neuroblastoma ; metastatic neuroblastoma	neuroblastoma	0.8566155
+neuroendocrine cervical cancer	cervical cancer	0.80602944
+neuroendocrine tumors	neuroendocrine tumor	0.9426873
+neuromyelitis optica spectrum disorder	neuromyelitis optica	0.92643183
+Neutrophilic Asthma	asthma	0.81173086
+NIBD		0.112806164
+NICD1		0.120886505
+NICD3		0.1673018
+NLP		0.19193968
+NMIBC		0.16229302
+no		0.19869465
+No CAD	healthy	0.10012774
+No disease related	healthy	0.1625043
+No disease was diagnosed.	healthy	0.06226151
+no lung disease	healthy	0.13165112
+non alcoholic fatty liver	metabolic dysfunction-associated steatotic liver disease	0.47992337
+non IBD		0.11870971
+Non Juvenile Sjogren Syndrome		0.0792879
+non osteoarthritis		0.14160724
+non small cell lung cancer, unknown ( it is not specified if the adherent cells are healthy or not )	lung non-small cell carcinoma	0.6087872
+non small cell lung cancer, unknown ( it is not specified if the patient is healthy or not )	lung non-small cell carcinoma	0.61995554
+non small cell lung cancer, unknown disease stage	lung cancer	0.58325523
+Non-AA		0.13177381
+Non-Affected		0.11335803
+non-alcoholic steatohepatitis ; NASH	metabolic dysfunction-associated steatohepatitis	0.49916282
+non-alcoholic steatohepatitis ; unknown	metabolic dysfunction-associated steatohepatitis	0.5621095
+non-cognitively impaired	healthy	0.08462651
+non-Cystic fibrosis control	healthy	0.16643003
+non-demented		0.11420545
+Non-demented Control	healthy	0.09369635
+non-diabetic	healthy	0.12951133
+non-diabetic renal cancer patients undergoing surgical resection	kidney cancer	0.09624279
+non-diseased control	healthy	0.12703213
+non-failing donor (Donor)		0.055419505
+non-functioning pancreatic neuroendocrine tumor	cancer	0.023264764
+non-IBD		0.12530583
+non-IBD control	healthy	0.09484117
+non-invasive		0.1499785
+non-ischemia cardiomyopathy (NICM)	cardiomyopathy	0.68219507
+non-lesional temporal lobe epilepsy	temporal lobe epilepsy	0.72228944
+non-malignant	healthy	0.18132527
+Non-mucinous adenocarcinoma	adenocarcinoma	0.6923727
+non-osteoarthritis (OA)		0.17251517
+Non-responder		0.10145567
+non-small cell lung carcinoma	lung non-small cell carcinoma	0.98557824
+non-tumorigenic	cancer	0.11653631
+nonsmoker	healthy	0.07144431
+normal colorectal mucosa	healthy	0.03939751
+normal controls	healthy	0.13979094
+Normal esophagus	healthy	0.052509617
+Normal Lymph node	healthy	0.05514184
+Normal pharyngeal mucosa	healthy	-0.0025324319
+normal sample 1	healthy	0.10604219
+normal sample 2	healthy	0.16089404
+normal sample 3	healthy	0.17169192
+Normal stomach	healthy	0.058641702
+Normal stomach+Metaplasia	healthy	0.12120345
+Normal/Fahr	healthy	0.061936095
+Normozoospermic		-0.00039313023
+Not declared		0.20667863
+Not in labor	healthy	0.1493957
+NS		0.25982636
+NSAA	aplastic anemia	0.10777196
+Obese	obesity	0.09017029
+obesity , type 2 diabetes	type 2 diabetes mellitus;diabetes mellitus;obesity	0.8821056
+obsolete carcinoma of unknown primary	obsolete carcinoma of unknown primary	0.99999994
+obstetric antiphospholipid syndrome	antiphospholipid syndrome	0.84350187
+Obstructive azoospermia (OA)	azoospermia	0.86101544
+obstructive azoospermia ; non obstructive azoospermia	azoospermia	0.8160553
+Obstructive Sleep Apnea	obstructive sleep apnea	1.0
+obstructive sleep apnea hypopnea syndrome ; healthy	obstructive sleep apnea	0.6979835
+obstructive sleep-disordered breathing	obstructive sleep apnea	0.9040058
+ocular hypertension	ocular hypertension	1.0
+Oculopharyngodistal myopathy	oculopharyngodistal myopathy	1.0000001
+oesophageal squamous cell carcinoma	squamous cell carcinoma	0.79328376
+Oligoastrocytoma	Oligoastrocytoma	0.1914106
+Oligodendroglioma	oligodendroglioma	1.0
+Oligodendroglioma, IDH mutant, 1p/19q codeleted, WHO Grade 3	oligodendroglioma	0.61040956
+Oligodendroglioma, IDH-mutant and 1p/19q-codeleted, WHO grade 3	oligodendroglioma	0.6338327
+Oncogene-induced senescence	Oncogene-induced senescence	0.08476695
+optic neuropathy	optic nerve disease	0.90992504
+oral cavity squamous cell carcinoma ; healthy	oral squamous cell carcinoma	0.69326204
+Oral leukoplakia	leukoplakia	0.0025504818
+oral squamous cell carcinoma , oral submucous fibrosis	squamous cell carcinoma	0.7224784
+oral squamous cell carcinoma ; oral submucous fibrosis	squamous cell carcinoma	0.73470885
+orbital IgG4ROD	IgG4-related disease	0.61474323
+orbital MALT lymphoma	extranodal marginal zone lymphoma of mucosa-associated lymphoid tissue	0.6486632
+oropharyngeal candidiasis	obsolete oropharyngeal candidiasis	0.85157514
+Oropharyngeal squamous cell carcinoma	squamous cell carcinoma	0.7349257
+OSA		0.26930028
+OSCC		0.28226462
+ossification of the posterior longitudinal ligament	ossification of the posterior longitudinal ligament of spine	0.9248359
+ossification of the posterior longitudinal ligament ; unknown	ossification of the posterior longitudinal ligament of spine	0.76581335
+osteoarthritis (OA)	osteoarthritis	0.90624595
+osteoarthritis , pigmented villonodular synovitis	osteoarthritis	0.77572453
+osteoarthritis, healthy	osteoarthritis	0.76020855
+osteoarthritis, rheumatoid arthritis	rheumatoid arthritis;osteoarthritis	0.9622699
+Osteogenesis Imperfecta	osteogenesis imperfecta	1.0
+osteogenesis imperfecta type 1	osteogenesis imperfecta	0.9104376
+osteogenesis imperfecta type 3	osteogenesis imperfecta	0.8556205
+osteogenesis imperfecta type 4	osteogenesis imperfecta	0.8885283
+ovarian cancer , recurrent ovarian cancer	ovarian cancer	0.8554566
+ovarian cancer ; pulmonary embolism	pulmonary embolism	0.6800769
+ovarian cancer ; unknown	ovarian cancer	0.69120413
+ovarian carcinomas	ovarian carcinoma	0.91807616
+Ovarian dermoid cyst with somatic-type malignancy	ovarian cancer	0.62531507
+ovarian insufficiency	ovarian insufficiency	0.024320029
+ovarian serous cystadenoma	obsolete serous cystadenoma of ovary	0.82414114
+PA_1		0.21522716
+PA_2		0.24176998
+PA_3		0.23191747
+Paediatric acute onset neuropsychiatric syndrome	Paediatric acute onset neuropsychiatric syndrome	0.032391526
+Paediatric Acute-Onset Neuropsychiatric syndrome	Paediatric Acute-Onset Neuropsychiatric syndrome	0.02686578
+palmoplantar keratosis	palmoplantar keratosis	1.0
+palmoplantar pustulosis	pustulosis of palm and sole	0.7728262
+pancreas cancer	pancreatic cancer	0.9811967
+Pancreatic adenocarcinoma	pancreatic adenocarcinoma	1.0
+pancreatic adenocarcinoma ; myosteatosis	pancreatic adenocarcinoma	0.79088825
+pancreatic adenocarcinoma, ampullary carcinoma	pancreatic adenocarcinoma;adenocarcinoma	0.92006886
+pancreatic adenocarcinoma, duodenal carcinoma	pancreatic adenocarcinoma;adenocarcinoma	0.8862958
+pancreatic adenocarcinoma, gastrinoma	pancreatic adenocarcinoma;adenocarcinoma	0.87528986
+pancreatic adenocarcinoma, myosteatosis	pancreatic adenocarcinoma	0.81709665
+pancreatic adenocarcinoma, pancreatic necrosis, myosteatosis, cachexia	pancreatic adenocarcinoma	0.72800076
+pancreatic adenocarcinoma, peptic ulcer disease	pancreatic adenocarcinoma	0.86326677
+pancreatic cancer (for non cancer control 4)	healthy	0.65037465
+pancreatic cancer (for non cancer control 7)	healthy	0.6678622
+pancreatic cancer (for non cancer control 8)	healthy	0.62982106
+pancreatic cancer , rheumatoid arthritis	pancreatic cancer;rheumatoid arthritis	0.96092117
+pancreatic cancer ; multiple sclerosis ( control )	healthy	0.84925973
+pancreatic cancer ; multiple sclerosis ; unknown	pancreatic cancer;multiple sclerosis	0.8354523
+pancreatic carcinoid	pancreatic endocrine carcinoma	0.8520217
+Pancreatic Ductal Adenocarcinoma (PDAC)	pancreatic ductal adenocarcinoma	0.90833366
+pancreatic ductal adenocarcinoma ; lung adenocarcinoma	pancreatic ductal adenocarcinoma;adenocarcinoma	0.9491441
+pancreatic ductal adenocarcinoma cachexia	pancreatic ductal adenocarcinoma	0.80934775
+pancreatic ductal adenocarcinoma, IPMN, pancreatitis, other cancer	pancreatic ductal adenocarcinoma;adenocarcinoma	0.75330305
+pancreatic ductal adenocarcinoma, islet cell tumor	pancreatic ductal adenocarcinoma;adenocarcinoma	0.8653016
+pancreatic ductal adenocarcinoma, other cancer	pancreatic ductal adenocarcinoma	0.8548967
+pancreatic ductal adenocarcinoma, unknown healthy status	pancreatic ductal adenocarcinoma;adenocarcinoma	0.75418603
+pancreatic ductal adenocarcinoma, unknown treatment status	pancreatic ductal adenocarcinoma	0.7994603
+pancreatic tumor tissue	pancreatic cancer	0.86643064
+pancreatitis, IPMN, pancreatic ductal adenocarcinoma	pancreatic ductal adenocarcinoma;adenocarcinoma	0.74807
+pancreatitis, unknown	pancreatitis	0.6651936
+papillary thyroid cancer	papillary thyroid carcinoma	0.9662957
+papillary thyroid cancer, lymph node metastasis of papillary thyroid cancer	papillary thyroid carcinoma	0.8384788
+papillary thyroid carcinoma ; papillary thyroid cancer	papillary thyroid carcinoma	0.91374886
+papillary thyroid carcinoma ; rare follicular thyroid carcinoma ; anaplastic thyroid carcinoma	papillary thyroid carcinoma;anaplastic thyroid carcinoma	0.9620251
+papillary thyroid carcinoma complicated with Hashimoto's thyroiditis	papillary thyroid carcinoma	0.83176523
+papillary transitional cell carcinoma high grade	bladder urothelial carcinoma	0.64190793
+papillary transitional cell carcinoma of urinary bladder	bladder urothelial carcinoma	0.86678165
+papillary urothelial carcinoma of bladder	bladder urothelial carcinoma	0.8960794
+papillomatosis recurrent respiratory tract	papillomatosis	0.14588967
+Parkinson's ; healthy	Parkinson's disease	0.60046625
+Parkinson's Disease only	Parkinson's disease	0.7611162
+Parkinson's Disease with MCI	Parkinson's disease	0.74815416
+paroxysmal atrial fibrillation	atrial fibrillation	0.920055
+paroxysmal atrial fibrillation ; persistent atrial fibrillation	atrial fibrillation	0.8862944
+paroxysmal atrial fibrillation, persistent atrial fibrillation	atrial fibrillation	0.8956945
+PART	Alzheimer's disease	0.08041047
+PASC	long COVID	0.12477075
+PASC-CVS	long COVID	0.122781605
+PASC_CVS	long COVID	0.107261576
+pathological aging		0.061567616
+patient GLUL variant		0.13947622
+patient with sickle cell disease	sickle cell anemia	0.8789621
+Patient1 with Polycythemia vera	polycythemia vera	0.87889475
+Patient2 with Polycythemia vera	polycythemia vera	0.8851546
+Patient3 with Polycythemia vera	polycythemia vera	0.83964795
+Patient4 with Polycythemia vera	polycythemia vera	0.85448873
+Patient5 with Polycythemia vera	polycythemia vera	0.8104849
+Paucigranulocytic Asthma	asthma	0.71639067
+PCD		0.20929256
+PCI_non-restenosis		0.17312278
+PCI_restenosis		0.18500543
+Pediatric sickle cell disease	sickle cell anemia	0.791529
+pemphigus vulgaris	pemphigus vulgaris	1.0
+penile squamous cell carcinoma	penile cancer	0.78900474
+perimenopausal depression	perimenopausal depression	-0.023077458
+periodontitis in diabetes	periodontitis	0.76880366
+periodotntitis	periodontitis	0.73873234
+peripheral artery disease ; critical limb ischemia	peripheral artery disease	0.7628577
+peripheral artery disease, chronic kidney disease	kidney disease;chronic kidney disease	0.79955983
+peripheral T cell lymphoma not otherwise specified, cancer	peripheral T-cell lymphoma	0.81428593
+periventricular heterotopia	periventricular nodular heterotopia	0.9285056
+Peutz Jeghers syndrome	Peutz-Jeghers syndrome	0.97731906
+PG		0.21771018
+phyllodes tumors	cancer	0.16694976
+physiological		0.29790914
+Pick's disease	Pick's disease	1.0
+PICS-alive		0.10236299
+PICS-death		0.039614357
+pigmented nodular synovitis	pigmented villonodular synovitis	0.8288358
+PIK3CA related syndrome	PIK3CA related syndrome	0.09297732
+PIK3CA-related syndrome	PIK3CA-related syndrome	0.07604191
+Pitt Hopkins syndrome	Pitt Hopkins syndrome	0.09812971
+pituitary adenoma ; healthy	pituitary adenoma	0.77755857
+pituitary adenoma ; healthy ; lung carcinoid ; pancreatic neuroendocrine tumor	neuroendocrine tumor;adenoma	0.75194716
+placenta accreta spectrum	placenta accreta	0.91509795
+Plasma cell mastitis	mastitis	0.7352319
+plasmablastic lymphoma	plasmablastic lymphoma	0.9999999
+plasmacytoma	plasmacytoma	0.9999999
+PLD+IL-13+IL4		0.27613872
+pleomorphic adenoma ; carcinoma ex pleomorphic adenoma	adenoma	0.71888554
+PLNTY, WHO grade 1		0.0843368
+PLWH		0.14737895
+pneumonia , acute respiratory distress syndrome	pneumonia	0.71029013
+pneumonia , COVID-19	pneumonia	0.55962396
+pneumonia ; unknown	pneumonia	0.6098176
+pneumonia, unknown	pneumonia	0.60897017
+pneumothorax ; mesothelioma	pneumothorax	0.8173355
+podocytopathy	kidney disease	0.5355456
+podocytopathy ; renal cancer	kidney disease;kidney cancer	0.71556866
+POI		0.15157825
+polymicrogyria	polymicrogyria	1.0
+polyomavirus nephropathy	kidney disease	0.5622713
+poor risk AML patient		0.010752017
+post acute sequelae of SARS CoV 2 infection	long COVID	0.09337011
+Post cardiac surgery	Post cardiac surgery	0.17320082
+post COVID-19 infection	long COVID	0.4162996
+post kala azar dermal leishmaniasis (PKDL)	leishmaniasis	0.65684
+post kala azar dermal leishmaniasis ; PKDL	leishmaniasis	0.6634464
+post kala-azar dermal leishmaniasis	leishmaniasis	0.7297463
+post-traumatic arthrosis of the 2nd degree	osteoarthritis	0.46654406
+postoperative delirium	postoperative delirium	0.06807917
+PPP		0.3327129
+PRCA partially recover	pure red-cell aplasia	0.18886171
+PRCA relapse	pure red-cell aplasia	0.2620488
+Pre_Metabolic_syndrome	metabolic syndrome	0.16691403
+Precancerous lesions of gastric cancer	pancreatic cancer	0.095915094
+Preeclampsia	pre-eclampsia	0.93996865
+preeclampsia ; placenta disorders	pre-eclampsia	0.8216429
+Preeclamptic	pre-eclampsia	0.904371
+premature rupture of membranes		0.084242575
+premetabolic syndrome	metabolic syndrome	0.13426033
+presbyopia	presbyopia	1.0000001
+primary congenital glaucoma	primary congenital glaucoma	1.0
+primary cutaneous T cell non Hodgkin lymphoma	primary cutaneous T-cell non-Hodgkin lymphoma	0.9860384
+primary head and neck squamous cell carcinoma	head and neck squamous cell carcinoma	0.96739566
+primary immunodeficiency disease	primary immunodeficiency disease	1.0000001
+primary inferior oblique overaction		0.18003446
+primary membranous nephropathy	membranous glomerulonephritis	0.86015
+primary open angle glaucoma	primary open angle glaucoma	1.0
+Primary open-angle glaucoma	open-angle glaucoma	0.93231034
+primary sclerosing cholangitis ; unknown	primary sclerosing cholangitis	0.85031027
+Primary_biliary_cholangitis	primary biliary cholangitis	0.9381912
+Progeria	progeria	1.0000001
+progressive multifocal leukoencephalopathy	progressive multifocal leukoencephalopathy	1.0
+progressive pseudorheumatoid dysplasia	dysplasia	0.027620757
+prostate adenocarcinoma ; neuroendocrine prostate cancer	prostate cancer;adenocarcinoma	0.91069597
+prostate cancer , castration-resistant prostate cancer	prostate cancer	0.81873786
+prostate cancer ; benign prostatic hyperplasia	prostate cancer	0.7982462
+prostate cancer ; cardio pulmonary degeneration	prostate cancer	0.73791057
+prostate cancer ; healthy ( adjacent normal tissue )	prostate cancer	0.564621
+prostate cancer ; healthy ( adjacent tissue )	prostate cancer	0.5663315
+prostate cancer ; prostatic adenocarcinoma	prostate cancer;adenocarcinoma	0.9729868
+prostate cancer ; renal cell carcinoma ; bladder cancer	prostate cancer;renal cell carcinoma;bladder carcinoma	0.9899312
+prostate cancer metastasis	prostate cancer	0.80356514
+prostate cancer with bone metastases	prostate cancer	0.7569134
+prostate cancer, bladder cancer, renal cell carcinoma ; unknown	prostate cancer;renal cell carcinoma;bladder carcinoma	0.7253894
+prostate cancer, gastric disease	prostate cancer	0.7152256
+prostate cancer, lung cancer, breast cancer, hepatocellular carcinoma, neuroblastoma, lymphoma, unknown	hepatocellular carcinoma;breast cancer;prostate cancer;lung cancer;neuroblastoma	0.78163874
+prostate cancer, renal cell carcinoma, bladder cancer	prostate cancer;renal cell carcinoma;bladder carcinoma	0.91913
+prostate cancer, renal cell carcinoma, bladder cancer, glioblastoma	glioblastoma;prostate cancer;renal cell carcinoma;bladder carcinoma	0.8918004
+prostate cancer, renal cell carcinoma, bladder cancer, glioblastoma multiforme	glioblastoma;prostate cancer;renal cell carcinoma;bladder carcinoma	0.89882874
+prostate cancer, renal cell carcinoma, bladder cancer, unknown	prostate cancer;renal cell carcinoma;bladder carcinoma	0.7726757
+proteinuric nephropathies	kidney disease	0.6916147
+PSO		0.25183827
+psoriasis ; paradoxical eczema	psoriasis	0.75448996
+psoriasis, atopic dermatitis	atopic dermatitis	0.84093267
+psoriasis, paradoxical eczema	psoriasis	0.75189114
+psoriasis-like inflammation	psoriasis	0.8788531
+psoriatic arthritis ; osteoarthritis ; healthy	osteoarthritis	0.685146
+PTCL	peripheral T-cell lymphoma	0.32997963
+pulmonary arterial hypertension ( unknown if it is idiopathic or not )	primary pulmonary hypertension	0.7073679
+pulmonary arterial hypertension ; congenital heart disease associated pulmonary arterial hypertension	hypertension	0.6645546
+pulmonary arterial hypertension ; idiopathic pulmonary arterial hypertension	primary pulmonary hypertension	0.8495022
+pulmonary arterial hypertension PAH	primary pulmonary hypertension	0.79846025
+pulmonary embolism	pulmonary embolism	1.0000001
+pulmonary neuroendocrine tumor	pulmonary neuroendocrine tumor	1.0
+pure red cell aplasia (PRCA)	pure red-cell aplasia	0.8491192
+pustular psoriasis	psoriasis	0.8932113
+PV		0.28695837
+pyridoxine dependent epilepsy	pyridoxine-dependent epilepsy	0.9924575
+Pyriform fossa squamous cell carcinoma	hypopharynx cancer	0.46135956
+RA (ATPint)	rheumatoid arthritis	0.25070792
+RA (ATPlow)	rheumatoid arthritis	0.27061373
+RA in remission		0.07110323
+radiation exposure induced brain injury	radiation exposure induced brain injury	0.043003175
+radiation injury	radiation injury	0.061837215
+radiation-induced lung injury	radiation-induced lung injury	0.05392425
+radiation-induced pulmonary fibrosis	pulmonary fibrosis	0.8066079
+radiographic axial Spondyloarthritis	radiographic axial Spondyloarthritis	0.05199115
+rapidly progressive glomerulonephritis	rapidly progressive glomerulonephritis	1.0
+rAPOBEC1		0.20071898
+Rasmussen encephalitis	encephalitis	0.65860593
+Rasmussen's encephalitis	encephalitis	0.6014277
+Rasmussen’s encephalitis	encephalitis	0.596048
+Reactive Lymph Node		0.066757865
+Recovered		0.26833466
+Recurrent metastatic ependymoma		0.15559164
+recurrent non tuberculous mycobacterial pulmonary disease	Mycobacterium avium complex disease	0.06620337
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy of oropharyngeal tissue. The sample was collected from a female patient. The patient's age is 82. The sample was collected in the United States	papillomatosis	0.11184692
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy of oropharyngeal tissue. The sample was collected from a female patient. The patient's age is unknown. The summary does not provide the patient's	papillomatosis	0.060711287
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy of oropharyngeal tissue. The sample was collected from a female patient. The sample was collected in the United States. The sample was collected in Ohio. The	papillomatosis	0.107809626
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy of oropharyngeal tissue. The sample was collected from a male patient who is 65 years old. The sample was collected in St. Louis, Missouri, USA	papillomatosis	0.039522514
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy of oropharyngeal tissue. The sample was collected from a male patient with age 50. The sample was provided by the University of Cincinnati.	papillomatosis	0.054072894
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy of oropharyngeal tissue. The sample was collected from a male patient with age 66. The sample was provided by Emory University. The sample was collected	papillomatosis	0.07655225
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy of oropharyngeal tissue. The sample was collected from a male patient with the age of 74. The sample was provided by Emory University. The sample	papillomatosis	0.09209308
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 25-year-old female patient with recurrent respiratory papillomatosis (RRP). The biopsy was collected	papillomatosis	0.050382446
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 25-year-old female patient. The biopsy was collected at the Mayo Clinic in Scottsdale, Arizona, USA	papillomatosis	0.046245757
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 31-year-old male patient with recurrent respiratory papillomatosis (RRP). The biopsy was collected	papillomatosis	0.03891678
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 35-year-old male patient. The biopsy was collected at NYU Langone Otolaryngology Associates, located	papillomatosis	0.07025517
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 41-year-old male patient with recurrent respiratory papillomatosis (RRP). The biopsy was collected	papillomatosis	0.0342815
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 42-year-old male patient with recurrent respiratory papillomatosis (RRP). The biopsy was collected	papillomatosis	0.044036895
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 42-year-old male patient. The biopsy was collected at Washington University in St. Louis, Missouri, USA. The collection	papillomatosis	0.03157714
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 43-year-old female patient with recurrent respiratory papillomatosis (RRP). The biopsy was collected	papillomatosis	0.067250475
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 43-year-old female patient. The biopsy was collected at Washington University in St. Louis, Missouri, USA. The collection	papillomatosis	0.054166093
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 45-year-old male patient with recurrent respiratory papillomatosis (RRP). The biopsy was collected	papillomatosis	0.035389133
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 52-year-old male patient with recurrent respiratory papillomatosis (RRP). The biopsy was collected	papillomatosis	0.035237398
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 52-year-old male patient. The biopsy was collected at the Mayo Clinic in Scottsdale, Arizona, USA	papillomatosis	0.033811558
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 53-year-old male patient. The biopsy was collected at the University of California Davis in Sacramento, California, USA	papillomatosis	0.028336272
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 59-year-old male patient with recurrent respiratory papillomatosis (RRP). The biopsy was collected	papillomatosis	0.034960207
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 63-year-old male patient with recurrent respiratory papillomatosis (RRP). The biopsy was collected	papillomatosis	0.033342116
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 63-year-old male patient. The biopsy was collected at the University of California Davis in Sacramento, California, USA	papillomatosis	0.02265096
+recurrent respiratory papillomatosis } The sample is associated with recurrent respiratory papillomatosis (RRP). The sample is a biopsy taken from the oropharynx of a 65-year-old male patient. The biopsy was collected at Washington University in St. Louis, Missouri, USA. The collection	papillomatosis	0.01364186
+recurrent vulvovaginal candidiasis	vulvovaginal candidiasis	0.9440713
+refractory apical periodontitis	periapical periodontitis	0.80899173
+relapsed/refractory multiple myeloma	multiple myeloma	0.7850504
+relapsing remitting multiple sclerosis ; healthy	multiple sclerosis	0.6605099
+Remission		0.15384267
+renal cell carcinoma	renal cell carcinoma	1.0000002
+renal cell carcinoma ; renal cancer	renal cell carcinoma	0.8956057
+renal epithelial carcinoma	renal cell carcinoma	0.92011863
+repeated pregnancy loss	pregnancy loss	0.017200354
+Repeated Pregnancy Loss (RPL)	pregnancy loss	0.00057258364
+repeated pregnancy loss ; unknown	pregnancy loss	0.04409549
+resolved		0.2537867
+respiratory distress syndrome	adult respiratory distress syndrome	0.0105299475
+retinal degeneration	retinal degeneration	1.0000001
+retinopathy of prematurity	retinopathy of prematurity	1.0000001
+Rheumatoid arthritis ( active disease or sustained clinical remission )	rheumatoid arthritis	0.84875625
+rheumatoid arthritis ; osteoarthritis	rheumatoid arthritis;osteoarthritis	1.0000001
+rheumatoid arthritis ; severe rheumatoid arthritis	rheumatoid arthritis	0.9057792
+rheumatoid arthritis with anemia	rheumatoid arthritis	0.83245903
+Rheumatoid arthritis with anemia/Connective tissue disease	rheumatoid arthritis	0.8258434
+Ribosome maturation induced senescence		0.0041454583
+rippling muscle disease		0.05967219
+RLN		0.21164851
+Rosai-Dorfman disease	histiocytosis-lymphadenopathy plus syndrome	0.33246255
+RRP		0.2353569
+Rubinstein Taybi syndrome	Rubinstein-Taybi syndrome	0.97452855
+Rubinstein-Taybi syndrome due to CREBBP mutations	Rubinstein-Taybi syndrome	0.72834486
+SA		0.23269074
+SAH		0.12697983
+sarcoid	sarcoidosis	0.9407325
+sarcoid, CAD	sarcoidosis	0.68433577
+sarcoidosis ; treated sarcoidosis	sarcoidosis	0.8698394
+sarcoidosis ; untreated	sarcoidosis	0.65932065
+sarcoidosis patient	sarcoidosis	0.91780055
+sarcoidosis, cancer	sarcoidosis;cancer	0.9520365
+sarcoidosis, cancer ( unknown for TB )	sarcoidosis	0.6065061
+sarcoidosis, cancer, tuberculosis	tuberculosis	0.48394585
+sarcoidosis, tattoo uveitis	sarcoidosis	0.6599693
+sarcoma, melanoma, unknown, unknown, colon cancer, unknown, unknown, bladder cancer, unknown, unknown	bladder carcinoma;colon cancer;melanoma	0.5027927
+sarcoma, melanoma, unknown, unknown, unknown, unknown, unknown, bladder cancer, renal cell carcinoma, unknown	renal cell carcinoma;bladder carcinoma;melanoma	0.57747674
+sarcoma, melanoma, unknown, unknown, unknown, unknown, unknown, bladder cancer, unknown, unknown, unknown	bladder carcinoma;melanoma	0.47108123
+sarcopenia	sarcopenia	0.008963652
+SARS2	SARS2	0.2300777
+SARS2 infection	SARS2	0.15640286
+SC		0.239251
+SCA17		0.27813298
+SCC		0.21273936
+schizophrenia ; healthy	schizophrenia	0.67008007
+schizophrenia, bipolar disorder, major depression	schizophrenia;bipolar disorder;major depressive disorder	0.93642807
+schizophrenia, major depression	schizophrenia;major depressive disorder	0.92402744
+scleroderma ; graft versus host disease	systemic scleroderma	0.7848656
+sebaceous gland carcinoma	sebaceous carcinoma	0.93998593
+secondary inferior oblique overaction		0.21453506
+secondary lymphedema	lymphedema	0.90322816
+segmental progeroid syndrome	progeria	0.7334767
+senile aspiration pneumonia	aspiration pneumonia	0.70430076
+Sentinal lymph node		0.1123787
+sEOAD		0.0943661
+sepsis	bacterial sepsis	0.872562
+Sepsis convalescent	bacterial sepsis	0.67135435
+Sepsis model	bacterial sepsis	0.79248035
+sepsis patients and healthy volunteers	bacterial sepsis	0.5733645
+sepsis shock	bacterial sepsis	0.8095729
+sepsis, COVID-19	bacterial sepsis	0.5182422
+sepsis-associated lung injury	adult respiratory distress syndrome	0.5354064
+sepsis-induced acute lung injury	adult respiratory distress syndrome	0.5856316
+sepsis-induced coagulopathy	bacterial sepsis	0.70048
+sepsis-induced myocardial dysfunction	bacterial sepsis	0.58477074
+sepsis-induced myocardial injury	bacterial sepsis	0.61589265
+SEPSIS_patient	bacterial sepsis	0.7056623
+Septic Shock	bacterial sepsis	0.814121
+Seronegative MG post-treatment		0.08550676
+Seronegative MG pre-treatment		0.09744394
+serous ovarian cancer	ovarian cancer	0.13166603
+Severe		0.15908931
+severe asthma	asthma	0.88471293
+Severe CRKP pneumonia	pneumonia	0.5997105
+Severe fever with thrombocytopenia syndrome	obsolete RNA virus infectious disease	0.049950693
+Severe MAFLD	metabolic dysfunction-associated steatotic liver disease	0.153991
+sexually transmitted infection	sexually transmitted infection	0.1564557
+shGFP		0.17046322
+shNotch1		0.1024916
+shNotch3		0.14587659
+Short QT syndrome	short QT syndrome	1.0
+Short QT syndrome (SQT)	short QT syndrome	0.93436784
+shoulder instability	shoulder instability	0.030234873
+SIC		0.19042549
+SICCA	Sjogren's syndrome	0.44758883
+Sickle cell disease	sickle cell disease	0.99999994
+sickness		0.09754556
+Simple serous cystadenoma	serous cystadenoma	0.0928923
+sinus rhythm		0.080644436
+SIONFH	osteonecrosis	0.09230274
+siPFKFB3+heat stroke	cerebral infarction	0.28268406
+Sjogren syndrome	Sjogren's syndrome	0.9679074
+SJS/TEN	Stevens-Johnson syndrome	0.28579676
+Sjögren's syndrome like symptoms	Sjogren's syndrome	0.9408895
+skin cutaneous melanoma	skin melanoma	0.9701948
+small artery occlusion ischemic stroke	cerebral infarction	0.5804215
+small cell carcinoma of the esophagus	esophageal cancer	0.6952799
+small cell carcinoma of the ovary hypercalcemic type	ovarian cancer	0.5804866
+small cell neuroendocrine bladder cancer	bladder carcinoma	0.6712729
+small cell neuroendocrine carcinoma of the uterine cervix	cervical cancer	0.6396186
+small intestinal neuroendocrine tumor	small intestine cancer	0.73718345
+small-artery occlusion ischemic stroke patient	cerebral infarction	0.5528419
+Smith-Lemli-Opitz syndrome	Smith-Lemli-Opitz syndrome	1.0000001
+Smith-Magenis syndrome	Smith-Magenis syndrome	1.0000002
+smoker		0.023540523
+soft tissue tumour		0.14415833
+spinal cord atrophy ; spinal cord ataxia	spinal cord atrophy ; spinal cord ataxia	0.05450917
+spinal cord atrophy in SCA3 patients	spinal cord atrophy	0.0886835
+spinal cord atrophy, spinal cord ataxia	spinal cord atrophy ; spinal cord ataxia	0.051087573
+spinal cystic echinococcosis	cystic echinococcosis	0.90579426
+spinal tuberculosis infection	tuberculosis	0.7254444
+spinocerebellar ataxia 17 ; SCA17	spinocerebellar ataxia type 17	0.9216245
+spinocerebellar ataxia type 1 ; unknown	spinocerebellar ataxia type 1	0.84439474
+spinocerebellar ataxia type 3	Machado-Joseph disease	0.23726705
+spondyloarthritis	spondyloarthritis	0.07707784
+spondylosis	spondylosis	0.9999999
+spondylosis ; ossification of the posterior longitudinal ligament	spondylosis;ossification of the posterior longitudinal ligament of spine	0.9763489
+Squamous		0.08087503
+squamous cell carcinoma of the lung	lung squamous cell carcinoma	0.97515815
+Squamous cell carcinoma of the mouse oral cavity	oral squamous cell carcinoma	0.79591525
+squamous cell carcinoma of the skin	squamous cell carcinoma	0.9201727
+squamous disease	squamous cell carcinoma	0.8510974
+SSA +		0.21244814
+SSA-		0.2309576
+Stanford type-A acute aortic dissection	aortic dissection	0.71245164
+Stardgart's Disease	Stargardt disease	0.6587393
+Stargardt disease	Stargardt disease	1.0
+Stargardt disease type 1	Stargardt disease	0.79292554
+Stargardt's disease	Stargardt disease	0.96820605
+statin resistant		0.0576498
+statin sensitive		0.055407055
+stroke , hypertension	cerebral infarction	0.4524303
+stroke-associated pneumonia	pneumonia	0.63633144
+suicide ; drug overdose	suicide ; drug overdose	0.070406854
+susceptibility to fungal infections / systemic candidiasis	candidiasis	0.7669213
+Sweet syndrome	Sweet syndrome	1.0000001
+Sweet's syndrome	Sweet syndrome	0.9631766
+Synovial sarcoma tumor, biphasic	synovial sarcoma	0.81401515
+Synovial sarcoma tumor, monophasic	synovial sarcoma	0.7607119
+systemic candidiasis	candidiasis	0.9419428
+systemic lupus erythematosus ; lupus	systemic lupus erythematosus	0.9410752
+systemic lupus erythematosus ; lupus nephritis	systemic lupus erythematosus	0.89942926
+systemic lupus erythematosus ; systemic sclerosis	systemic lupus erythematosus	0.9069404
+systemic lupus erythematosus, unknown, healthy	systemic lupus erythematosus	0.73832595
+systemic sclerosis ; scleroderma	systemic scleroderma	0.90874946
+T acute lymphoblastic leukemia	T-cell acute lymphoblastic leukemia	0.92693615
+T-cell Acute Lymphocytic Leukemia	T-cell acute lymphoblastic leukemia	0.97372234
+T-cell large granular lymphocyte leukemia	T-cell large granular lymphocyte leukemia	1.0
+T-cell lymphoblastic lymphoma (T ALL)	T-cell acute lymphoblastic leukemia	0.845618
+T-Large Granular Lymphocyte Leukemia	T-cell large granular lymphocyte leukemia	0.97618514
+T-Large Granular Lymphocyte Leukemia, healthy	T-cell large granular lymphocyte leukemia	0.8017794
+T-prolymphocytic leukemia	T-cell prolymphocytic leukemia	0.96393645
+T2		0.2752517
+T3		0.24637468
+T4		0.22745197
+T5		0.24310413
+TB associated immune reconstitution inflammatory syndrome	tuberculosis	0.044062354
+Temporomandibular joint disorders	Temporomandibular joint disorders	0.023610309
+testicular germ cell tumor non-seminomatous	testicular germ cell tumor non-seminomatous	1.0000001
+tetralogy of Fallot with DiGeorge syndrome	tetralogy of Fallot	0.80116427
+tetralogy of Fallot, healthy	tetralogy of Fallot	0.7495164
+thoracic and abdominal aortic aneurysm	aortic aneurysm	0.87094676
+thymus atrophy	thymus atrophy	-0.016408347
+thyroid eye disease	Graves ophthalmopathy	0.42235002
+Thyroid Gland Undifferentiated (Anaplastic) Carcinoma	anaplastic thyroid carcinoma	0.7871985
+toxic epidermal necrolysis	Stevens-Johnson syndrome	0.23655127
+transthyretin amyloid cardiomyopathy	transthyretin amyloidosis	0.8491228
+traumatic brain injury ( TBI )	traumatic brain injury	0.7712127
+traumatic lung injury	respiratory failure	0.53127843
+treated, replicate 1		0.2116408
+treated, replicate 2		0.24626371
+treated, replicate 3		0.22359172
+treated1, replicate 2		0.23725489
+treated1, replicate 3		0.21040437
+treatment-resistant depression		0.0050251745
+tricuspid aortic valve stenosis	aortic valve stenosis	0.83649683
+triple negative breast cancer	triple-receptor negative breast cancer	0.9567952
+Triple-Negative Breast Cancer	triple-receptor negative breast cancer	0.96010697
+Tropical spastic paraparesis	tropical spastic paraparesis	1.0
+Tropical spastic paraparesis ; HTLV associated myelopathy	tropical spastic paraparesis	0.7618602
+Tropical spastic paraparesis, healthy	tropical spastic paraparesis	0.8298564
+TSC ; epilepsy	epilepsy	0.7647455
+tuberous sclerosis complex	tuberous sclerosis	0.9388573
+Tumor	cancer	0.29745105
+Tumor Biopsy	cancer	0.15236908
+tumor induced osteomalacia	osteomalacia	0.86000276
+Type 1 diabetes	type 1 diabetes mellitus	0.935881
+Type 1 diabetes mellitus	type 1 diabetes mellitus	1.0000002
+type 1 diabetic	diabetes mellitus	-0.01597986
+type 1 myotonic dystrophy	myotonic dystrophy type 1	0.98593426
+Type 2 Diabetes	type 2 diabetes mellitus	0.94128454
+Type 2 diabetes mellitus ; healthy	type 2 diabetes mellitus	0.6740533
+typhoid disease	typhoid fever	0.9195442
+UCD		0.2186993
+ulcerative colitis ; inactive ulcerative colitis	ulcerative colitis	0.8630944
+ulcerative colitis ; inflammatory bowel diseases	ulcerative colitis	0.86240184
+ulcerative colitis patients hospitalized for moderate-severe flares	ulcerative colitis	0.6633515
+ulcerative colitis, Crohn's disease	ulcerative colitis;Crohn's disease	0.96674186
+ulcerative colitis, Crohn's disease, healthy	ulcerative colitis;Crohn's disease	0.77222
+ulcerative colitis, unknown	ulcerative colitis	0.7619817
+undifferentiated acute anterior uveitis	uveitis	0.7034762
+undifferentiated carcinoma	carcinoma	0.5406392
+undifferentiated pleomorphic sarcoma	sarcoma	0.57103205
+UNIN		0.14376059
+UNK		0.23970139
+unknown ; metastatic uveal melanoma	uveal melanoma	0.73717356
+unknown disease	disease	0.4759343
+Unknown.		0.18239868
+unstable angina	intermediate coronary syndrome	0.44673294
+unstable stenocardy	intermediate coronary syndrome	0.5610951
+unstable_stenocardy	intermediate coronary syndrome	0.50755644
+Unstimulated control	healthy	0.13543807
+untreated		0.09431444
+Upper Extremity Fracture	fracture	0.033849224
+urea cycle defect	urea cycle disorder	0.93276036
+Urothelial carcinoma	bladder urothelial carcinoma	0.93330693
+urothelial carcinoma of the bladder	bladder urothelial carcinoma	0.97880197
+urothelial transitional cell carcinoma	bladder urothelial carcinoma	0.90603405
+urothelial transitional cell carcinoma with squamous differentiation	bladder urothelial carcinoma	0.78444767
+urothelial transitional cell carcinoma with variant histology	bladder urothelial carcinoma	0.8258829
+Usher syndrome type 2C	Usher syndrome type 2C	1.0000001
+Usher syndrome type 2C, severe retinal dysfunction and hearing impairment	Usher syndrome	0.55447274
+Uterine myoma	myoma	0.7092374
+Uveal melanoma	uveal melanoma	1.0000001
+uveitis, unknown	uveitis	0.70171165
+varicose veins	varicose veins	1.0
+vascular cognitive impairment and dementia	vascular dementia	0.9074813
+vascular Ehlers Danlos syndrome	Ehlers-Danlos syndrome	0.8700059
+venous thromboembolism	venous thromboembolism	0.12755804
+vestibular migraine	migraine	0.73954546
+VEXAS		0.15555772
+VHL		0.23249212
+viral infection	viral infectious disease	0.8951551
+viral meningitis	viral meningitis	1.0000001
+vocal cord polyps		0.111264884
+VSAA	aplastic anemia	0.17332232
+Weight Loss		0.074407786
+white matter hyperintensities	white matter hyperintensities	0.1223315
+white matter hyperintensities (WMH)	white matter hyperintensities	0.07840791
+wild		0.2039778
+Wildtype		0.16945803
+Wilms' tumour	nephroblastoma	0.4416368
+WT CAR		0.098470084
+WT control	healthy	0.14554295
+X-linked retinoschisis	X-linked juvenile retinoschisis 1	0.8809582
+YA		0.1773668
+young (uninduced)		0.12055724
+ZC3H13 knockout		0.15491325
+ZC3H13 overexpression		0.19164103
